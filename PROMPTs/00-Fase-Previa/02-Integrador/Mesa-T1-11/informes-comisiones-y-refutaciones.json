@@ -1,0 +1,888 @@
+{
+ "A": {
+  "informes": {
+   "P1": {
+    "frente": "P1 · Publicación de resultados (delegada por el PO a la mesa)",
+    "resumen": "Abrí las fuentes oficiales y no hay un número universal. La ley argentina (Ley 17.622, art. 10) exige publicar «exclusivamente en compilaciones de conjunto» de modo que no se pueda individualizar a nadie, pero no fija una cifra. Los organismos que sí la fijan usan entre 3 y 16: el gobierno británico usa 3 en encuestas sociales y 5 en encuestas a empresas, CMS (el organismo de EE. UU. que administra Medicare) prohíbe mostrar valores de 1 a 10, y la estadística de cáncer de los CDC suprime todo lo que esté por debajo de 16. Esas fuentes aplican el mínimo al grupo sobre el que se calcula cada cifra: no sólo a los recuentos, también a los porcentajes, tasas y promedios que salen de ellos. La comisión propone un mínimo general de 5, configurable, y publicar por «cortes»: cada vez que coordinación publica, el servidor guarda una foto fija de las cifras. «Retirar» oculta esa foto sin borrarla, y un corte nuevo necesita al menos 5 respuestas que no estuvieran en ningún corte anterior. Así se cubre el caso del encuestador que vuelve después de meses sin señal (P4) y queda para mostrar lo que el framework sí garantiza: cada respuesta llega una sola vez, con su versión del cuestionario y con la fecha en que se tomó. La publicación en sí (cortes, mínimo, Publicar y Retirar) es del producto, no del framework.",
+    "hallazgos": [
+     {
+      "afirmacion": "Argentina, Ley 17.622, art. 10 (texto en el sitio del INDEC): «Los datos deberán ser suministrados y publicados, exclusivamente en compilaciones de conjunto, de modo que no pueda ser violado el secreto comercial o patrimonial, ni individualizarse las personas o entidades a quienes se refieran». Fija el principio pero no da un número mínimo. Exceptúa del secreto sólo los «datos de registro: nombre y apellido, o razón social, domicilio y rama de actividad». El art. 13 obliga a guardar «absoluta reserva» a quien conozca los datos por su cargo.",
+      "fuente": "https://www.indec.gob.ar/ftp/documentos/Ley_17622.htm",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "No encontré un umbral numérico del INDEC para suprimir celdas. Que el INDEC use el coeficiente de variación para avisar que una estimación es poco confiable es conocimiento general y no lo verifiqué acá [SIN VERIFICAR].",
+      "fuente": "https://www.indec.gob.ar/ftp/documentos/Ley_17622.htm (búsqueda sin resultado numérico)",
+      "tipo": "conocimiento_general"
+     },
+     {
+      "afirmacion": "CMS (EE. UU.): «no cell … containing a value of 1 to 10 can be reported directly»; el cero no viola la regla. También prohíbe los porcentajes «u otras fórmulas» que, combinados con otra información, dejen ver una celda de 1 a 10, y cualquier celda que se pueda deducir de otras. Por eso exige suprimir una segunda celda (counter-suppression) cuando el total la dejaría deducir.",
+      "fuente": "https://resdac.org/node/1506 (ResDAC, contratista de CMS; la copia en hhs.gov devolvió 403 y no la pude abrir)",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "CDC, U.S. Cancer Statistics: «Statistics based on counts below 16 are not shown». La regla vale para recuentos y para tasas. Da dos motivos: que las tasas con pocos casos son inestables y se malinterpretan («A suppressed rate does not necessarily mean that the rate was low»), y la confidencialidad (16 es «more than sufficient to protect patient confidentiality»).",
+      "fuente": "https://cdc.gov/united-states-cancer-statistics/technical-notes/suppression.html",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Reino Unido (guía de control de divulgación para tablas de encuestas, de la que es dueño el grupo de expertos de la ONS). En encuestas sociales, si se puede saber quién respondió, no se consideran riesgosas las celdas con «three or more units». En tablas de promedios o totales, una celda es insegura cuando «one or two respondents contribute to the published value». En encuestas a empresas, la Statistics of Trade Act no permite publicar el número de respuestas si es «less than five». Sobre la resta entre tablas: «Differencing is only a disclosure risk for small samples where unweighted values are provided». Recomienda publicar por áreas geográficas grandes.",
+      "fuente": "https://analysisfunction.civilservice.gov.uk/policy-store/statistical-disclosure-control-for-tables-produced-from-surveys/",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Eurostat, publicación de la Encuesta de Fuerza de Trabajo: umbral de hasta 3 observaciones sin ponderar. CDC WONDER: suprime menos de 10 casos. Islandia: mínimo de 5 a 10 por celda. Los tres datos salen sólo de fragmentos de búsqueda: no abrí esas páginas [SIN VERIFICAR].",
+      "fuente": "https://circabc.europa.eu/sd/a/a31fe118-3b05-4d85-b5b2-a5c4b5511fc9/Guidelines%20for%20Publication.pdf ; https://hagstofas3bucket.hagstofa.is/hagstofan/media/public/2025/ed98d587-9570-4632-909d-9196a169c79d.pdf (sin abrir)",
+      "tipo": "conocimiento_general"
+     },
+     {
+      "afirmacion": "Conclusión sobre el número. Las fuentes oficiales abiertas usan entre 3 y 16, y el valor depende de lo delicado del dato y del tipo de tabla. El 5 cae dentro de ese rango, con respaldo oficial británico (encuestas a empresas; 3 en las sociales). Ninguna fuente usa menos de 3.",
+      "fuente": "Las cuatro URL verificadas de arriba",
+      "tipo": "inferencia"
+     },
+     {
+      "afirmacion": "Conclusión sobre «toda cifra o sólo recuentos». Las tres fuentes que fijan un número lo aplican al grupo sobre el que se calcula la cifra: la regla alcanza también a lo que se deriva de ese grupo (porcentajes en CMS, tasas en CDC, promedios en el Reino Unido). CMS, además, exige que no se pueda deducir una celda suprimida a partir del total.",
+      "fuente": "https://resdac.org/node/1506 ; https://cdc.gov/united-states-cancer-statistics/technical-notes/suppression.html ; https://analysisfunction.civilservice.gov.uk/policy-store/statistical-disclosure-control-for-tables-produced-from-surveys/",
+      "tipo": "inferencia"
+     },
+     {
+      "afirmacion": "La idea inicial publica «al terminar» (línea 30 y ejemplo en 193). «Cuando yo decida» está marcado como agregado propuesto, no como palabra del PO (156). La frase literal del PO pide sólo «un panel web publico para publicar resultados» (216). El 5 por localidad es una propuesta de la idea con dueño PO (204-205), y el PO ahora se lo delega a la mesa.",
+      "fuente": "Idea-Inicial-V1/Idea-Inicial.md:30, :156, :193, :204-205, :216",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "La propuesta del producto, aprobada en bloque, pone en el panel de control «Publicar» y «Retirar», y en el panel público «una página sin sesión». Los paneles y el servidor quedan fuera del framework.",
+      "fuente": "REF-0005:467-468, :252-253",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Cada respuesta que manda el outbox del framework (la cola del teléfono que guarda lo pendiente y lo envía cuando hay señal) lleva una ClaveIdempotencia: el receptor descarta los duplicados por esa clave, así que un reenvío no cuenta dos veces. Lleva también EncuestaId + VersionDefinicion (la versión del cuestionario con que se tomó) y RegistradaEn (cuándo se tomó). Con eso alcanza para contar sin duplicados, para calcular la base de cada cifra por versión y para distinguir la fecha de toma de la de llegada.",
+      "fuente": "UICascaron/Demo/src/FrameworkConcept.Core/Contracts/Encuestas/EnvioDeRespuesta.cs:5-23",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "La evaluación de la fase 999 se sostiene en las cuentas, con los dos ajustes del refutador: un mínimo general que cubra también la primera publicación y C subvalorada. Pero se escribió antes de que el PO contestara P4 («puede estar meses, recolecta los datos vuelve y sincroniza»). Con una sola publicación sin reedición, esas respuestas tardías llegarían y no se publicarían nunca. Por eso la comisión no adopta C tal cual: propone cortes con reedición controlada.",
+      "fuente": "wssf2mr60.output (evaluacion.preguntas[0], refutacion.preguntas[0]) ; OUTPUTs/05-respuestas.md:16",
+      "tipo": "inferencia"
+     },
+     {
+      "afirmacion": "La 999 trató el 5 como «conocimiento general, no verificado» (de 3 a 10). Ahora queda contrastado con fuentes oficiales abiertas, y el rango real es más ancho: de 3 a 16.",
+      "fuente": "wssf2mr60.output (evaluacion.preguntas[0].por_que) y las URL de arriba",
+      "tipo": "inferencia"
+     }
+    ],
+    "opciones": [
+     {
+      "opcion": "O1 · Una sola publicación al terminar, sin reedición («Retirar» sólo oculta)",
+      "a_favor": "Es lo más simple y elimina toda resta entre publicaciones. Coincide con el ejemplo de la idea (línea 193).",
+      "en_contra": "Lo que llega después de publicar no se publica nunca: choca con el caso de P4 (meses sin señal, vuelve y sincroniza), y el escenario más lindo de la PoC queda afuera. Si se retira por un error, no se puede corregir."
+     },
+     {
+      "opcion": "O2 · Cortes: Publicar congela una foto fija; Retirar la oculta; un corte nuevo necesita al menos N respuestas nuevas respecto de TODOS los cortes ya publicados, incluidos los retirados (recomendada)",
+      "a_favor": "Es una sola regla más y cubre la primera publicación, la reedición después de Retirar y las respuestas tardías. Se prueba con casos frontera (N-1 y N). Muestra lo que garantiza el framework: sin duplicados, con su versión y con su fecha de toma.",
+      "en_contra": "No tapa dos rendijas: que las N nuevas hayan contestado todas lo mismo, y que la cantidad de una localidad suba de a una entre cortes. Quedan escritas como riesgo conocido (los datos son simulados). Hay que guardar qué respuestas entraron en cada corte."
+     },
+     {
+      "opcion": "O3 · Publicación en vivo",
+      "a_favor": "La ciudadanía ve todo enseguida.",
+      "en_contra": "Cada respuesta nueva es una resta posible contra la anterior. Nadie lo pidió, y el seguimiento en vivo ya lo tiene coordinación en su panel."
+     },
+     {
+      "opcion": "O4 · Además de O2, protección formal contra la resta (suprimir una segunda celda como CMS, redondear o agregar ruido)",
+      "a_favor": "Es lo más realista frente a CMS y a la guía británica para empresas.",
+      "en_contra": "Es trabajo grande en el producto y no demuestra nada del framework. Para «un ejercicio academico sencillo» es exagerado."
+     },
+     {
+      "opcion": "Número: N = 5 (recomendado) contra N = 10 u 11",
+      "a_favor": "Con 5: está dentro del rango oficial (3 a 16), lo usa la ley británica para encuestas a empresas, ya está en la idea, y con pocos datos de prueba quedan menos localidades ocultas. Con 10 u 11: se acerca a la práctica sanitaria de EE. UU. (CMS), y con unas 2.000 respuestas casi no se nota.",
+      "en_contra": "Con 5: queda debajo de la práctica sanitaria de EE. UU. Con 10 u 11: obliga a generar más datos por localidad en cada prueba y en cada demo. En los dos casos el valor es una constante configurable, así que el desarrollador puede cambiarlo."
+     }
+    ],
+    "propuesta": "Política de publicación de la PoC (todo del producto, fuera del framework):\n\n1. Mínimo general, una constante configurable N = 5. Ninguna cifra publicada se calcula sobre menos de N respuestas. Eso vale para:\n   - el total: con menos de N respuestas no se puede publicar;\n   - cada localidad;\n   - cada promedio;\n   - cada reparto de una pregunta u opción que existe sólo en algunas versiones del cuestionario. Su base es la de las respuestas cuya versión la tenía, y la cifra dice «sobre X respuestas».\n\n   Si la base no llega a N, la cifra no se muestra y en su lugar dice «menos de 5 respuestas».\n\n2. Qué se muestra:\n   - Del total: cantidad de encuestas, repartos por medio, frecuencia y motivo, y la distancia y el tiempo promedio.\n   - De cada localidad: sólo la cantidad, y sólo si tiene N o más. Las demás no aparecen por separado; una nota dice cuántas localidades no llegan al mínimo y que cuentan en el total.\n   - Nunca se publica nada cruzado por localidad, ni la edad por partes, ni ningún dato que identifique a la persona (nombre, DNI, correo o teléfono, si P2 los pide). Las cifras se calculan desde una lista cerrada de campos permitidos.\n\n3. Publicar = cortar. El servidor calcula las cifras sobre las respuestas recibidas hasta ese momento y las guarda como una foto fija con:\n   - número de corte y fecha;\n   - cantidad de respuestas;\n   - rango de fechas de toma;\n   - versiones del cuestionario incluidas;\n   - la lista de claves de las respuestas que entraron.\n\n   El panel público muestra sólo el corte vigente, con esos datos visibles, y no recalcula nada.\n\n4. Retirar oculta el corte vigente. El panel público pasa a decir «Resultados retirados el <fecha>». Nada se borra. Volver a publicar el mismo corte siempre se puede, porque no muestra nada nuevo. Un corte nuevo exige al menos N respuestas que no estén en ningún corte publicado antes, incluidos los retirados, porque alguien pudo haber guardado una captura. Se cuenta por la clave de cada respuesta. Si no llega, el botón Publicar dice cuántas faltan.\n\n5. La guía de uso de la demo dice publicar una vez, al terminar las 10 jornadas. El guion de la demo incluye un segundo corte: el encuestador que vuelve después de meses sin señal (P4) sincroniza; el panel de control muestra cuántas respuestas llegaron después del último corte y las fechas en que se tomaron; coordinación publica el corte 2.\n\n6. Pruebas aisladas de la regla, cada una con su frontera:\n   - total N-1: no publica / N: publica;\n   - localidad N-1: oculta / N: visible;\n   - opción de la versión 2 con base N-1: oculta;\n   - corte nuevo con N-1 nuevas: rechazado / N: aceptado;\n   - Retirar y publicar un corte nuevo con N-1 nuevas respecto del retirado: rechazado;\n   - un reenvío duplicado del outbox no cambia el total.\n\n   Estas pruebas responden a R2 (qué modelo malo pasaría la métrica). Un control que mire sólo el total, sólo la primera publicación o sólo el corte vigente las falla.\n\n7. Riesgos conocidos, escritos en el normalizado y sin arreglo en la PoC:\n   - Las N nuevas pueden haber contestado todas lo mismo.\n   - La cantidad de una localidad puede subir de a una entre cortes.\n   - De una localidad oculta se puede deducir su cantidad (no lo que contestó nadie) restando del total, cosa que CMS no aceptaría.\n\n   La justificación sale de la guía británica: la resta es un riesgo en muestras chicas sin ponderar, y acá los datos son simulados.\n\nPara el desarrollador: la regla entra en una página del README del ejemplo, con la tabla de fuentes (3 en el Reino Unido, 5 en la ley británica para empresas, 1 a 10 prohibidos por CMS, menos de 16 suprimidos por CDC, y el art. 10 de la Ley 17.622 en Argentina) y con el número como constante.",
+    "vuelve_al_po": [],
+    "impacto_en_plan": "El framework no cambia. Lo que demuestra del framework son garantías que ya existen en EnvioDeRespuesta: ClaveIdempotencia (sin duplicados), VersionDefinicion (base por versión) y RegistradaEn (fecha de toma contra fecha de llegada). Conviene una prueba de punta a punta del producto, «un reenvío no cambia lo publicado», como evidencia.\n\nUnidades del producto (servidor y paneles):\n- (a) Cálculo de agregados con mínimo N y base por versión. Mediano.\n- (b) Cortes fijos con Publicar y Retirar, más el control de N nuevas por clave. Chico a mediano.\n- (c) Página pública sin sesión que muestra el corte vigente. Chico; ya estaba en §6.8.\n- (d) En el panel de control, el contador de llegadas después del último corte, con su fecha de toma. Chico.\n- (e) Pruebas de frontera de la regla. Chico.\n- (f) Guion de demo con un segundo corte por respuestas tardías. Chico; depende de lo que se decida en P4 y de la semilla de datos simulados.\n- (g) Página del README del ejemplo con la regla y las fuentes. Chico.\n\nSe cierran TS-2 a TS-5 y D-10 con la delegación del PO. TS-4 queda contrastado con fuentes. La mesa T1-11 ya no tiene que fijar el número, pero sí decir qué pasa si el servidor rechaza o saca una respuesta ya incluida en un corte.\n\nDependencias: INFRA sólo por P5 (el panel público queda en internet: sólo datos simulados). El PO no tiene nada pendiente en P1.",
+    "riesgos": "- Las rendijas aceptadas (respuestas nuevas todas iguales, localidad que sube de a una, cantidad deducible de una localidad oculta) sólo importan con datos reales. Como el panel público estará en internet (P5) y P2 quizá pida nombre, DNI y correo, la PoC tiene que usar sólo datos simulados, y el README tiene que decir que la regla es didáctica y no reemplaza un análisis de confidencialidad.\n- Si T1-11 decide que el servidor puede quitar respuestas ya aceptadas, los cortes dejan de ser acumulativos, y el control de «N nuevas» tiene que contar también las salidas.\n- Si alguien sube N a 10 u 11, más localidades quedan ocultas en las demos con pocos datos.\n- Las cifras de Eurostat, CDC WONDER e Islandia no las abrí: no se citan como verificadas.",
+    "preguntas_abiertas": [
+     "¿El panel público muestra sólo el corte vigente o también los anteriores? La comisión recomienda sólo el vigente, con una nota de que reemplaza al corte anterior. Mostrar el historial hace la resta trivial.",
+     "Dentro del total, ¿se suprime también el recuento de una opción con 1 a N-1 elecciones (por ejemplo, «moto: 2»), como haría CMS? La comisión no lo propone, porque no hay cruce con nada que identifique, pero es una decisión de la mesa.",
+     "Para T1-11: qué pasa con un corte si el servidor rechaza o retira después una respuesta que ya entró en él.",
+     "¿N = 5 o 10? Las dos opciones son defendibles con las fuentes. La comisión recomienda 5 como constante configurable."
+    ]
+   },
+   "P2": {
+    "frente": "P2 · Datos de la persona encuestada (nombre, DNI, correo o teléfono, para no repetir la encuesta)",
+    "resumen": "El PO pidió nombre, DNI y correo «mas que nada para no repetir la encuesta», y delegó averiguar qué se hace; si no convenía, pedir «solo el correo o el telefono». La ley argentina saca a las encuestas de su alcance sólo mientras las respuestas no se puedan atribuir a una persona (art. 28 de la Ley 25.326). Si se pide un dato que identifica, rige la ley entera: hay que informar a la persona y pedirle consentimiento, pedir sólo lo necesario, cuidar la seguridad y borrar el dato cuando ya no sirve. Ni el DNI ni el teléfono ni el correo son «datos sensibles» para esa ley. Con varios teléfonos que toman encuestas sin señal y sincronizan días o meses después, ningún dato evita que dos encuestadores tomen dos veces a la misma persona: lo único posible es detectar la repetición en el servidor, al sincronizar, y contarla una sola vez. Dentro de lo que el PO delegó, la comisión propone pedir sólo el teléfono, como dato facultativo (la persona puede no darlo) y con un paso de consentimiento. El servidor lo guarda como una huella con clave para encontrar repetidos y lo borra al cerrar la encuesta. Sacar el nombre y el DNI queda dentro de la delegación. Lo que vuelve al PO es confirmar que «no repetir» significa «no contar dos veces».",
+    "hallazgos": [
+     {
+      "afirmacion": "El PO, literal: «si, y el dni y el correo , mas que nada para no repetir la encuesta, - ahora pienso para este tipo de encuesta no se que se hace al respecto , vos podes ver que se hace al respecto , sino conviene pedir solo el correo o el telefono». Delega averiguarlo, y las dos salidas que nombra son su primera idea o «solo el correo o el telefono».",
+      "fuente": "UICascaron-Framework/UICascaron/Ejemplos/EncuestaMovilidadUrbana/EncuestaMovilidadUrbana.Documentacion/PROMPTs/00-Fase-Previa/01-Relevamiento/OUTPUTs/05-respuestas.md:14",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "La idea del PO dice que el encuestador «Toma las encuestas en la calle, con o sin señal». Es una toma en la calle, parecida a las encuestas de interceptación, y no una encuesta domiciliaria con una muestra de hogares. Por eso la misma persona puede cruzarse con dos encuestadores.",
+      "fuente": "…/01-Relevamiento/INPUTs/Idea-Inicial-V1/Idea-Inicial.md:58",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Lo que se publica son sólo números agregados («nunca una respuesta suelta»). Ningún resultado usa nombre, DNI, correo ni teléfono: esos datos servirían sólo para controlar repetidos, nunca para los resultados.",
+      "fuente": "…/01-Relevamiento/INPUTs/Idea-Inicial-V1/Idea-Inicial.md:72",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Antes de esta ronda, la idea (pendiente, palabra del PO) proponía una encuesta anónima, sin nombre. El agente en rol, la pregunta P2 (recomendación A) y la evaluación de la fase 999 recomendaron lo mismo. El refutador de la fase 999 advirtió que «anónima» exagera: con fecha, hora, encuestador, edad y localidad, una respuesta ya puede señalar a alguien. Todo eso es trabajo de agentes, y el PO lo cambió con su «si».",
+      "fuente": "…/Idea-Inicial.md:200 · …/OUTPUTs/05-preguntas.md:50-63 · evaluación fase 999 (wssf2mr60.output, ítem P2 del refutador)",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "El framework ya evita los duplicados técnicos: cada respuesta lleva una clave de idempotencia (un número único que se genera al crearla), y el receptor descarta lo que llega dos veces con la misma clave. Eso evita contar dos veces un reenvío. No detecta a una misma persona encuestada dos veces, porque esas son dos respuestas con claves distintas. La decisión D-14 del integrador («un duplicado cuenta una vez») habla del primer caso.",
+      "fuente": "UICascaron/Demo/src/FrameworkConcept.Core/Contracts/Encuestas/EnvioDeRespuesta.cs:8 · Framework-APP.md:281-282 · 02-Integrador/Documento-Integrador.md:145",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "La demo del framework no cifra la base local del teléfono. La guía recomienda SQLCipher (una versión cifrada de la base SQLite) cuando se guardan datos de personas, y deja la decisión al producto (D-N4-3: no cifrar; SQLCipher con la clave en el Keystore; o cifrar sólo los datos sensibles).",
+      "fuente": "UICascaron/MAUI-Framework-Developer-Guide.md:1152 y :1496 · Framework-APP.md:290",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Ley 25.326, art. 28 (título «Archivos, registros o bancos de datos relativos a encuestas»), inciso 1: «Las normas de la presente ley no se aplicarán a las encuestas de opinión, mediciones y estadísticas relevadas […] en la medida que los datos recogidos no puedan atribuirse a una persona determinada o determinable.» Inciso 2: «Si en el proceso de recolección de datos no resultara posible mantener el anonimato, se deberá utilizar una técnica de disociación, de modo que no permita identificar a persona alguna.»",
+      "fuente": "https://www.argentina.gob.ar/normativa/nacional/64790/texto",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Ley 25.326, art. 2: un dato personal es «Información de cualquier tipo referida a personas físicas o de existencia ideal determinadas o determinables». Los datos sensibles son los que revelan origen racial y étnico, opiniones políticas, convicciones religiosas, filosóficas o morales, afiliación sindical, salud o vida sexual. El DNI, el correo y el teléfono son datos personales, pero no sensibles. La disociación es «Todo tratamiento de datos personales de manera que la información obtenida no pueda asociarse a persona determinada o determinable».",
+      "fuente": "https://www.argentina.gob.ar/normativa/nacional/ley-25326-2000-64790/actualizacion y https://www.argentina.gob.ar/normativa/nacional/64790/texto",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Ley 25.326: los datos deben ser «ciertos, adecuados, pertinentes y no excesivos» para la finalidad (art. 4 inc. 1) y no pueden usarse para otros fines (inc. 3). Se destruyen cuando dejan de ser necesarios (inc. 7). Hace falta consentimiento libre, expreso e informado (art. 5). Antes de recabar los datos hay que informar la finalidad y los destinatarios, quién es el responsable, si la respuesta es obligatoria o facultativa, qué pasa si no se da el dato, y los derechos de acceso, rectificación y supresión (art. 6). Hay que tomar medidas de seguridad y confidencialidad (arts. 9 y 10). Ceder los datos a otro pide el consentimiento de la persona, salvo que estén disociados (art. 11). Está prohibido transferir datos a países sin protección adecuada (art. 12). Lo leí en el texto oficial, pero la herramienta devolvió resúmenes con fragmentos literales, no el texto completo de cada artículo.",
+      "fuente": "https://www.argentina.gob.ar/normativa/nacional/ley-25326-2000-64790/actualizacion",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "AEPD y EDPS (autoridades de protección de datos de España y de la Unión Europea), «Introducción al hash como técnica de seudonimización»: con un ordenador que calcula «más de 1 millón de hashes por segundo, se puede crear un diccionario para todos los hashes posibles de los teléfonos de un operador dado en menos de 20 segundos». Entonces «se puede recuperar la información referenciada por el hash» (p. 11). Nombra al DNI como identificador unívoco (p. 12). Sobre las claves dice: «El trabajar entornos distribuidos podría aumentar dicho riesgo» (p. 15). Un hash simple del DNI o del teléfono no anonimiza: es una seudonimización reversible.",
+      "fuente": "https://edps.europa.eu/sites/edp/files/publication/19-10-30_aepd-edps_paper_hash_es.pdf",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Los números de DNI argentinos son a lo sumo unos 100 millones (8 dígitos). Al ritmo que da la AEPD, un millón por segundo, el diccionario de todos los hashes de DNI se arma en unos 100 segundos. Un hash sin clave secreta del DNI no protege nada.",
+      "fuente": "cálculo propio sobre la cifra de la AEPD (p. 11)",
+      "tipo": "inferencia"
+     },
+     {
+      "afirmacion": "La ENMODO del AMBA es una encuesta domiciliaria: se visita una muestra de hogares (22.500 en 2008-2010, según CEPAL) y se registran los viajes del día anterior de todos sus integrantes. En ese diseño no se repite porque cada hogar sale sorteado una sola vez, sin pedir el DNI. No pude abrir el documento metodológico, así que no verifiqué cómo maneja los datos de contacto ni la supervisión telefónica.",
+      "fuente": "Sólo en resultados de búsqueda, sin abrir: https://www.cepal.org/sites/default/files/presentations/buenos-aires-hugo-terrile.pdf · https://ri.conicet.gov.ar/items/d2728c0f-14ce-4b95-8fe3-89b18f3361c1/full [SIN VERIFICAR]",
+      "tipo": "conocimiento_general"
+     },
+     {
+      "afirmacion": "En las encuestas de hogares la supervisión es una tarea aparte de la del encuestador: el supervisor verifica, a veces volviendo a contactar al hogar, que la visita se hizo. Para eso se usan datos de contacto, como el teléfono. Una ponencia sobre la Encuesta Anual de Hogares de Buenos Aires lo describe, pero no la abrí.",
+      "fuente": "Sólo en resultados de búsqueda: https://www.aacademica.org/xiijornadasaepa/28.pdf [SIN VERIFICAR]",
+      "tipo": "conocimiento_general"
+     },
+     {
+      "afirmacion": "En las encuestas de interceptación (en paradas, terminales o a bordo), el control habitual de repetidos es una pregunta filtro al empezar («¿Ya respondió esta encuesta?») más la supervisión de campo, no un documento de identidad. No encontré una fuente que lo diga: las síntesis TCRP 63 y 138 (National Academies) aparecieron en la búsqueda, pero su sitio bloqueó la lectura.",
+      "fuente": "https://nap.nationalacademies.org/catalog/13866/on-board-and-intercept-transit-survey-techniques (no se pudo abrir el texto) [SIN VERIFICAR]",
+      "tipo": "conocimiento_general"
+     },
+     {
+      "afirmacion": "El DNI argentino no tiene dígito verificador, a diferencia del CUIL/CUIT. En el teléfono sólo se puede validar el formato (7 u 8 dígitos), no que el número sea real. El correo tampoco se puede confirmar sin señal, porque no se puede mandar un mensaje de prueba.",
+      "fuente": "sin fuente abierta [SIN VERIFICAR]",
+      "tipo": "conocimiento_general"
+     },
+     {
+      "afirmacion": "La lista argentina de países con protección adecuada está en la Disposición 60-E/2016, modificada por la Resolución AAIP 34/2019. Para mandar datos a países que no están en la lista, se aprobaron contratos modelo. No abrí la lista vigente. Tampoco verifiqué si pasar los datos por el túnel de REF-0002 (donde se descifra la conexión) cuenta como transferencia internacional.",
+      "fuente": "Sólo en resultados de búsqueda: https://www.argentina.gob.ar/normativa/nacional/267922/texto · https://www.argentina.gob.ar/transferencias-internacionales [SIN VERIFICAR]",
+      "tipo": "conocimiento_general"
+     },
+     {
+      "afirmacion": "Con teléfonos que trabajan sin señal y sincronizan días o meses después (P4), en el momento de tomar la encuesta un encuestador no puede saber qué tomaron los demás. Ningún dato evita tomar dos veces a la misma persona. Lo único posible es: (a) avisar en el acto si ese mismo teléfono ya la tomó; (b) detectarlo en el servidor al sincronizar y contarla una sola vez. Que una respuesta llegue meses después no autoriza a rechazarla: hay que marcarla y conservarla.",
+      "fuente": "05-respuestas.md:18 (P4) · Idea-Inicial.md:70",
+      "tipo": "inferencia"
+     },
+     {
+      "afirmacion": "Cómo se burla cada dato (R2): quien inventa un correo o un teléfono pasa el control sin problema, y el correo además se dicta mal en la calle y mucha gente tiene varios. El nombre no sirve para detectar repetidos, porque hay homónimos y se escribe de muchas maneras. El DNI es el dato más difícil de esquivar si la persona es honesta, pero es el que más rechazo genera y el que más daño hace si se filtra. Ninguno detecta a quien quiere repetir de mala fe. Sí detectan la repetición involuntaria, que es el caso real en una toma en la calle.",
+      "fuente": "razonamiento propio sobre los hallazgos anteriores",
+      "tipo": "inferencia"
+     }
+    ],
+    "opciones": [
+     {
+      "opcion": "1. Nombre + DNI + correo (primera idea del PO)",
+      "a_favor": "Es lo que pidió el PO. El DNI es la mejor clave para detectar repetidos y deja ver la validación de un campo numérico.",
+      "en_contra": "Son tres identificadores para una sola finalidad, y el nombre no sirve para detectar repetidos: choca con «no excesivos» (art. 4 inc. 1). Saca a la encuesta de la excepción del art. 28 y obliga a cumplir la ley entera. El dato más delicado (el DNI) queda meses en teléfonos que la demo no cifra. Un hash sin clave del DNI se revierte en minutos (AEPD). En la calle aumenta el rechazo. Es lo que más cuesta proteger, con internet de por medio (P5)."
+     },
+     {
+      "opcion": "2. Sólo el correo",
+      "a_favor": "Está dentro de lo que el PO delegó. Sirve para volver a contactar a la persona y se puede validar el formato. Mucha gente lo da con menos reparo que el DNI.",
+      "en_contra": "Detecta mal los repetidos: hay gente con varios correos, se dicta con errores en la calle y no se puede confirmar sin señal. Hay que normalizarlo (pasar a minúsculas, quitar espacios), y aun así quedan variantes. Requiere el mismo consentimiento y la misma protección que el teléfono."
+     },
+     {
+      "opcion": "3. Sólo el teléfono (recomendada)",
+      "a_favor": "Está dentro de lo que el PO delegó. Cada persona suele tener un solo celular, y los dígitos se dictan bien. Sirve para lo que se usa en las encuestas reales: volver a llamar para supervisar. Muestra el framework: validar y normalizar un campo en el teléfono sin señal, avisar en el acto si el mismo teléfono ya tomó ese número, y detectar repetidos entre teléfonos al sincronizar.",
+      "en_contra": "Quien no quiere darlo, o lo inventa, escapa del control. Un número puede ser compartido o cambiar. La normalización de los números argentinos (0, 15, +54 9) tiene casos raros. Sigue siendo un dato personal: requiere consentimiento, cifrado en el teléfono y borrado al cerrar."
+     },
+     {
+      "opcion": "4. Sólo un identificador seudonimizado (por ejemplo, un hash del DNI)",
+      "a_favor": "Detecta repetidos sin guardar el DNI legible.",
+      "en_contra": "Un hash sin clave se revierte armando un diccionario, en segundos o minutos (AEPD p. 11). Con clave, la clave tendría que estar en todos los teléfonos para calcularlo sin señal, y la AEPD advierte que repartirla aumenta el riesgo (p. 15). Sigue siendo un dato personal seudonimizado, no anónimo. Le explica poco al desarrollador y es más difícil de probar. Si se usa, conviene calcularlo en el servidor con una clave que no salga de ahí, y eso ya forma parte de la opción 3."
+     },
+     {
+      "opcion": "5. Ningún dato: control por diseño (pregunta filtro «¿Ya respondió esta encuesta?» y supervisión)",
+      "a_favor": "Es lo más simple y lo que más se parece a la práctica de las encuestas en la calle. Mantiene la excepción del art. 28 y no deja datos personales en los teléfonos ni en internet.",
+      "en_contra": "Choca con el pedido del PO («para no repetir la encuesta»), así que no lo decide la mesa. No muestra la detección de repetidos al sincronizar."
+     }
+    ],
+    "propuesta": "Lo que la mesa aplicaría, dentro de lo que delegó el PO («sino conviene pedir solo el correo o el telefono»):\n\n1. Dato pedido: sólo el teléfono celular de la persona encuestada, facultativo. El encuestador marca «no quiso darlo» y la respuesta cuenta igual. No se pide nombre, DNI ni correo. Motivo: es el único de los tres que sirve a la vez para detectar repetidos y para volver a llamar en la supervisión, y la ley pide datos «no excesivos» (art. 4 inc. 1).\n\n2. Paso de consentimiento antes del paso 1 del cuestionario, con el texto que pide el art. 6:\n   - para qué se pide el teléfono: detectar respuestas repetidas y, como mucho, una llamada de verificación;\n   - quién lo ve: sólo coordinación;\n   - que darlo es facultativo y que, si no lo da, no pasa nada;\n   - que el número se borra al cerrar la encuesta;\n   - cómo pedir verlo, corregirlo o borrarlo.\n   El encuestador lo lee y marca «aceptó». Sin esa marca no se guarda el teléfono.\n\n3. Reglas del campo, que valen igual en el teléfono y en el servidor:\n   - normalizar a dígitos y a una forma única (+54 9, código de área y número, sin 0 ni 15);\n   - largo válido;\n   - el mensaje de la regla se muestra antes de responder, como las demás reglas de la idea.\n\n4. Repetidos en el propio teléfono: si ese mismo teléfono ya guardó una respuesta con el mismo número en la misma encuesta, aparece el aviso «posible repetida». El encuestador decide si sigue. Funciona sin señal.\n\n5. Repetidos entre teléfonos, en el servidor al sincronizar:\n   - el servidor calcula una huella con clave (HMAC-SHA256: un hash con una clave secreta que nunca sale del servidor) del número normalizado;\n   - si la huella ya existe en esa encuesta, la respuesta se acepta y se marca «posible repetida»; nunca se rechaza, porque puede llegar meses después (P4);\n   - coordinación resuelve en su panel cuál cuenta;\n   - los resultados cuentan una sola por huella;\n   - el número legible vive en una tabla aparte, que sólo ve coordinación, y se borra al cerrar la encuesta (art. 4 inc. 7). No entra nunca en los resultados ni en el panel público.\n\n6. En el teléfono, el número queda cifrado mientras espera señal, que puede ser meses. Opción D-N4-3: SQLCipher para toda la base, o cifrar sólo ese campo. La elige la mesa del framework, porque la demo hoy no cifra.\n\n7. Publicación en internet (P5):\n   - el panel de control exige ingreso;\n   - el panel público muestra sólo agregados, con el mínimo de P1;\n   - la demo pública se carga con personas ficticias. Si se encuestara a gente real, rige todo lo anterior, y además hay que revisar si el paso por REF-0002 cuenta como transferencia internacional (art. 12).\n\n8. Prueba aislada (R4):\n   - dos teléfonos simulados toman respuestas sin señal con números repetidos sembrados, escritos de distintas maneras (con 0 y 15, con +54 9, con espacios), y sincronizan con días de diferencia;\n   - medida: se detecta el 100 % de los repetidos sembrados y hay 0 falsas alarmas entre números distintos;\n   - además: el número legible no aparece en los resultados ni en el panel público, y desaparece después del cierre.\n   El «0 repetidos» solo no prueba nada (R2): un sistema que nunca detecta también da 0. Por eso la prueba siembra repetidos conocidos.",
+    "vuelve_al_po": [
+     "Confirmar qué quiere decir «para no repetir la encuesta». Con teléfonos sin señal que sincronizan días o meses después, no se puede impedir que dos encuestadores tomen a la misma persona. Lo que la PoC puede hacer es avisar en el acto si el mismo teléfono ya la tomó, y en el servidor marcarla «posible repetida» y contarla una sola vez. Además, si el teléfono es facultativo, quien no lo dé queda fuera de ese control. Si el PO quiere que se cuente una sola vez a todos, el teléfono tendría que ser obligatorio, con más rechazos en la calle y la obligación de avisarlo en el consentimiento (art. 6). La mesa recomienda facultativo.",
+     "Sólo si el PO insiste en su primera idea («si, y el dni y el correo»): la comisión propone, dentro de su «sino conviene pedir solo el correo o el telefono», dejar afuera el nombre y el DNI. El nombre no sirve para detectar repetidos. El DNI es el dato más delicado, un hash sin clave suyo se revierte en minutos y quedaría meses en teléfonos sin cifrar. No hace falta preguntarle de nuevo: se le informa, y el PO puede revertirlo."
+    ],
+    "impacto_en_plan": "Unidades nuevas o que cambian:\n\nProducto:\n- Paso de consentimiento declarado en el cuestionario. Chico. Depende de cómo se resuelva P3, porque el paso y el campo tienen que poder declararse en la definición del formulario.\n- Campo teléfono facultativo, con normalización y validación compartidas entre el teléfono y el servidor. Chico.\n- Huella con clave y marca «posible repetida» en el receptor. Mediano.\n- Vista de repetidos en el panel de control y conteo de una por huella en los resultados. Chico a mediano.\n- Tabla de contacto aparte y su borrado al cerrar la encuesta. Chico.\n\nFramework, o producto apoyado en el framework:\n- Aviso local de «posible repetida» con una consulta a la base del teléfono, sin señal. Chico. Sirve como ejemplo de regla de unicidad local para el desarrollador.\n- Cifrado de los datos personales en el teléfono (D-N4-3: SQLCipher o cifrar el campo). Mediano. Hoy la demo no cifra, y P4 (meses sin señal) lo vuelve necesario si hay un dato personal. Si se agrega SQLCipher, hay que consultar antes de sumar la dependencia (versión fija).\n- Opcional: que la respuesta del receptor al outbox (la cola de envíos pendientes del teléfono) pueda traer un estado «aceptada con observación». Chico. Sólo si se quiere mostrar la marca en el teléfono.\n\nPrueba:\n- Repetidos sembrados entre dos teléfonos simulados. Chico.\n\nCambios en la documentación:\n- TS-1 del integrador pasa de «anónima» a «teléfono facultativo con consentimiento».\n- La respuesta deja de ser anónima.\n- D-14 se aclara: distingue el duplicado técnico (la misma respuesta reenviada) de la persona repetida.\n\nDependencias:\n- P3 (cómo se define el cuestionario).\n- P4 (sin límite de fechas, más cifrado).\n- P5 e INFRA (túnel de REF-0002: el panel de control con ingreso, la demo pública con datos ficticios).\n- PO: sólo la confirmación del sentido de «no repetir».",
+    "riesgos": "- Detección incompleta. El teléfono facultativo o inventado deja repetidos sin detectar. Hay que declararlo como límite y no venderlo como garantía.\n- Normalización de números argentinos. Los casos de 0, 15 y +54 9 pueden dar falsas alarmas o dejar pasar repetidos. Si se usa una biblioteca (por ejemplo libphonenumber), es una instalación nueva que hay que consultar.\n- Un dato personal meses en el teléfono. Sin cifrado local, perder un teléfono expone números junto con hábitos de viaje, edad y localidad.\n- Internet. REF-0002 descifra el tráfico en su red: puede contar como transferencia internacional (art. 12), y eso no está verificado. Una mala configuración del panel de control expondría la tabla de contacto.\n- Si alguien usa el ejemplo publicado con personas reales sin el paso de consentimiento, incumple los arts. 5 y 6. La guía debe decirlo.\n- Repo público. Las semillas y las pruebas deben usar números ficticios, nunca reales.\n- La práctica de las encuestas de interceptación y de la ENMODO quedó sin verificar en una fuente abierta: el sitio de las síntesis TCRP bloqueó la lectura, y la ENMODO apareció sólo en resultados de búsqueda.",
+    "preguntas_abiertas": [
+     "¿La PoC publicada encuestará sólo a personas ficticias, o también a gente real en una prueba de campo? Cambia cuánto pesa la ley.",
+     "¿Pasar los datos por el túnel de REF-0002 cuenta como transferencia internacional según el art. 12 y la Disposición 60-E/2016 (modificada por la Res. AAIP 34/2019)? No se verificó.",
+     "¿Cifrado de la base local completa (SQLCipher) o sólo del campo teléfono? Lo decide la mesa del framework (D-N4-3).",
+     "¿Hace falta una llamada de supervisión real en la PoC, o alcanza con declarar que el teléfono la permitiría? La comisión propone declararla sin construirla.",
+     "¿Conviene sumar la pregunta filtro «¿Ya respondió esta encuesta?», que es barata y realista? Queda sin verificar en una fuente."
+    ]
+   }
+  },
+  "refutacion": {
+   "frentes": [
+    {
+     "frente": "P1 · Publicación de resultados (delegada por el PO a la mesa)",
+     "veredicto": "se_sostiene_con_ajuste",
+     "objeciones": [
+      "La razón principal para revivir las publicaciones sucesivas no se sostiene. La comisión dice que una sola publicación al final «choca con P4». Pero la frase del PO en P4 («puede estar meses, recoleta los datos vuelve y sincroniza sus datos», 05-respuestas.md:16) habla de cuánto puede trabajar el encuestador sin señal, no de cuándo se publica. Con O1, «al terminar» puede querer decir «después de que vuelven todos los encuestadores», y el caso del Amazonas igual se ve. La 999 ya había advertido que publicar varias veces «está permitido, pero no está pedido» (wssf2mr60.output, refutacion.preguntas[0].premisa_compartida). Elegir cortes entra en la delegación del PO («lo que mejor convenga para demostrar el funcionamiento del framework»), pero hay que justificarlo como decisión de demo, no como algo que exige P4.",
+      "Lo que muestra del framework la llegada tardía (la sincronización después de meses, RegistradaEn contra la fecha de llegada, sin duplicados) ya se ve en el seguimiento del panel de control. El segundo corte agrega lógica del producto (fotos fijas, lista de claves por corte, control de N nuevas contra todos los cortes y el contador), no más framework. Decir que con O1 «el escenario más lindo de la PoC queda afuera» exagera. El costo de O2 está declarado, unidades (a) a (g), pero todo ese andamiaje va contra «ni 100% cerrado» y «ejercicio academico sencillo».",
+      "El razonamiento de las opciones no cierra: a O1 se le cobra «si se retira por un error, no se puede corregir», y O2 tiene el mismo problema. Un corte corregido que saca respuestas no trae ninguna nueva, así que la regla de «al menos N nuevas» lo rechaza. Y volver a publicar el corte retirado vuelve a publicar el error. La comisión lo deja como pregunta para T1-11, pero no lo descuenta de la comparación.",
+      "La justificación de los riesgos aceptados se apoya en la guía británica, y esa guía dice lo contrario. Leída entera, la frase «Differencing is only a disclosure risk for small samples where unweighted values are provided» pone a esta PoC (muestra chica, valores sin ponderar) justo dentro del caso de riesgo. Lo que justifica aceptar la resta es que los datos son simulados y que el PO dijo «no tiene que ser realista», no la guía.",
+      "Se traslada una constante de un caso a otro sin decirlo (R4). El 5 «de la ley británica» es la Statistics of Trade Act 1947, s. 9(5)(a), que prohíbe revelar «the number of returns received» de encuestas a empresas «if that number is less than five»: protege el secreto comercial de empresas, no a personas. Para encuestas sociales a personas, la misma guía usa 3 cuando el curioso puede saber quién respondió, y 2 cuando no. El 5 se puede elegir como margen conservador y didáctico, pero en el README tiene que figurar así, no como «respaldo oficial» para personas. Lo mismo vale para CMS: su política se aplica a archivos sanitarios identificables de Medicare.",
+      "Nit: que el framework «garantiza» que cada respuesta cuenta una sola vez es cierto a medias. El framework pone la ClaveIdempotencia y reintenta siempre con la misma clave, pero quien descarta el duplicado es el receptor, que es del servidor y por lo tanto del producto (REF-0005:253, «Servidor y base de datos … Fuera del framework; recibe el outbox»). La prueba de punta a punta «un reenvío no cambia lo publicado» prueba el producto apoyado en el contrato, y así hay que presentarla."
+     ],
+     "errores_de_hecho": [
+      "«Ninguna fuente usa menos de 3.» Falso según la misma guía británica que cita la comisión: «When the intruder does not have response knowledge, cells based on two or more respondents are not considered a disclosure risk», y para tablas de submuestras «Tables must have at least 2 units contributing to any non-zero cell» (https://analysisfunction.civilservice.gov.uk/policy-store/statistical-disclosure-control-for-tables-produced-from-surveys/). El rango oficial abierto va de 2 a 16, no de 3 a 16.",
+      "«El gobierno británico usa 3 en encuestas sociales»: le falta la condición. El 3 rige «When the intruder may have response knowledge» (cuando el curioso puede saber quién respondió); si no, alcanza con 2. Misma URL.",
+      "Atribución invertida: «La justificación sale de la guía británica: la resta es un riesgo en muestras chicas sin ponderar». La guía no justifica aceptar el riesgo; dice que ese es el caso donde hay riesgo (misma URL, sección Magnitude tables de encuestas sociales). Lo que se cita es correcto; la conclusión que se saca de la cita, no.",
+      "Verificado y correcto: CMS por ResDAC («containing a value of 1 to 10 can be reported directly» en la negativa, cero permitido, prohibidos los porcentajes y las fórmulas que dejen deducir 1 a 10, supresión de una segunda celda; https://resdac.org/node/1506). CDC: «Statistics based on counts below 16 are not shown», que vale para recuentos y tasas, con los dos motivos (https://cdc.gov/united-states-cancer-statistics/technical-notes/suppression.html). Las citas locales también cierran: EnvioDeRespuesta.cs:5-23, REF-0005:252-253 y :467-468, Idea-Inicial.md:30, :41 (10 jornadas), :43 (2.000), :156 y :193. El art. 10 de la Ley 17.622 no lo reabrí."
+     ],
+     "premisa_compartida": "La comparten la pregunta P1 de la ronda 05, la evaluación 999 y la comisión: el riesgo que hay que tapar es reconocer a alguien por celdas chicas y por la resta entre publicaciones, y la herramienta es un mínimo por grupo. La comisión suma otra premisa propia: que P4 obliga a publicar más de una vez. Leyendo las fuentes enteras, la primera se sostiene como ejercicio didáctico, con dos matices. Primero, para personas la guía británica pide 3 (o 2), así que el 5 es conservador y está trasladado de la ley de empresas. Segundo, lo único que se publica por localidad es la cantidad de encuestados, que casi no revela atributos de nadie: el mínimo por localidad protege poco, pero no cuesta nada y ya estaba en la idea. La segunda premisa no se sostiene: P4 habla de la sesión sin señal, no de la publicación. Publicar en cortes es una decisión de demo que la mesa puede tomar, pero no algo que exija el PO.",
+     "ajuste": "Mantener el mínimo general configurable N = 5, con base por versión y con las pruebas de frontera; eso está bien. Corregir el README y el normalizado en cuatro puntos: (1) el rango oficial abierto es de 2 a 16; (2) para personas, la guía británica usa 3, o 2 sin conocimiento de quién respondió, y el 5 se elige como margen didáctico y conservador, aclarando que la cifra de la Statistics of Trade Act protege empresas; (3) la resta se acepta porque los datos son simulados y el PO no pide realismo, no porque lo diga la guía británica; (4) sacar «choca con P4» como motivo. Para los cortes, elegir y justificarlo como decisión de demo, entre dos variantes: (a) la más simple, O1 publicando al cierre, después de que vuelvan los encuestadores, con la llegada tardía mostrada en el seguimiento, que ya demuestra el framework; o (b) O2 recortado, con un solo segundo corte en el guion y la regla de N nuevas contadas después del filtro de repetidos de P2, sin construir más. En los dos casos, anotar que corregir un corte después de un Retirar no está resuelto y pasa a T1-11.",
+     "vuelve_al_po_faltante": []
+    },
+    {
+     "frente": "P2 · Datos de la persona encuestada (nombre, DNI, correo o teléfono, para no repetir la encuesta)",
+     "veredicto": "se_sostiene_con_ajuste",
+     "objeciones": [
+      "La comisión pone «facultativo» en el vuelve_al_po y, a la vez, lo aplica en el punto 1 de la propuesta. Si choca con «mas que nada para no repetir la encuesta», como reconoce la propia comisión, la propuesta tiene que dejarlo pendiente hasta que conteste el PO, o aplicarlo con aviso y vencimiento. No puede las dos cosas.",
+      "El PO pidió una averiguación: «vos podes ver que se hace al respecto». La respuesta central sobre la práctica de las encuestas en la calle (pregunta filtro y supervisión de campo, sin documento) quedó [SIN VERIFICAR]. Yo tampoco la pude abrir: el sitio de National Academies redirigió en cadena y la búsqueda no trajo una fuente que lo diga. Entonces lo que se le informe al PO tiene que decir que el teléfono es una elección razonada, no la práctica comprobada del rubro. Y la opción 5 (ningún dato, pregunta filtro) es justamente «lo que se hace» según el conocimiento general: el PO tiene que recibirla como resultado de su pedido, no sólo como opción descartada.",
+      "El alcance crece mucho para un «ejercicio academico sencillo» y una PoC «minimalista» (frase literal del PO, Idea-Inicial.md, anexo). Suma paso de consentimiento, normalización compartida, HMAC en el servidor, vista de repetidos, tabla de contactos con borrado, cifrado local (que es una dependencia nueva) y, como opcional, un estado «aceptada con observación» en el protocolo del outbox. Cada pieza está dimensionada, pero falta el total y falta decir cuáles demuestran el framework y cuáles son sólo producto. El framework lo muestran el aviso local sin señal, la regla compartida entre teléfono y servidor y el cifrado de la base local. El HMAC, la vista de repetidos y la tabla de contactos son del producto.",
+      "El HMAC (un hash con clave secreta) suma poco si el servidor igual guarda el número legible en una tabla aparte hasta el cierre: puede comparar números normalizados. Sólo se justifica si la huella sobrevive al borrado del número, y eso la propuesta no lo dice.",
+      "Choque con P4 que la propuesta no resuelve: «el número se borra al cerrar la encuesta», pero el PO aceptó que un encuestador vuelva y sincronice meses después. Si se cierra y se borra antes de que lleguen todos los teléfonos, las tardías no se pueden comparar. Hay que fijar que el borrado espera a que se vacíen los outbox de los encuestadores dados de alta, o conservar sólo la huella con clave hasta entonces.",
+      "Contradicción interna: «los resultados cuentan una sola por huella», automático, contra «coordinación resuelve en su panel cuál cuenta», manual. Hay que elegir una regla: contar una por huella mientras no haya resolución, y que coordinación sólo pueda cambiar cuál de las dos cuenta.",
+      "El segundo ítem del vuelve_al_po dice «no hace falta preguntarle de nuevo». Entonces no es una pregunta: es un aviso de una decisión delegada (sacar el nombre y el DNI entra en «sino conviene pedir solo el correo o el telefono»). Va como aviso, con la frase del PO al lado."
+     ],
+     "errores_de_hecho": [
+      "«D-N4-3 … La elige la mesa del framework.» La guía dice otra cosa: «La decide el producto según el dato; (b) cuando haya datos personales» (UICascaron/MAUI-Framework-Developer-Guide.md:1496), y «Es una decisión de producto (véase §6.8, D-N4-3)» (:1152). Con un teléfono guardado meses, la propia guía ya recomienda (b), SQLCipher con la clave en el Keystore. Decide el producto, o sea esta mesa, no la del framework.",
+      "«Toma las encuestas en la calle, con o sin señal» está en Idea-Inicial.md:59, no en :58 (nit de línea).",
+      "«En el teléfono sólo se puede validar el formato (7 u 8 dígitos)»: dudoso. En la numeración argentina, la característica más el número de abonado suman 10 dígitos, con características de 2 a 4 dígitos, así que el número local tiene de 6 a 8. Además, ENACOM está cambiando el plan de numeración (Res. 1369/2023). Esto sale sólo de resultados de búsqueda (documento argentino alojado en itu.int y notas de CABASE sobre la Res. 1369/2023), sin abrirlos [SIN VERIFICAR]. Como mínimo, la validación tiene que ser «10 dígitos nacionales» y la regla de normalización tiene que poder cambiarse, no quedar fija en el código.",
+      "Art. 28 de la Ley 25.326: verificado en https://www.argentina.gob.ar/normativa/nacional/64790/texto. La cita con «[…]» esconde que la excepción alcanza a «encuestas de opinión, mediciones y estadísticas relevadas conforme a Ley 17.622, trabajos de prospección de mercados, investigaciones científicas o médicas y actividades análogas». No cambia la conclusión. «Rige la ley entera» es una inferencia: lo que el inc. 2 pide literalmente, cuando no se puede mantener el anonimato, es una técnica de disociación. Los arts. 2, 4 (incs. 1, 3 y 7), 5 y 6 coinciden con lo que dice la comisión.",
+      "La cita de AEPD/EDPS («menos de 20 segundos», p. 11): confirmé que el documento existe y que tiene un apartado «Tratamiento del hash de números de teléfono», pero no abrí la página. No la contradigo; queda sin verificar de mi parte."
+     ],
+     "premisa_compartida": "La pregunta P2 de la ronda 05 («Lo que se pierde: no se puede … detectar si alguien respondió dos veces»), la 999 y la comisión comparten una premisa: no repetir la encuesta se logra con un dato que identifica a la persona. La pregunta misma le sugirió al PO esa idea, y el PO la tomó («mas que nada para no repetir la encuesta»). Leyendo las fuentes enteras, se sostiene a medias. El dato sólo detecta, y tarde, la repetición involuntaria de quien da un dato verdadero. Prevenirla en el momento es imposible con teléfonos sin señal (P4), y la práctica de la toma en la calle, sin documento, quedó sin verificar. Dentro de lo que delegó el PO («solo el correo o el telefono»), el teléfono es la mejor opción. Pero hay que presentarla como detección parcial, y el PO tiene que saber que el método sin datos no se pudo descartar con evidencia.",
+     "ajuste": "Aplicar sólo el teléfono, con consentimiento según el art. 6 y sin nombre ni DNI. Sacar el nombre y el DNI va como aviso al PO, porque entra en su delegación. Dejar «facultativo u obligatorio» pendiente del PO y no darlo por aplicado. Achicar al mínimo que demuestra el framework: normalización compartida entre teléfono y servidor (10 dígitos nacionales, regla configurable), aviso local sin señal, marca «posible repetida» en el servidor sin rechazar nunca, conteo de una por número normalizado y cifrado local según D-N4-3 (b), que decide el producto. Pasar el HMAC, la vista de resolución en el panel y el estado nuevo del outbox a «si sobra». Fijar que el borrado del número espera a que se vacíen los outbox, por P4. Corregir que D-N4-3 la decide el producto. Al informar al PO, decir que la práctica de la toma en la calle no se pudo verificar en fuente abierta.",
+     "vuelve_al_po_faltante": [
+      "La respuesta a su averiguación («vos podes ver que se hace al respecto»): no se pudo verificar en fuente abierta qué se hace en las encuestas en la calle. Según el conocimiento general, se usa una pregunta filtro («¿ya respondió?») más supervisión, sin pedir un documento. Esa opción (ningún dato) queda fuera de su «sino conviene pedir solo el correo o el telefono», así que la mesa no la puede elegir, pero el PO tiene que conocerla.",
+      "Que el teléfono sea facultativo choca con «mas que nada para no repetir la encuesta». La comisión ya lo pregunta, pero en la propuesta lo da por aplicado: tiene que quedar pendiente."
+     ]
+    }
+   ],
+   "cruces": "P1 × P2: (1) La regla de P1, «al menos N respuestas nuevas por clave», cuenta claves, no personas. Si P2 junta repetidos por teléfono, N claves nuevas pueden mover las cifras publicadas en menos de N personas, y la protección contra la resta se achica sin que nadie lo note. La regla tiene que contar las nuevas que cuentan después del filtro de repetidos. (2) Si una repetida que llega en el corte 2 se cruza con una del corte 1, ¿cuál cuenta? Si deja de contar la que ya estaba publicada, el corte 1 deja de ser acumulativo: es justo el riesgo que P1 dejó para T1-11, y P2 lo crea en la práctica. Regla sugerida: un corte congela el estado de los repetidos en el momento del corte, y lo que se resuelva después entra recién en el corte siguiente. (3) La vara de proporción es distinta en cada frente. P1 acepta rendijas «porque los datos son simulados», y P2 construye cumplimiento legal completo (consentimiento, HMAC, tabla aparte, borrado, cifrado) para datos que también van a ser ficticios en la demo pública. Hay que alinear: mostrar el patrón legal como guía para el desarrollador e implementar lo mínimo que demuestra el framework. (4) Coinciden en que ningún dato de contacto entra en los agregados ni en el panel público, y en que el panel público aplica el mínimo de P1. Cruce con el framework y con P4, que ninguno de los dos frentes vio: el contrato dice que «el receptor acepta versiones publicadas y no retiradas» (UICascaron/Demo/src/FrameworkConcept.Core/Contracts/Encuestas/EnvioDeRespuesta.cs:9-10, P13.4). Un encuestador que pasa meses sin señal (P4) puede volver con respuestas tomadas con una versión del cuestionario que se retiró mientras tanto (P3: cada edición se edita y se lanza). Así, el receptor rechazaría justo las tardías que P1 quiere mostrar en el corte 2 y que P2 dice que «nunca se rechazan». En el teléfono, el retiro sólo frena que se baje la definición, y la versión con respuestas pendientes se conserva (PoliticaDeDefiniciones.cs:13-31, :45-47); el problema está del lado del receptor. Es materia de T1-11 («qué hace el servidor con una respuesta que llega fuera de las reglas») y tiene que entrar en su orden del día.",
+   "faltantes": "Sin verificar por mí: el texto del art. 10 de la Ley 17.622 (no reabrí el sitio del INDEC); la cifra de AEPD/EDPS de «menos de 20 segundos» (el documento y el apartado sobre teléfonos existen, pero no abrí la página); la práctica de control de repetidos en las encuestas en la calle (National Academies redirigió dos veces y no se pudo leer; la búsqueda no trajo una fuente); el largo y la normalización de los números argentinos, y el estado de la Res. ENACOM 1369/2023 (sólo resultados de búsqueda); los datos de Eurostat, CDC WONDER e Islandia (siguen [SIN VERIFICAR], como dijo la comisión); si el receptor del servidor de la demo implementa de verdad el rechazo de versiones retiradas (lo vi sólo en el comentario del contrato, no en el código del servidor); y si el túnel de REF-0002 cuenta como transferencia internacional (art. 12). Gasto: 3 búsquedas y 6 lecturas de páginas, incluidas dos redirecciones sin contenido. Fuentes abiertas: https://analysisfunction.civilservice.gov.uk/policy-store/statistical-disclosure-control-for-tables-produced-from-surveys/ , https://cdc.gov/united-states-cancer-statistics/technical-notes/suppression.html , https://resdac.org/node/1506 , https://www.argentina.gob.ar/normativa/nacional/64790/texto . Archivos locales revisados: 05-respuestas.md (entero), 05-preguntas.md (P1 y P2), Idea-Inicial.md, Documento-Integrador.md:140-150, wssf2mr60.output (P1 y P2), EnvioDeRespuesta.cs, PoliticaDeDefiniciones.cs, Framework-APP.md:279-292, MAUI-Framework-Developer-Guide.md:1152 y :1496, REF-0005:250-261 y :465-469."
+  }
+ },
+ "B": {
+  "informes": {
+   "P3": {
+    "frente": "P3 · Quién arma y cambia el cuestionario",
+    "resumen": "Hoy la app ya arma las pantallas de la encuesta a partir de la definición. La definición es un JSON con pasos, preguntas, tipos y reglas, y un renderizador genérico en Razor dibuja cada control según el tipo de pregunta. No hay ninguna pregunta escrita en el código. Una definición nueva viaja firmada por el canal de actualización, el teléfono la baja y la próxima encuesta la usa: no se compila la app, no se publica contenido nuevo y no se reinstala nada. Lo que el PO llama «programar el formulario y compilar» no pasa hoy. Lo que sí hace falta es alguien del equipo que edite el JSON en el repo, pase la compuerta y publique. La comisión propone esto: el formato de definición y su validador quedan en el framework y se pueden usar como librería; la «edición» (Encuesta 2026) es un encuestaId nuevo que se arma y se valida antes de lanzarse, y dentro de esa edición sólo entran correcciones compatibles (v2), que es justo el caso foco. En el panel de control, que es del producto, va un editor en Blazor puro, en dos escalones: primero validar y ver la vista previa, después editar. No se adoptan SurveyJS Creator ni Form.io. Un editor en Blazor no necesita un paquete JavaScript propio: alcanza con el script del mismo Blazor.",
+    "hallazgos": [
+     {
+      "afirmacion": "El renderizador de la encuesta es genérico. No tiene preguntas escritas: recorre las preguntas del paso según la definición y elige el control por el tipo. «Una definición nueva (por ejemplo, la v2 con una pregunta más) se dibuja sin tocar este archivo ni publicar contenido nuevo.»",
+      "fuente": "UICascaron/Demo/src/FrameworkConcept.Content/Survey/EncuestaRenderer.razor:2-7 y 13-74",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "La página de la encuesta «NO tiene la encuesta compilada»: le pide la definición al cascarón (encuestas.getDefinicion) y la dibuja con el renderizador. «Corregir la encuesta es publicar otra definición; no hace falta contenido nuevo.» La encuesta en curso termina con su versión y la próxima usa la nueva, con un aviso en pantalla.",
+      "fuente": "UICascaron/Demo/src/FrameworkConcept.Content/Pages/Encuesta.razor:7-12 y 66-72",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "La respuesta que se envía es un diccionario armado desde las preguntas de la definición, con encuestaId y versión. No depende de una clase con campos fijos, así que una pregunta nueva viaja sin cambiar código.",
+      "fuente": "UICascaron/Demo/src/FrameworkConcept.Content/Survey/EncuestaEnCurso.cs:126-134",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Límite actual: el identificador de la encuesta está fijo en el código del contenido (const EncuestaId = \"encuesta-movilidad\"), en Inicio y en Encuesta. Para una edición nueva con otro encuestaId hay que publicar contenido nuevo por el canal (sin reinstalar) o generalizar el puente.",
+      "fuente": "UICascaron/Demo/src/FrameworkConcept.Content/Pages/Inicio.razor:65; Pages/Encuesta.razor:121",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "La definición viaja como entrada «definicion» (datos) del índice firmado del canal, con su tamaño y su sha256. El teléfono la verifica, la guarda y la activa sin reinstalar el APK. Sólo un cambio del contenedor nativo (cascarón) se reinstala por tienda.",
+      "fuente": "UICascaron/01-Actualizacion-Sin-Tienda.md:43-45 y 109; REF-0005:265",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Para corregir el cuestionario hoy: se edita definiciones/encuesta-movilidad/vN.json con la versión subida y se publica sólo la definición, sin paquete de contenido nuevo (guion: definicion v2, firmar).",
+      "fuente": "UICascaron/02-Cascaron-Puente-Y-Capacidades.md:75-79; UICascaron/Developer-Guide.md:221",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Reglas de evolución dentro de un encuestaId, que aplica la compuerta (Gate.Tests): la versión sube estrictamente, no se borra ninguna pregunta publicada y ninguna cambia de tipo. Agregar preguntas, corregir textos y aflojar restricciones está permitido. «Un cambio destructivo es un encuestaId nuevo.»",
+      "fuente": "UICascaron/Demo/tests/FrameworkConcept.Gate.Tests/Definiciones/EvolucionDeDefiniciones.cs:5-38; tools/FrameworkConcept.Tools/PublicadorDeDefiniciones.cs:12-15",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "La validación de forma (esquema JSON draft 2020-12 con la librería JsonSchema.Net) y la de evolución viven hoy dentro de las pruebas de la compuerta, no en una librería reutilizable. La herramienta publicar-definicion aclara: «acá no hay validador de JSON Schema».",
+      "fuente": "UICascaron/Demo/tests/FrameworkConcept.Gate.Tests/Definiciones/DefinicionesTests.cs:46-58; FrameworkConcept.Gate.Tests.csproj:31; tools/FrameworkConcept.Tools/PublicadorDeDefiniciones.cs:9-11",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "El esquema admite cinco tipos de pregunta (texto, entero, decimal, opcionUnica, opcionMultiple) y reglas de largo mínimo, mínimo, máximo y mínimo de opciones. No tiene patrón ni tipo correo o documento. Pedir DNI o correo con validación (P2) obliga a cambiar el esquema, el validador y el renderizador. Eso es contenido nuevo por el canal, sin reinstalar.",
+      "fuente": "UICascaron/Demo/definiciones/encuesta-movilidad/esquema.json:60, 71 y 92",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "La propuesta de creación manda Survey/ (el «motor de definiciones») a la librería Razor del framework y los contratos (Core/Contracts, donde está DefinicionEncuesta) al paquete Core. Las páginas y el dominio de la encuesta van al ejemplo.",
+      "fuente": "REF-0005:174-178",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "La idea inicial dice que el cuestionario «Tiene una versión: puede cambiar durante la encuesta». Deja «editar el cuestionario desde el panel» y «más de una encuesta a la vez» fuera de esta versión. El pendiente «Quién cambia el cuestionario (propuesta: el equipo, no el panel). Dueño: PO» quedó abierto.",
+      "fuente": "EncuestaMovilidadUrbana.Documentacion/PROMPTs/00-Fase-Previa/01-Relevamiento/OUTPUTs/05-preguntas.md:69; INPUTs/Idea-Inicial-V1/Idea-Inicial.md:83 y 206",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "La propuesta de UICascaron pone como foco del ejemplo el escenario ESC-4: «Sin red: encuesta tomada con una versión cuando llega otra».",
+      "fuente": "REF-0005:361",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Realismo: SurveyCTO, una plataforma comercial de encuestas con teléfono o tableta, hace lo mismo que el framework. Las versiones que comparten un form ID se juntan en el mismo conjunto de datos («the data for different form versions that share a single form ID will mix together»), cada envío lleva una columna formdef_version y los formularios ya empezados siguen con su versión. Además recomienda no borrar ni renombrar campos y ocultarlos en su lugar.",
+      "fuente": "https://docs.surveycto.com/02-designing-forms/01-core-concepts/10.updating.html",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Blazor es un framework de interfaz web en .NET con el que se crean «rich interactive UIs using C#». Sus componentes son clases de C# que pueden ser «a page, dialog, or data entry form». Para el renderizado del lado del servidor dice que la página carga «without the need to download a large JavaScript bundle». Un editor de formularios hecho con componentes Razor no necesita una librería JavaScript de terceros.",
+      "fuente": "https://learn.microsoft.com/en-us/aspnet/core/blazor/?view=aspnetcore-10.0",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Toda app Blazor carga igual el script propio del framework (blazor.web.js o blazor.webassembly.js). Ese script viene con Blazor, no es un paquete aparte. Un arrastrar y soltar se puede hacer con los eventos de arrastre de HTML que Blazor maneja (@ondragstart, @ondrop) o, más simple, con botones de subir y bajar.",
+      "fuente": "(no abierto en esta sesión)",
+      "tipo": "conocimiento_general"
+     },
+     {
+      "afirmacion": "SurveyJS: la Form Library (el que dibuja) es «A free MIT-licensed UI component», pero Survey Creator (el editor) es comercial: «must purchase a developer license for each member of your team», con licencia «on a per-developer basis». Precio de lista Basic: USD 559 por desarrollador, pago único con 12 meses de actualizaciones, y renovación de USD 229 por año.",
+      "fuente": "https://surveyjs.io/licensing",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "La integración de SurveyJS con Blazor de su propio blog usa componentes React/TypeScript que se instalan con npm. No son componentes Blazor nativos, así que exige un paquete JavaScript.",
+      "fuente": "https://surveyjs.io/stay-updated/blog/blazor-form-builder",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Form.io: formio.js es «a plain JavaScript form renderer and SDK» con «Complete Form Builder which creates the JSON schema used to render the forms». Se instala con npm install --save @formio/js y su repositorio declara licencia MIT. El módulo «Enterprise Form Builder Module (Embedded)» cuesta USD 660 por mes (un lote de 10 tenants).",
+      "fuente": "https://github.com/formio/formio.js ; https://form.io/pricing",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "SurveyJS y Form.io usan su propio formato JSON de formulario, no el de UICascaron. Adoptarlos obliga a traducir entre formatos o a cambiar el renderizador del teléfono, y se pierden la compuerta y las reglas de evolución propias.",
+      "fuente": "Deducido de los hallazgos anteriores y de esquema.json",
+      "tipo": "inferencia"
+     },
+     {
+      "afirmacion": "La evaluación de la fase 999 (trabajo de agentes) recomendó la opción A para P3. El refutador objetó que elegir B no contradice al PO, porque el pendiente sigue abierto: «es ampliar un alcance que justamente se le está preguntando».",
+      "fuente": "tasks/wssf2mr60.output (evaluación de la fase 999), entrada P3 del refutador",
+      "tipo": "verificado_en_fuente"
+     }
+    ],
+    "opciones": [
+     {
+      "opcion": "(a) Lo de hoy: el equipo edita vN.json en el repo, pasa la compuerta (Gate.Tests) y lo publica y firma con el guion",
+      "a_favor": "Ya existe y está probado: costo cero. Demuestra lo central del framework, el cuestionario como datos que llegan sin reinstalar y la v1 que convive con la v2. No es «programar y compilar»: el JSON no se compila y la app no se toca.",
+      "en_contra": "Coordinación depende del equipo para cualquier cambio. No responde a la idea del PO de editar el formulario al lanzar la edición, y para una edición nueva (otro encuestaId) hoy además hay que publicar contenido por el id fijo en el código."
+     },
+     {
+      "opcion": "(b) Editor en el panel de control, en Blazor puro: arma el mismo JSON, lo valida con el mismo esquema y las mismas reglas de evolución y muestra la vista previa con el mismo renderizador del teléfono",
+      "a_favor": "Responde a la idea del PO de un formulario dinámico en Blazor. No necesita paquete JavaScript propio, sólo el script de Blazor. No tiene licencias comerciales. La vista previa reutiliza EncuestaRenderer, la misma pieza del framework, y demuestra que la definición es la única fuente. Le sirve al desarrollador como ejemplo de cómo se consume el validador.",
+      "en_contra": "Agranda la PoC: formulario de edición, borradores, comparación con la versión publicada, publicación y firma desde el servidor (¿dónde vive la llave privada?). Revierte el «fuera de esta versión» de la idea. Tamaño mediano a grande si se hace completo."
+     },
+     {
+      "opcion": "(c) Una librería de diseño de formularios de terceros (SurveyJS Creator, Form.io u otro constructor para Blazor)",
+      "a_favor": "Un editor de arrastrar y soltar maduro, ya hecho. Form.io (formio.js) es MIT.",
+      "en_contra": "SurveyJS Creator es comercial: USD 559 por desarrollador, y usa React/npm. El módulo embebido de Form.io es pago (USD 660 por mes) y formio.js es un paquete JavaScript. Las dos usan su propio formato JSON: hay que traducirlo o cambiar el renderizador del teléfono, y se pierden la compuerta y las reglas de evolución. Los constructores Blazor comunitarios que aparecieron no se verificaron (licencia y mantenimiento sin abrir). Va contra «minimalista» y no demuestra nada del framework."
+     },
+     {
+      "opcion": "(d) Mezcla por escalones: el formato y el validador son del framework, como librería; el panel suma primero «validar y ver» (cargar el JSON, validar, vista previa, comparar con la publicada) y después, si el PO lo quiere, el editor completo en Blazor puro",
+      "a_favor": "Cada escalón deja algo que se puede demostrar y cuesta poco por separado. El primero ya saca la edición del repo hacia el panel sin tocar la firma. El framework gana una pieza reusable que sirve a cualquier editor, incluso uno de terceros. Es lo más fiel a «sencillo» sin cerrarle la puerta a la idea del PO.",
+      "en_contra": "Sin el segundo escalón, coordinación sigue escribiendo JSON (con validación y vista previa, pero JSON). Hay que decidir dónde se firma."
+     }
+    ],
+    "propuesta": "Modelo de edición (lo que la mesa aplicaría):\n1. Una edición (por ejemplo, Encuesta 2026) es un encuestaId propio (por ejemplo, «movilidad-2026»). Se arma antes de lanzar: su v1 tiene que pasar el validador (forma más reglas). Lanzar es publicar esa v1 firmada en el canal.\n2. Durante la edición sólo entran correcciones compatibles, con versión nueva: corregir textos, agregar preguntas opcionales, aflojar rangos. Ésas son las reglas que la compuerta ya aplica. Así se demuestra el foco ESC-4: una encuesta empezada con la v1 termina con la v1 y la siguiente usa la v2. Lo hace igual SurveyCTO, un producto real (mismo id, versiones mezcladas, columna de versión).\n3. Un cambio destructivo (borrar una pregunta, cambiarle el tipo) no se publica como versión: es una edición nueva. Para la edición siguiente, se parte de una copia de la anterior.\n\nFramework (UICascaron):\nF1. Validador de definiciones como librería. Sale de Gate.Tests a Core: una función del tipo Validar(nueva, publicadaAnterior?) que devuelve la lista de violaciones, con forma (un esquema único y genérico, no uno por carpeta), lectura con el contrato y reglas de evolución. La usan la compuerta, publicar-definicion, el receptor y cualquier editor. Se verifica con las mismas pruebas de hoy, que pasan a llamar a la librería, y con un caso por violación. Tamaño chico a mediano.\nF2. Encuesta activa sin constante en el código. El índice firmado (o un método del puente, por ejemplo encuestas.getVigentes) dice qué encuestaId está vigente. Es una versión menor del puente, con su instantánea del contrato. Tamaño chico a mediano. Alternativa de costo cero: cambiar la constante y publicar contenido por el canal en cada edición. También demuestra la actualización sin reinstalar, pero obliga a programar en cada edición.\nF3. EncuestaRenderer queda en la librería Razor, usable fuera del teléfono (vista previa en el panel). Ya está previsto; costo casi nulo.\n\nProducto (panel de control, Blazor puro, sin paquete JavaScript propio):\nE1 «Validar y ver» (chico): pegar o subir el JSON de la edición, validar con F1 (incluida la comparación con la versión publicada), ver la vista previa con EncuestaRenderer y descargar el archivo listo para publicar y firmar con la herramienta. La llave privada no sale de donde está hoy.\nE2 «Editor» (mediano; sólo si el PO lo confirma): crear una edición desde la anterior; agregar o quitar pasos y preguntas de los cinco tipos; editar textos, opciones y rangos; reordenar con botones; botón «Lanzar» que publica y firma. Dónde vive la llave de firma lo decide INFRA.\n\nNo se adoptan SurveyJS Creator ni Form.io: son pagos o JavaScript, y su formato JSON no es el del framework.\n\nRespuesta al PO sobre el paquete JavaScript: un editor en Blazor se escribe en C# con componentes Razor y no necesita un paquete JavaScript aparte. Sólo carga el script que trae el mismo Blazor (fuente oficial de Microsoft Learn). El paquete JavaScript aparece si se usa un editor de terceros como SurveyJS Creator (React/npm, licencia comercial) o Form.io (npm).",
+    "vuelve_al_po": [
+     "Sumar el editor al panel (escalón E2) revierte lo que dice la idea en «Fuera de esta versión: … editar el cuestionario desde el panel» (Idea-Inicial.md:83). El PO dijo «la idea de un formulario dinamico en blazor es ineresante … para editar o diseñar el formulario al lanzar la encuesta». La mesa propone E1 (validar y ver, chico) y deja E2 (editor completo, mediano) a su confirmación, con el costo dicho.",
+     "Conciliación del modelo de edición. El PO dijo «si o si se armar el cuestionario antes de lanzar la encuesta, y si lanzamos la encuesta 2026 se edita su formulario y se lanza». La idea dice «puede cambiar durante la encuesta» (05-preguntas.md:69) y la propuesta pone como foco la encuesta tomada con v1 cuando llega v2. La mesa las concilia así: se arma y se lanza la v1 de cada edición, y durante la edición sólo entran correcciones compatibles (v2). Si el PO quiso decir que una edición lanzada queda congelada, el foco ESC-4 se demuestra entre ediciones o se cae: lo tiene que confirmar el PO.",
+     "Hace falta una aclaración de hecho, no una decisión. El PO dijo «la otra seria programar el pformulario compilar y que la apps se actualice». Hoy el cuestionario no se programa ni se compila: es un archivo de datos que se publica firmado y llega solo al teléfono, sin reinstalar. Sólo un tipo de pregunta nuevo (por ejemplo, validar DNI o correo, P2) requiere publicar contenido nuevo, también sin reinstalar."
+    ],
+    "impacto_en_plan": "Unidades nuevas o que cambian:\n- F1, validador de definiciones como librería (framework): chico a mediano. No depende de nadie. Antes que E1.\n- F2, encuesta activa informada por el índice o el puente (framework): chico a mediano. Sube la versión menor del puente y la instantánea del contrato. Necesaria si cada edición es un encuestaId nuevo y no se quiere publicar contenido en cada edición.\n- F3, renderizador usable en el panel (framework): casi nulo, ya previsto en la propuesta §5.1.\n- Esquema con patrón o tipos nuevos para DNI y correo, si P2 los pide (framework, más contenido nuevo por el canal): chico. Depende del frente P2.\n- E1, «Validar y ver» en el panel de control (producto): chico. Depende de F1 y F3.\n- E2, editor completo con «Lanzar» (producto): mediano. Depende del PO (confirmar que entra) y de INFRA (dónde vive la llave de firma y el servicio de publicación).\n- La decisión D-11 del integrador («el cuestionario lo cambia el equipo, fuera del panel») pasa a: el equipo define el formato y el validador (framework), y coordinación arma la edición en el panel (producto), por escalones. Se suma un escenario de demo: lanzar la edición 2026 como encuestaId nuevo mientras quedan respuestas de 2025 pendientes de envío.",
+    "riesgos": "- Firma: si el panel publica (E2), la llave privada de firma tiene que estar del lado del servidor. Con la PoC publicada en internet (P5), eso agranda la superficie de ataque. E1 lo evita porque la firma sigue fuera del panel.\n- Crecimiento de alcance: un editor completo se come la PoC si no se corta en escalones. La idea pedía minimalismo.\n- Una edición nueva con el id fijo en el contenido: sin F2, cada edición obliga a publicar contenido. Si se olvida, el teléfono sigue mostrando la edición vieja.\n- Validación duplicada: si el editor valida con otra cosa que no sea la librería F1, el panel y la compuerta pueden discrepar. Por eso F1 es una sola función usada por todos.\n- Datos personales: si P2 suma DNI o correo, cambian los datos que se recogen. El publicador ya exige declararlo (--cambia-datos, P6), y eso implica actualizar la declaración de la tienda antes de producción.\n- Los constructores Blazor comunitarios vistos en la búsqueda no se verificaron (licencia y mantenimiento sin abrir): no conviene apoyarse en ellos.",
+    "preguntas_abiertas": [
+     "¿Encuesta 2026 es un encuestaId nuevo, como propone la mesa, o el PO piensa en la misma encuesta con versión nueva? Con el mismo id, la compuerta impide borrar preguntas o cambiarles el tipo de un año a otro.",
+     "¿Puede haber dos ediciones activas a la vez (por ejemplo, terminar de enviar 2025 mientras se toma 2026)? La idea deja afuera «más de una encuesta a la vez». La mesa entiende «una activa para tomar y las viejas sólo para enviar».",
+     "Si entra E2, ¿dónde se firma? En el servidor del panel, o el panel deja un pedido de publicación y firma quien tiene la llave. Lo decide INFRA.",
+     "¿El esquema de definición es uno solo del framework (genérico para cualquier encuesta) o cada producto puede extenderlo con tipos propios? La mesa propone uno solo, extensible por versión del contenido."
+    ]
+   },
+   "P4": {
+    "frente": "P4 + TS-10 · Trabajo sin señal sin límite de fechas, y respuestas que llegan fuera de regla",
+    "resumen": "El framework ya promete en su diseño trabajar sin red sin límite («sin red se opera sin límite», sin período de gracia), pero el código no lo cumple en dos puntos. Cuando el token vence sin señal, la app borra la llave del desbloqueo con huella o PIN. Y si el desbloqueo nunca se activó, cada vez que el teléfono se reinicia o Android cierra la app, el encuestador queda en «ingresá con tu cuenta», y eso pide señal. Con los tiempos de la demo (30 min sin uso, 10 h como máximo), un encuestador en la Amazonia queda afuera después del primer cierre de la app, y uno en la ciudad tiene que poner la clave cada vez que vuelve la señal. La comisión propone tres cosas: desbloqueo obligatorio, configurable por app; que vencer la sesión con el servidor no borre la entrada local; y tokens «offline» del servicio de cuentas, para que al volver el envío salga solo y sin pedir clave. Para TS-10 la regla es que el servidor nunca tira ni rechaza algo por llegar tarde. Guarda todo lo que puede leer y sólo decide si cuenta para los resultados, con una marca visible. Por eso hay que ajustar la regla de retiro de versiones del framework (30 días de aviso), que hoy manda a carta muerta respuestas tomadas legítimamente meses antes.",
+    "hallazgos": [
+     {
+      "afirmacion": "Palabra del PO sobre P4: «porque hay limites de fechas, imagina que tenga que hacer una encuesta de algun tipo a la amazona, sin acceso a nada, puede estar meses , recoleta los datos vuelve y sincroniza sus datos». Descarta el plazo de 7 días de la opción A y del pendiente de la idea.",
+      "fuente": "UICascaron-Framework/UICascaron/Ejemplos/EncuestaMovilidadUrbana/EncuestaMovilidadUrbana.Documentacion/PROMPTs/00-Fase-Previa/01-Relevamiento/OUTPUTs/05-respuestas.md:18",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "El diseño del framework separa la entrada local de la sesión con el servidor y dice «Sin período de gracia local: sin red se opera sin límite; al vencer la sesión se vuelve a ingresar con red antes de sincronizar».",
+      "fuente": "UICascaron-Framework/UICascaron/UICascaron/Demo/DISENO-RED-Y-AUTENTICACION.md:141-144",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Estado al arrancar en frío: si hay identidad guardada pero el desbloqueo no está activado, la sesión arranca en SinCuenta («se pide la cuenta»). En SinCuenta no hay entrada abierta, y para ingresar hace falta el servidor (sesion.ingresar es SoloEnLinea). Sin desbloqueo, entonces, un reinicio del teléfono o un cierre de la app sin señal deja al encuestador sin poder tomar encuestas.",
+      "fuente": "Demo/DISENO-RED-Y-AUTENTICACION.md:184-190, :399-411, :420",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Hoy el desbloqueo es opcional: después del primer ingreso, la puerta pregunta «¿Usar la seguridad del teléfono para entrar?» y el encuestador puede decir que no. Además se ofrece sólo con Android 11 o más nuevo y con bloqueo de pantalla (D-03 = T1).",
+      "fuente": "Demo/DISENO-RED-Y-AUTENTICACION.md:270-272, :360",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Brecha del framework: cuando el refresh token vence (también sin red, al desbloquear con el vencimiento ya pasado), PerderSesionAsync llama a QuitarDesbloqueoAsync. Ese método borra la clave del Keystore, el refresh sellado y la marca «desbloqueo activado». Al siguiente arranque en frío queda «identidad sí, desbloqueo no», que lleva a SinCuenta. El encuestador puede seguir sólo mientras el proceso no muera, y esto contradice el «sin red se opera sin límite» del propio diseño.",
+      "fuente": "Demo/src/FrameworkConcept.Shell/Auth/SesionDelUsuario.cs:475-481, :581-585, :596-603, :110-113",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Tiempos del emisor de ensayo: access token de 5 min, sesión de 30 min sin uso y 10 h como máximo (refresh_expires_in = 1799 s). En el realm: accessTokenLifespan 300, ssoSessionIdleTimeout 1800, ssoSessionMaxLifespan 36000, revokeRefreshToken false. Con estos valores, cualquier rato de más de 30 min sin señal vence la sesión.",
+      "fuente": "Demo/DISENO-RED-Y-AUTENTICACION.md:597; Demo/infra/keycloak/realm-fc-demo.json:10-13",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "El framework ya interpreta refresh_expires_in = 0 como «sin vencimiento propio (offline)» y en ese caso no fija vencimiento local. Los alcances que se piden son una constante, «openid profile», sin offline_access, y no se pueden cambiar por app.",
+      "fuente": "Demo/src/FrameworkConcept.Core/Auth/Oidc.cs:153-156, :259",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "En Keycloak, el alcance offline_access entrega un refresh token «offline» que no depende de la sesión normal (30 min / 10 h). Lo gobiernan «Offline Session Idle» (30 días por defecto) y, si se activa, «Offline Session Max». Keycloak informa refresh_expires_in = 0 para ese token, y el administrador puede revocar esas sesiones. [SIN VERIFICAR: no se abrió documentación de Keycloak; falta comprobarlo con keycloak.sh probar sobre la imagen 26.7.5]",
+      "fuente": "conocimiento general (documentación de Keycloak, no abierta en esta comisión)",
+      "tipo": "conocimiento_general"
+     },
+     {
+      "afirmacion": "Con la sesión Vencida y la entrada abierta, la encuesta se guarda y espera al reingreso (Encolable). Cerrar o vencer la sesión no borra filas: quedan con su dueño y salen cuando el mismo dueño vuelve a ingresar con red.",
+      "fuente": "Demo/tests/FrameworkConcept.Core.Tests/Red/EvaluadorDeAccionesTests.cs:167-173; Demo/DISENO-RED-Y-AUTENTICACION.md:307-308",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "El sincronizador envía una pasada cada 30 s o al volver la red. Cada respuesta es su propia «entidad», así que en una pasada salen todas las pendientes, una por una (un POST por fila, con su token). El reintento espera de 5 s a 10 min, sin límite de intentos, y nada se descarta.",
+      "fuente": "Demo/src/FrameworkConcept.Shell/Sync/SincronizadorDelOutbox.cs:8-25, :121-137; Demo/src/FrameworkConcept.Shell/Bridge/DespachadorDelPuente.cs:234",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Única medida de tiempo de envío disponible: una fila salió 0,57 s después de reconectar (E03). Se extrapola que 3.600 respuestas (40 por día × 90 días) tardarían del orden de media hora en serie, pero la cifra no está medida y no hay ninguna prueba de volumen.",
+      "fuente": "UICascaron/07-Red-Y-Autenticacion.md:250 (dato); la extrapolación es propia",
+      "tipo": "inferencia"
+     },
+     {
+      "afirmacion": "Espacio: cada respuesta se guarda dos veces en SQLite, como documento y como fila del outbox con el mismo JSON. Con unos pocos KB por respuesta, 3.600 respuestas ocupan del orden de 10 MB, que no es un problema de espacio en un teléfono.",
+      "fuente": "Demo/src/FrameworkConcept.Shell/Bridge/DespachadorDelPuente.cs:221-241 (doble guardado); el tamaño es una estimación",
+      "tipo": "inferencia"
+     },
+     {
+      "afirmacion": "La hora de toma (RegistradaEn) la pone el teléfono. No hay número de orden por teléfono ni hora del servidor de referencia. El receptor guarda su propia hora de recepción.",
+      "fuente": "Demo/src/FrameworkConcept.Core/Contracts/Encuestas/EnvioDeRespuesta.cs:15-21; Demo/tools/FrameworkConcept.Receptor/RecepcionDeRespuestas.cs:83-97",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Sin señal, el teléfono no recibe la hora de la red. El reloj interno se desvía apenas segundos por día, pero la fecha puede quedar mal si alguien la cambia a mano o si la batería se agota del todo. Android puede tomar la hora del GPS en algunos equipos.",
+      "fuente": "conocimiento general (no verificado acá)",
+      "tipo": "conocimiento_general"
+     },
+     {
+      "afirmacion": "Regla P13.5 del framework: retirar una versión de cuestionario se anuncia con 30 días de aviso, y una respuesta de una versión retirada va a carta muerta. El receptor de la demo la clasifica así por la versión, sin mirar cuándo se tomó. Es un límite de fecha: un teléfono que pasa meses sin señal no ve el aviso y sus respuestas, válidas cuando se tomaron, quedan fuera.",
+      "fuente": "UICascaron/02-Cascaron-Puente-Y-Capacidades.md:183-186; Demo/tools/FrameworkConcept.Receptor/RecepcionDeRespuestas.cs:17-19, :150-163",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Lo que ya hace el receptor de la demo: deduplica por clave de idempotencia (la repetida contesta 200 y no se duplica); devuelve 403 si la clave es de otra identidad; 412/428 por concurrencia; 400 si el envío está mal formado; 422 «carta muerta» (guardada y visible) si la versión no está publicada, está retirada o los valores no cumplen su versión; y agrega un aviso cuando la versión tiene fecha de retiro.",
+      "fuente": "Demo/tools/FrameworkConcept.Receptor/RecepcionDeRespuestas.cs:9-23, :59-110, :160-163",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "En el teléfono, la fila tiene cuatro estados: Pendiente, Enviada, Rechazada (el servidor la rechazó) y Error (algo que reintentar no arregla). Ninguna se borra, y las dos últimas se cuentan juntas y se ven en Diagnóstico.",
+      "fuente": "Demo/src/FrameworkConcept.Shell/Data/Tablas.cs:57-66; Demo/src/FrameworkConcept.Shell/Data/DbSqlite.cs:198, :211",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "La propuesta del producto (escrita por un agente) ya marcaba que la idea sólo tiene «guardada» y «enviada» y no dice qué pasa si el servidor rechaza una respuesta. Para la sesión vencida recomendaba frenar «sólo el envío, que es lo que hace hoy el framework».",
+      "fuente": "REF-0005:263-264",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Recomendación del agente en rol para TS-10 (no es palabra del PO): la respuesta fuera de regla «no se pierde ni cuenta en los resultados; queda guardada aparte en el servidor, y coordinación la ve en el seguimiento».",
+      "fuente": "UICascaron-Framework/UICascaron/Ejemplos/EncuestaMovilidadUrbana/EncuestaMovilidadUrbana.Documentacion/PROMPTs/00-Fase-Previa/01-Relevamiento/INPUTs/04-respuestas.md:59",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "La idea (palabra del PO) deja «exportar las respuestas» fuera de esta versión y dice que el encuestador «no puede perder ni demorar una respuesta» por falta de señal.",
+      "fuente": "UICascaron-Framework/UICascaron/Ejemplos/EncuestaMovilidadUrbana/EncuestaMovilidadUrbana.Documentacion/PROMPTs/00-Fase-Previa/01-Relevamiento/INPUTs/Idea-Inicial-V1/Idea-Inicial.md:32, :83",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "La app tiene allowBackup=true, pero la clave del Keystore no viaja con la copia: una copia restaurada invalida el desbloqueo. La copia de seguridad del sistema, además, necesita red. Para meses sin señal no sirve como resguardo de lo no enviado.",
+      "fuente": "Demo/src/FrameworkConcept.Shell/Platforms/Android/AndroidManifest.xml:11; Demo/src/FrameworkConcept.Shell/Auth/CofreDeSesion.cs:75",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "El refutador de la fase 999 (trabajo de agentes) ya había advertido que sin desbloqueo obligatorio «ingresar una vez» no se cumple apenas el teléfono se reinicia, y que con 10 h como máximo de sesión el plazo de P4 no existe.",
+      "fuente": "REF-0012 (refutación, P4)",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "No se encontró envío en segundo plano (WorkManager, JobScheduler ni servicio en primer plano). Lo guardado sale cuando la app está abierta y hay red, así que al volver el encuestador tiene que abrir la app.",
+      "fuente": "grep sin resultados en Demo/src; el sincronizador corre en el proceso de la app (SincronizadorDelOutbox.cs:80-90)",
+      "tipo": "inferencia"
+     }
+    ],
+    "opciones": [
+     {
+      "opcion": "Vida de la sesión 1 · Dejar los tiempos de la demo (30 min / 10 h) y reingresar con clave al volver, con el arreglo de que vencer no borre la entrada local",
+      "a_favor": "No toca el servicio de cuentas. Es lo más simple, y lo que se pierde es sólo una pantalla de ingreso al volver.",
+      "en_contra": "Rompe la meta 1 («llega sola al servidor») incluso en la ciudad: cualquier rato de más de 30 min sin señal obliga a poner la clave para que salga lo guardado. Si el encuestador olvidó la clave en meses, nada sale."
+     },
+     {
+      "opcion": "Vida de la sesión 2 · Tokens «offline» (alcance offline_access), con un tiempo sin uso de la sesión offline más largo que el período más largo sin señal que se quiera demostrar (recomendada)",
+      "a_favor": "Al volver, el teléfono renueva solo y envía sin pedir clave: cumple «vuelve y sincroniza». El framework ya interpreta refresh_expires_in = 0. Es la forma estándar de las apps móviles que trabajan sin red, y el administrador puede revocarlo (teléfono perdido).",
+      "en_contra": "Hay que hacer configurables los alcances (hoy son una constante) y comprobar en Keycloak 26.7.5 lo que se sabe sólo por conocimiento general. Es un token de larga vida en el teléfono, por eso exige el desbloqueo obligatorio."
+     },
+     {
+      "opcion": "Vida de la sesión 3 · Estirar a meses la sesión normal del realm (ssoSessionIdle/Max)",
+      "a_favor": "Es cambiar dos números, sin tocar el código.",
+      "en_contra": "Alarga también las sesiones del navegador y de cualquier otro cliente del realm. No es el mecanismo pensado para esto y le muestra al desarrollador un mal ejemplo."
+     },
+     {
+      "opcion": "Desbloqueo opcional, como hoy",
+      "a_favor": "No hay que cambiar nada.",
+      "en_contra": "El primer reinicio o cierre de la app sin señal deja al encuestador en SinCuenta, sin poder trabajar: no cumple la palabra del PO."
+     },
+     {
+      "opcion": "Teléfono perdido A · Aceptar el riesgo y mitigarlo sin agregar nada nuevo: contador visible, envío apenas hay señal, revocar desde la consola del emisor (recomendada)",
+      "a_favor": "No agranda el alcance y respeta «exportar las respuestas» fuera de esta versión.",
+      "en_contra": "Un teléfono perdido con meses sin enviar pierde esos meses."
+     },
+     {
+      "opcion": "Teléfono perdido B · Copia local exportable (archivo cifrado a la memoria del teléfono o a una tarjeta, e importación en el servidor)",
+      "a_favor": "Salva los datos si el teléfono se rompe pero la memoria se puede leer, o si se hace la copia a mano cada tanto.",
+      "en_contra": "Agranda el alcance (mediano: exportar, cifrar, importar y deduplicar), choca con la idea («exportar las respuestas» fuera de esta versión) y no salva un teléfono perdido sin copia reciente."
+     },
+     {
+      "opcion": "TS-10 A · Rechazar en el servidor y que el teléfono guarde la carta muerta (lo que hace hoy la demo con versiones retiradas)",
+      "a_favor": "Ya está hecho.",
+      "en_contra": "Lo rechazado vive sólo en el teléfono: con meses de atraso y un retiro de por medio, se pierde para la oficina. Choca con la meta 1."
+     },
+     {
+      "opcion": "TS-10 B · El servidor guarda todo lo que puede leer y clasifica si cuenta o no, con una marca visible (recomendada)",
+      "a_favor": "Cumple la meta 1 y la recomendación del agente en rol (C04:59). Usa lo que el receptor ya tiene (carta muerta, aviso, idempotencia) y le muestra al desarrollador cómo tratar llegadas tardías.",
+      "en_contra": "Hay que ajustar la regla P13.5 del framework y agregar en el servidor (que es del producto) dos o tres marcas más."
+     }
+    ],
+    "propuesta": "REGLAS DE LA MESA PARA P4 (sin límite de fechas)\n\nR-1 · Ninguna fecha frena nada en el teléfono: ni la toma ni el envío. Sólo el ingreso pide señal (el primero y el reingreso, si el servicio de cuentas lo exige). Cierra D-12 / TS-7 con la palabra del PO. Se verifica en la tabla del evaluador: ninguna acción de la app de encuestas es SoloEnLinea salvo sesion.ingresar y «Enviar ahora».\n\nR-2 · Desbloqueo obligatorio (framework, opción por app; nombre tentativo «DesbloqueoObligatorio»). Después del primer ingreso, la puerta no muestra la página hasta que el desbloqueo con huella, rostro, PIN o patrón quede activado. Si el teléfono no tiene bloqueo de pantalla o tiene Android menor que 11, la puerta dice por qué y no deja tomar encuestas. Se verifica de dos formas. En el navegador headless: con el puente simulado en Activa y el desbloqueo sin activar, no se monta la página. En el emulador: rechazar el ofrecimiento no abre la encuesta.\n\nR-3 · Vencer no borra la entrada local (arreglo del framework). En Vencida se conservan la clave del Keystore y el refresh sellado como prueba local. Sólo los borran Revocada por el emisor, ClaveInvalidada, quitar el bloqueo de pantalla o «Cerrar sesión». Se verifica con una prueba unitaria con reloj falso y con este recorrido en el emulador, sin red: refresh vencido, cerrar la app a la fuerza, abrir, Bloqueada, desbloquear, Vencida con la entrada abierta, tomar encuesta. Se repite el cierre forzado dos veces más y tiene que dar lo mismo.\n\nR-4 · Tokens offline (framework más configuración del emisor del producto). Los alcances pasan a ser configurables por app, y la app de encuestas pide «openid profile offline_access». En el emisor de ensayo: sesión offline sin máximo absoluto; tiempo sin uso de la sesión offline de 180 días (criterio de la demo, no valor de producto: tiene que superar el período más largo sin señal que se quiera mostrar); revokeRefreshToken en false (ya está). Al volver, el teléfono renueva solo y envía sin pedir clave. Si pasó más que ese plazo o la sesión se revocó, el emisor contesta invalid_grant: el encuestador reingresa con su clave y todo sale con el mismo dueño. Se verifica con keycloak.sh probar con offline_access: refresh_expires_in = 0 [SIN VERIFICAR hasta correrlo] y una renovación exitosa después de los 30 min de la sesión normal. El caso «volvió tarde» se ensaya con un tiempo sin uso de 2 min, sin esperar meses.\n\nR-5 · Volumen. Prueba en el emulador con 3.600 respuestas sembradas (40 por día × 90 días). Se mide el espacio de la base, el tiempo de vaciado del outbox al volver la red y si hay ANR (la app que no responde). Criterio de aceptación: el servidor cuenta 3.600, ni una más ni una menos; ningún ANR; la cifra de tiempo queda registrada, sin compararla contra un umbral inventado. No se agrega un envío por lote salvo que la medida lo pida.\n\nR-6 · Reloj. Cada respuesta suma un número de orden por teléfono (chico). El servidor guarda la hora de llegada y marca «fecha dudosa» (sin rechazar) si la hora de toma es posterior a la llegada más 1 día, o anterior al lanzamiento de la edición. Los resultados por día usan la hora de toma, salvo las marcadas.\n\nR-7 · Teléfono perdido o roto: no se agrega copia exportable (ver vuelve_al_po). Mitigación sin costo: «Por enviar: N» siempre visible, envío apenas hay señal (ya está), revocar la sesión offline del encuestador desde la consola del emisor (ya ensayado en A9), y el riesgo declarado en el normalizado.\n\nREGLA DE LA MESA PARA TS-10 (respuesta fuera de regla)\n\n«El servidor nunca tira ni rechaza algo por llegar tarde: guarda todo lo que puede leer y sólo decide si cuenta para los resultados.» Clasificación, en orden:\n1. Ilegible (400) o de otra identidad (403): no se guarda en el servidor. En el teléfono queda «con error», no se borra y se ve en Diagnóstico.\n2. Repetida (misma clave de idempotencia): contesta igual que la primera vez y cuenta una sola vez (ya está en la demo; D-14).\n3. Versión nunca publicada, o valores que no cumplen las reglas de su versión: «observada» (carta muerta del servidor), guardada con sus errores, no cuenta, coordinación la ve en el seguimiento. El teléfono recibe 422 y la muestra como «rechazada» con el motivo; no se reintenta.\n4. Versión retirada: se cambia P13.5 del framework. Si la hora de toma es anterior al retiro y no tiene «fecha dudosa», se acepta con aviso. Si no, queda «observada». En la PoC, además, no se retira ninguna versión mientras su edición esté abierta.\n5. Edición cerrada: si se tomó antes del cierre, se acepta con el aviso «tardía» y entra en la próxima publicación; nunca cambia una cifra ya publicada sin una publicación nueva. Si se tomó después del cierre (el teléfono no podía saberlo), queda «observada».\n6. Persona repetida (sólo si P2 deja un dato de contacto): se guarda con aviso y no cuenta; cuenta la primera que llegó.\n7. Todo lo demás: aceptada (201) y cuenta.\n\nLo que ve el encuestador: guardada, enviada y rechazada (con motivo); «con error» queda en Diagnóstico. Lo que ve coordinación: aceptadas, tardías, observadas y fechas dudosas, por encuestador.",
+    "vuelve_al_po": [
+     "Teléfono perdido o roto con meses de encuestas sin enviar: esas encuestas se pierden. Choca con dos frases de la idea: «no puede perder ni demorar una respuesta» (Idea-Inicial.md:32) y «Fuera de esta versión: ... exportar las respuestas» (Idea-Inicial.md:83), que es lo que haría falta para una copia de resguardo. La mesa recomienda aceptar el riesgo en la PoC y declararlo, con el contador visible y la revocación desde el emisor. La alternativa, una copia local exportable e importable, agranda el alcance en tamaño mediano y necesita que el PO saque «exportar las respuestas» de la lista de lo que queda fuera."
+    ],
+    "impacto_en_plan": "Este es el frente que más toca al framework: muestra que el principio «sin red se opera sin límite» está escrito pero no se cumple al reiniciar el teléfono. Unidades:\n\nFRAMEWORK\n- FW-1 «Vencer no borra la entrada local» (R-3): cambio en SesionDelUsuario, tabla de §3.2 y §3.6 de DISENO, prueba unitaria con reloj falso y recorrido en el emulador. Tamaño chico. Dependencia: INFRA (turno del emulador).\n- FW-2 «Desbloqueo obligatorio por app» (R-2): opción de configuración, puerta del contenido, motivo y pruebas headless y en el emulador. Tamaño chico a mediano. Toca el contrato del puente sólo si la opción viaja en SesionInformada (subida MENOR).\n- FW-3 «Alcances configurables y tokens offline» (R-4): ParametrosDeSesion.Alcances pasa a configuración, más una guía en 07-Red-Y-Autenticacion sobre la vida de la sesión para apps de campo. Tamaño chico. Dependencia: INFRA (turno de docker para Keycloak).\n- FW-4 «P13.5 sin límite para lo tomado antes del retiro» (TS-10, punto 4): cambia la regla en 02-Cascaron §2.7 y el clasificador del receptor didáctico. Tamaño chico.\n- FW-5 «Prueba de volumen del outbox» (R-5): semilla de 3.600 filas y medida. Tamaño chico a mediano. Dependencia: INFRA (emulador). Sirve a cualquier app que use el framework.\n\nPRODUCTO (EncuestaMovilidadUrbana)\n- PR-1 Servidor: la clasificación de TS-10 (aceptada, repetida, tardía, observada, fecha dudosa, persona repetida) y su vista en el seguimiento del panel de control. Tamaño mediano.\n- PR-2 Número de orden por teléfono en la respuesta y la marca de fecha dudosa (R-6). Tamaño chico. Puede tocar EnvioDeRespuesta si se lleva al framework.\n- PR-3 Configuración del emisor del producto (realm con offline_access y 180 días) y la app con DesbloqueoObligatorio activado. Tamaño chico.\n- PR-4 Estado «rechazada» visible para el encuestador, con los contadores que ya emite outbox.changed. Tamaño chico.\n\nEn el integrador: D-12 pasa a «sin límite de fechas; sólo el ingreso pide señal» (palabra del PO); TS-7 se cierra; TS-10 se cierra con la regla de arriba; R-2 (280 encuestas como techo) se reemplaza por el volumen de R-5. La única dependencia del PO es el punto de vuelve_al_po; el resto lo decide la mesa.",
+    "riesgos": "1) Lo de Keycloak (offline_access, refresh_expires_in = 0, Offline Session Idle de 30 días por defecto, revocación) es conocimiento general sin verificar acá. Si la imagen 26.7.5 se comporta distinto, R-4 cambia; se comprueba antes de construir (R4 del protocolo).\n2) Un token de larga vida en un teléfono que se pierde: lo protegen el desbloqueo obligatorio y el Keystore. La revocación desde el emisor sólo actúa cuando ese teléfono recupera señal.\n3) Si en el campo el encuestador quita el bloqueo de pantalla, la clave se invalida y queda en SinCuenta sin poder trabajar hasta tener señal. Lo guardado se conserva y la app dice por qué.\n4) El desbloqueo exige Android 11 o más nuevo y bloqueo de pantalla: un teléfono más viejo no puede usar la app de encuestas en este modo. Hay que confirmar la versión del teléfono real de prueba.\n5) El envío corre sólo con la app abierta (no se encontró envío en segundo plano): al volver hay que abrirla. Con miles de filas, la cifra de 30 min es una extrapolación sin medir.\n6) Fechas: un reloj cambiado a mano o reiniciado puede ensuciar los resultados por día. La marca de «fecha dudosa» lo hace visible pero no lo corrige.\n7) Si P2 termina pidiendo DNI y correo, meses de datos personales quedan en el teléfono. La protección depende del cifrado del sistema atado al bloqueo de pantalla (conocimiento general), otro motivo para el desbloqueo obligatorio.\n8) Cambiar P13.5 toca una regla del framework que otras apps (RelevamientoVial) podrían usar: se documenta como cambio del framework, con su prueba.",
+    "preguntas_abiertas": [
+     "¿Qué versión de Android tiene el teléfono real de prueba? El desbloqueo exige 11 o más (D-03 = T1).",
+     "¿180 días de tiempo sin uso de la sesión offline alcanzan como criterio de la demo, o la mesa prefiere un número distinto? No es valor de producto.",
+     "Cierre de una edición (lo que defina la comisión de P3): ¿hay una fecha de cierre de recepción distinta del fin de la toma, o alcanza con «tardía entra en la próxima publicación»? Depende también de lo que decida la comisión de P1 sobre publicaciones.",
+     "Si P2 deja un dato de contacto (correo, teléfono o DNI), ¿cuenta la primera que llegó o la primera que se tomó? La mesa propone la primera que llegó, porque no depende del reloj del teléfono.",
+     "¿El número de orden por teléfono va al contrato del framework (EnvioDeRespuesta) o queda en los valores del producto?",
+     "Comprobar con keycloak.sh probar, sobre la imagen 26.7.5, que offline_access devuelve refresh_expires_in = 0 y que el refresh sellado viejo sigue sirviendo con revokeRefreshToken = false."
+    ]
+   },
+   "P5": {
+    "frente": "P5 · Publicar la PoC en internet por túnel (REF-0001)",
+    "resumen": "La casa ya publica servicios con túneles de REF-0002. El túnel sale desde adentro hacia REF-0002, así que no se abren puertos del router, y el HTTPS lo pone REF-0002 en su borde. Hoy hay un túnel de escenarios con 11 nombres .(dominio de REF-0001), y agregar un nombre es sumar una regla y un registro DNS, cosa que hace INFRA. La comisión propone usar un solo nombre, el que propuso el PO, y repartir por rutas: el panel público estático en «/», el panel de control con cuenta en «/control», la API de la app en «/api», el contenido que se actualiza sin tienda en «/canal» y el emisor de cuentas en «/cuentas», con su consola de administración sin publicar. Todo corre en el host sin KVM y sale por el túnel. Para el framework no hace falta tocar código: como el certificado es público, la app de Release ya confía en él sin la CA de demostración y sin instalar nada en el teléfono. Alcanza con compilar las tres direcciones con el dominio y sumar una sección corta a la guía. El riesgo de la propuesta §10 («El teléfono real no llega al servidor de prueba») queda resuelto en el diseño, pero sigue abierto hasta medirlo con el teléfono de prueba (REF-0003) usando datos móviles.",
+    "hallazgos": [
+     {
+      "afirmacion": "Palabra del PO sobre P5: «como es academica podes darle dominio en REF-0002 con los dominios mediantes tuneles que tenemos hoy , podría ser REF-0001». Elige internet por la infraestructura que ya existe: no pide un gasto nuevo ni un dominio nuevo.",
+      "fuente": "UICascaron-Framework/UICascaron/Ejemplos/EncuestaMovilidadUrbana/EncuestaMovilidadUrbana.Documentacion/PROMPTs/00-Fase-Previa/01-Relevamiento/OUTPUTs/05-respuestas.md:20",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "La palabra del PO reemplaza lo que había recomendado el agente en rol («En esta versión, la PoC no queda publicada en internet. Si después se publica, lo decide el PO») y la opción A de la ronda 05. TS-9 y D-13 (abierta) del integrador quedan cerradas en el sentido de internet.",
+      "fuente": "01-Relevamiento/INPUTs/04-respuestas.md:31 y :37; 02-Integrador/Documento-Integrador.md:111 y :144; 05-preguntas.md:103-109",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "El túnel de escenarios es un REF-0002 Tunnel (conector REF-0002 2026.10.5) que publica 11 nombres de .(dominio de REF-0001) sin abrir puertos del router. Para agregar un nombre se edita su config.yml y la ruta DNS se crea con cert.pem o desde el panel de REF-0002. conector REF-0002 lee la configuración al reiniciar.",
+      "fuente": "REF-0012:671 y :676-680",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "El túnel y los proxies sin KVM ya se mudaron al host de servicios (etapa 3 de la mudanza, 23 y 25/11). Regla del PO del 22/11: «todo contenedor que no requiera kvm, pasa a REF-0011, en REF-0016 se queda solo lo que necesita kvm».",
+      "fuente": "REF-0012:126-127; REF-0012:34-36",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Precedentes de nombres en la casa: REF-0013 y REF-0013 (front y API por el túnel (REF-0013)), REF-0013 (el PO eligió el nombre), y REF-0013. Todos son nombres hermanos de un solo nivel bajo (dominio de REF-0001).",
+      "fuente": "REF-0012:11-14; REF-0012:13; REF-0012:36-37",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Un escenario Blazor de la casa (REF-0013) ya pasa WebSocket por proxy y túnel. Es lo que necesita un panel Interactive Server.",
+      "fuente": "REF-0012:18-19",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Detrás del túnel, Lab-Geometría declara ForwardedHeaders__KnownNetworks con la red docker interna para conocer la IP real del cliente. La plantilla del panel exige UseForwardedHeaders atado a Proxies:Conocidos y UseRateLimiter («El límite de intentos de ingreso por IP»), y advierte: «vacía, el 429 y la IP de auditoría no sirven detrás de proxy».",
+      "fuente": "REF-0012:35-38; REF-0008:Knowledge-Template-Blazor-Interactive-Server-Panel-De-Control.md:219, :227, :573-590",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Regla B7 de la plantilla del panel: las páginas anónimas son estáticas ([ExcludeFromInteractiveRouting]) porque «sin sesión no hay circuito que negociar». El panel público no abre una conexión viva por cada visitante de internet.",
+      "fuente": "Knowledge-Template-Blazor-Interactive-Server-Panel-De-Control.md:447",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Relevamiento de red del 30/11: de los 11 nombres, «sólo el backoffice de GDA desa tiene auth_basic. El resto depende del login de cada aplicación» y «No se sabe si el control de acceso de REF-0002 protege alguno». También señala como hallazgo el túnel rápido tryREF-0002 «sin control de acceso» (H-02).",
+      "fuente": "REF-0012:60, :78-83, :132",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "La app fija las direcciones al compilar: -p:FcCanalUrl (contenido), -p:FcReceptorUrl (envíos; si falta, usa la del canal) y -p:FcOidcAutoridad (emisor). El valor por omisión es https://canal.invalid. Para cambiar el dominio hay que recompilar y reinstalar, porque es parte nativa y no se actualiza OTA (sin tienda).",
+      "fuente": "UICascaron/Demo/src/FrameworkConcept.Shell/FrameworkConcept.Shell.csproj:89-93, :102-103; ConfiguracionDelCascaron.cs:7-8, :15-16, :22",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Configuración de red de Android: el APK de Release (o el de Debug sin CA) usa «SinCa», que es sólo HTTPS y sólo las autoridades del sistema. La CA de demostración entra únicamente en los debug-overrides del APK de Debug. En el código de la Shell no hay anclaje de certificado (pinning).",
+      "fuente": "Demo/src/FrameworkConcept.Shell/Platforms/Android/Red/SinCa/network_security_config.xml:1-6; Red/ConCaDeDemo/network_security_config.xml:3-13; FrameworkConcept.Shell.csproj:162-169; grep de 'ServerCertificateCustomValidationCallback|pin' en src sin resultados",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "La CA de demostración existe porque «P11 excluye el túnel público». Su problema abierto es que Chrome, en la Custom Tab, no lee la configuración del APK, y hay que instalar la CA como CA de usuario (NO VERIFICADO). En iOS hay que agregarla al llavero del simulador. Con un certificado público, ninguna de las dos cosas hace falta.",
+      "fuente": "Demo/README.md:101-105, :430-434; Demo/DISENO-RED-Y-AUTENTICACION.md:252-258; FrameworkConcept.Shell.csproj:175",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "El framework ya prevé el caso del teléfono real por túnel: FC_KC_HOSTNAME=https://<host-publico> para que el emisor se anuncie con la URL pública, FC_URL_CANAL=https://<host-publico> y -p:FcOidcAutoridad a juego.",
+      "fuente": "Demo/README.md:416-417; Developer-Guide.md:474-483; Demo/infra/keycloak/keycloak.sh:32-33, :89",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "El canal estático ya manda cabeceras pensadas para una caché intermedia: indice.json con «no-cache» y los paquetes con «public, max-age=31536000, immutable» («Los paquetes no cambian nunca»). Sirve tal cual detrás de REF-0002.",
+      "fuente": "Demo/tools/FrameworkConcept.Receptor/CanalEstatico.cs:36-37",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "El chequeo de salud de la app hace GET {FcReceptorUrl}/salud con 3 s de espera y toma 2xx como OK y cualquier otra cosa como falla. Una página de error de REF-0002 con el servidor caído (502/530) se lee como «sin acceso al servidor», que es lo correcto.",
+      "fuente": "Demo/DISENO-RED-Y-AUTENTICACION.md:92-93",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "El emisor de ensayo es Keycloak en modo start-dev, con base H2 dentro del contenedor y usuarios de clave conocida. El README publica las claves de prueba (encuestador/demo-encuestador, supervisora/demo-supervisora). El realm tiene registrationAllowed=false, bruteForceProtected=true con failureFactor 5 y la concesión por clave (directAccessGrantsEnabled) activada.",
+      "fuente": "Demo/infra/keycloak/keycloak.sh:3; Demo/infra/keycloak/realm-fc-demo.json:5-18, :29; Demo/README.md:421-426",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "El receptor de la demo exige un JWT válido (emisor, audiencia y vencimiento) para POST/GET /respuestas y deja libres /salud y el canal. Llega al emisor con la CA de demostración (--oidc-ca). Con el emisor publicado bajo un certificado público, esa CA deja de hacer falta.",
+      "fuente": "Demo/DISENO-RED-Y-AUTENTICACION.md:432-447",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Riesgo escrito en la propuesta §10: «El teléfono real no llega al servidor de prueba […] el teléfono de prueba (REF-0003) no llegaba por red a la máquina del receptor y sólo funcionó con un túnel de laboratorio. Desde REF-0011 no se midió». La mitigación prevista era «Medir el camino de red con INFRA», y §8.1 punto 4 se lo pregunta a INFRA.",
+      "fuente": "REF-0005:663, :622, :542",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Regla de saneo de la propuesta: lo publicado va «sin hosts, IPs, rutas ni repos privados». Los principales son públicos y los complementarios, privados.",
+      "fuente": "REF-0005:512, :516-523",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "Precedente de retiro: cada escenario tiene tres niveles (apagar, desmontar y limpiar). Al retirarlo quedan comentadas sus reglas en el túnel y sus CNAME.",
+      "fuente": "REF-0012:31-34",
+      "tipo": "verificado_en_fuente"
+     },
+     {
+      "afirmacion": "El certificado gratuito del borde de REF-0002 (Universal SSL) cubre el dominio y un nivel de subdominio (.(dominio de REF-0001)), pero no nombres de dos niveles como api.(REF-0001). [SIN VERIFICAR: no se usó la web]",
+      "fuente": "conocimiento general (sin URL abierta)",
+      "tipo": "conocimiento_general"
+     },
+     {
+      "afirmacion": "REF-0002 Tunnel no tiene costo en el plan gratuito, conector REF-0002 admite reglas por ruta (path) dentro de un mismo nombre y pasa WebSocket, y el control de acceso de REF-0002 gratuito alcanza para pocos usuarios. [SIN VERIFICAR]",
+      "fuente": "conocimiento general (sin URL abierta)",
+      "tipo": "conocimiento_general"
+     },
+     {
+      "afirmacion": "Keycloak detrás de un proxy necesita que se le diga que confíe en las cabeceras reenviadas (proxy-headers) y que se anuncie con el hostname público. Admite una ruta relativa (http-relative-path) y su documentación desaconseja start-dev fuera de desarrollo. [SIN VERIFICAR]",
+      "fuente": "conocimiento general (sin URL abierta)",
+      "tipo": "conocimiento_general"
+     },
+     {
+      "afirmacion": "Con un certificado público en el borde, el APK de Release con «SinCa» confía en el servidor sin instalar nada en el teléfono. No conviene anclar el certificado, porque REF-0002 lo renueva solo y un anclaje rompería la app sin aviso. La integridad del contenido OTA ya la da la firma del canal, que no depende del TLS.",
+      "fuente": "deducido de SinCa/network_security_config.xml:1-6, Demo/README.md:70-73 (firma de la semilla y del canal) y del conocimiento general sobre la renovación de certificados del borde",
+      "tipo": "inferencia"
+     },
+     {
+      "afirmacion": "Si el despliegue público importara el realm de la demo, cualquiera con el README podría ingresar como encuestador y mandar respuestas a la PoC. Las cuentas de clave pública no pueden ir al despliegue.",
+      "fuente": "deducido de Demo/README.md:421-426 y realm-fc-demo.json",
+      "tipo": "inferencia"
+     }
+    ],
+    "opciones": [
+     {
+      "opcion": "1. Un solo nombre público, el del PO (REF-0001), repartido por rutas: / público, /control, /api, /canal, /cuentas",
+      "a_favor": "Respeta al pie de la letra el dominio que dio el PO. Es un solo registro DNS y una o dos reglas de túnel. El framework ya admite rutas en las tres URLs, que se fijan al compilar. Es lo más simple de explicar al desarrollador: una dirección. Lo cubre el certificado gratuito, porque es de un solo nivel [SIN VERIFICAR].",
+      "en_contra": "Hay que configurar rutas base (PathBase en el panel y ruta relativa en Keycloak) y cuidar que las cookies del panel y del emisor no se pisen (path distinto). Si el ruteo por rutas da trabajo, se pasa a la opción 2."
+     },
+     {
+      "opcion": "2. Nombres hermanos de un nivel: encuestas-uicascaron (público y control), api-encuestas-uicascaron y cuentas-encuestas-uicascaron",
+      "a_favor": "Es el patrón que ya usa la casa (geometria / api-geometria). Cada servicio queda aislado, con sus cookies y su configuración de host, y es fácil ponerle el control de acceso de REF-0002 a uno solo. Keycloak no necesita ruta relativa.",
+      "en_contra": "Son tres registros DNS y tres reglas, y se aparta un poco de «un dominio» del PO. Nunca usar nombres de dos niveles (api.encuestas-uicascaron…), porque el certificado gratuito no los cubre [SIN VERIFICAR]."
+     },
+     {
+      "opcion": "3. Sumar la regla al túnel de escenarios que ya existe, o crear un túnel propio para la PoC",
+      "a_favor": "Túnel existente: no suma credenciales ni contenedores. Túnel propio: separa una PoC académica de los escenarios de GDA, y reiniciarlo no corta los otros 11 nombres.",
+      "en_contra": "Túnel existente: para agregar la regla hay que reiniciar conector REF-0002, y eso corta un momento los 11 nombres. Túnel propio: una credencial y un contenedor más que custodiar. La elección es de INFRA."
+     },
+     {
+      "opcion": "4. Túnel rápido de tryREF-0002 (el «medio de laboratorio» de la demo)",
+      "a_favor": "No toca DNS ni configuración. La demo ya lo usó con el teléfono de prueba (REF-0003).",
+      "en_contra": "La dirección cambia en cada arranque, y como la app la fija al compilar, cada vez habría que recompilar y reinstalar. Además no tiene control de acceso (el hallazgo H-02 lo señaló como problema). Se descarta."
+     },
+     {
+      "opcion": "5. El control de acceso de REF-0002 (una puerta de REF-0002 antes del login) en el panel de control",
+      "a_favor": "Los bots ni siquiera llegan al formulario de ingreso. Pide un código por correo a una lista de direcciones. Es la protección razonable si el panel llega a mostrar datos personales.",
+      "en_contra": "Se configura en el panel de REF-0002, no en el repo, así que quien clone el ejemplo no lo puede reproducir. Duplica el login que la PoC quiere demostrar y deja afuera a quien no esté en la lista. Nunca puede ir sobre /api, /canal ni /cuentas, porque la app no puede pasar esa pantalla."
+     },
+     {
+      "opcion": "6. Seguir sin internet (opción A de la ronda 05)",
+      "a_favor": "No expone nada.",
+      "en_contra": "Contradice la respuesta del PO a P5 y deja abierto el riesgo §10 (el teléfono de prueba (REF-0003) no llega al servidor). Se descarta."
+     }
+    ],
+    "propuesta": "Lo que la mesa aplicaría (sin hosts, IP ni nombres internos):\n\n1) Dónde corre. Los contenedores de la PoC son el servidor web (los dos paneles y la API) y el emisor de cuentas. Corren en el host de servicios sin KVM, según la regla del PO del 22/11, en una red docker interna, sin puertos abiertos en el host. Salen a internet sólo por un REF-0002 Tunnel. El HTTPS lo pone el borde de REF-0002, y entre el túnel y los contenedores va HTTP por esa red interna. Si se usa el túnel existente o uno propio lo decide INFRA con su [PASE].\n\n2) Dirección única: REF-0001, con estas rutas:\n- «/»: panel público. Es estático (regla B7: [ExcludeFromInteractiveRouting], sin circuito ni conexión viva), y sólo muestra números agregados.\n- «/control/»: panel de control. Es Blazor Interactive Server, con cuenta, y su WebSocket pasa por el túnel como en los escenarios Blazor de la casa.\n- «/api/»: lo que usa la app. Recibe respuestas y entrega el cuestionario vigente y las localidades. Exige token, salvo /api/salud.\n- «/canal/»: contenido OTA firmado, con indice.json en no-cache y paquetes immutable, como ya hace el canal de la demo.\n- «/cuentas/»: emisor OIDC. Se publican sólo /cuentas/realms/<realm>/ y /cuentas/resources/, y la consola /cuentas/admin no se enruta (desde afuera da 404).\nPlan B si las rutas complican: nombres hermanos de un nivel (api-encuestas-uicascaron, cuentas-encuestas-uicascaron), nunca nombres de dos niveles.\n\n3) La app. APK de Release compilado con -p:FcCanalUrl=REF-0001/canal, -p:FcReceptorUrl=…/api y -p:FcOidcAutoridad=…/cuentas/realms/<realm>, con la configuración de red «SinCa». En el teléfono no se instala ninguna CA, la app no ancla el certificado y la integridad del contenido la sigue dando la firma del canal. El dominio se fija una vez: cambiarlo es recompilar y reinstalar.\n\n4) Seguridad mínima de una PoC académica con datos simulados:\n- HTTPS obligatorio en el borde.\n- Panel: login propio con UseRateLimiter por IP en el ingreso, más UseForwardedHeaders con KnownNetworks igual a la red interna del túnel. Sin eso, todos los pedidos parecen venir del túnel y el límite los castiga a todos juntos. También antiforgery y noindex en /control.\n- Emisor: un realm propio de la PoC, sin cuentas de clave pública (las de la demo no se importan). Cuentas creadas por coordinación, registro cerrado, bloqueo tras 5 intentos fallidos (como el realm de la demo) y datos en un volumen persistente.\n- API: token obligatorio, dueño por «sub», tope de tamaño del cuerpo y límite de envíos por cuenta.\n- Aviso visible en la app y en los paneles: «Ejercicio académico: datos simulados. No cargue datos reales».\n- Respaldo de la base y retiro en tres niveles: apagar; desmontar, con la regla del túnel y el DNS; y borrar los datos.\n- el control de acceso de REF-0002 no va por defecto. Sólo en /control, si P2 guarda DNI o correo o si aparece abuso.\n\n5) Si P2 guarda DNI o correo. El servidor de internet guarda sólo una huella con clave secreta (HMAC) del dato normalizado, que alcanza para detectar repetidos, y nunca el valor. El panel de control muestra «posible repetida» sin mostrar el dato. Se suma el control de acceso en /control, y la prueba en la calle se hace con respuestas inventadas. Guardar los valores en claro ya no es «mínimo» y pide cifrado y un plazo de borrado (ver vuelve_al_po).\n\n6) Prueba aislada antes de darlo por bueno (R4). Todo se mide desde fuera de la red de la casa y cada punto se aprueba o no:\n- certificado válido de una autoridad pública;\n- /api/salud responde 200 y la app pasa a «En línea»;\n- /cuentas/admin da 404;\n- el sexto ingreso fallido queda bloqueado en el emisor y da 429 en el panel;\n- después de republicar, indice.json llega nuevo (cabecera cf-cache-status sin HIT viejo);\n- con el teléfono de prueba (REF-0003) en datos móviles: ingreso, encuesta en modo avión, vuelta de la señal, envío solo y actualización OTA.\n\n7) Repos. En el público van el dominio, un compose genérico con <host-publico> y la guía. En el privado (complementario o repo de INFRA) van la superposición con la red interna, la regla del túnel y su nombre, y la ubicación de credenciales. Credenciales en ningún repo.",
+    "vuelve_al_po": [
+     "P2 y P5 juntas. El PO dijo «si, y el dni y el correo, mas que nada para no repetir la encuesta» y «como es academica podes darle dominio en REF-0002». La propuesta del producto prevé además una «prueba final en la calle» con el teléfono de prueba (REF-0003) (§7.3). Si en esa prueba se encuesta a personas reales, sus DNI y correos quedan en un servidor abierto a internet. La comisión recomienda que la PoC use sólo respuestas inventadas y que el servidor guarde, como mucho, una huella (HMAC) del identificador. Si el PO quiere encuestar a personas reales con DNI o correo, eso es una decisión suya sobre datos de terceros, no de la mesa."
+    ],
+    "impacto_en_plan": "Unidades nuevas o que cambian:\n(a) PUB-1 «Despliegue público de la PoC». Es del producto y es mediana. Comprende el compose del servidor web (paneles y API) y del emisor en el host sin KVM, la red interna sin puertos, ForwardedHeaders y límites, el realm propio sin cuentas públicas, la consola del emisor sin publicar, el aviso de datos simulados, el respaldo y el retiro en tres niveles. Depende de que existan el servidor y los paneles (tramo 2), del [PASE] de INFRA para el despliegue y de un [RECURSO] de INFRA para la regla del túnel y el registro DNS (túnel existente o propio, lo decide INFRA). El saneo va adentro: compose genérico en el repo público y superposición en el privado.\n(b) PUB-2 «Humo público y prueba con el teléfono de prueba (REF-0003) por datos móviles». Es del producto y es chica. Son las comprobaciones del punto 6 de la propuesta. Depende de PUB-1 y del turno del REF-0003, y cierra el riesgo §10.\n(c) FW-DOC «Publicar detrás de un túnel o una CDN». Es del framework y es chica, sin código. Es una sección de la Developer-Guide: las tres URLs con rutas al compilar, Release con SinCa sin CA de demostración ni anclaje, KnownNetworks detrás del proxy, emisor con hostname público y cabeceras reenviadas, y cabeceras de caché del canal. También aclara que P11 excluye el túnel público sólo para la demo del framework, no para un producto. Puede ir en paralelo y no depende de INFRA.\n(d) Cambios en la propuesta, que son de INFRA y del PO: la mitigación del riesgo §10 y la pregunta §8.1 punto 4 («el camino de red del REF-0003») pasan a ser el [PASE] del túnel y la prueba PUB-2. En el integrador se cierran TS-9 y D-13 con la palabra del PO (internet por túnel). TS-8 (la tecnología) no la tocó el PO y sigue como estaba propuesta.\n(e) La CA de demostración sigue sólo para el desarrollo local con el emulador. El despliegue no la usa.",
+    "riesgos": "- Exposición a cualquiera. Habrá bots que prueben el ingreso o llenen la base. Lo mitigan el límite de intentos por IP (sólo si KnownNetworks está bien puesto), el bloqueo del emisor, el token obligatorio en /api y el tope de envíos.\n- Túnel compartido. Agregar la regla reinicia conector REF-0002 y corta un momento los otros 11 nombres.\n- Emisor en start-dev con H2: si se recrea el contenedor sin volumen, se pierden las cuentas. Además, la concesión por clave (ROPC) queda expuesta: el bloqueo por intentos debería cubrirla [SIN VERIFICAR].\n- Caché de REF-0002: si alguna capa ignora las cabeceras del canal, la app podría ver un índice viejo. La firma del canal evita aceptar contenido inválido, pero la actualización se demoraría.\n- El dominio queda fijo en la parte nativa de la app: cambiarlo obliga a reinstalar.\n- Datos personales, si P2 guarda DNI o correo en un servidor de internet.\n- Varias afirmaciones sobre REF-0002 y Keycloak son conocimiento general sin verificar, porque no se usó la web: cobertura del certificado gratuito, ruteo por path en conector REF-0002, control de acceso gratuito y ruta relativa con cabeceras de proxy en Keycloak. Antes de PUB-1 hay que verificarlas con dos fuentes o la oficial (R3). Consultas sugeridas para el banco: «REF-0002 universal ssl second-level subdomain coverage», «conector REF-0002 ingress rules path regex websocket», «keycloak hostname proxy-headers http-relative-path production».\n- Carga del host de servicios. Es un servicio permanente, y las reglas de la casa piden turno para todo «docker run»; INFRA tiene que decir si queda fijo o se levanta a demanda.\n- Filtración en el repo público de nombres de túnel, hosts o rutas internas; el saneo y la lectura independiente lo previenen.",
+    "preguntas_abiertas": [
+     "INFRA: ¿la regla va en el túnel de escenarios existente o en un túnel propio de la PoC? ¿Quién crea el registro DNS y en qué ventana se reinicia conector REF-0002?",
+     "INFRA: ¿la PoC publicada queda prendida todo el tiempo o se levanta a demanda con turno? ¿Cómo encaja un servicio permanente en la regla de «todo docker run con turno»?",
+     "Comisión de paneles y servidor: ¿los dos paneles y la API van en un solo host ASP.NET (más simple de rutear) o en contenedores separados?",
+     "Comisión de cuentas: ¿quién emite los tokens de los encuestadores (Keycloak publicado bajo /cuentas u otro emisor) y cómo da de alta coordinación a un encuestador desde el panel?",
+     "Hay que verificar en el humo que un FcReceptorUrl con ruta (/api) arme bien /api/salud y los envíos, y que el canal con prefijo /canal sirva {canal}/puente-{mayor}/indice.json.",
+     "Antes de PUB-1 hay que verificar en fuentes (R3) la cobertura del certificado gratuito para nombres de un nivel, el ruteo por path de conector REF-0002 y la configuración de Keycloak detrás de un proxy con ruta relativa.",
+     "¿Se publica la consola del emisor por alguna vía, aunque sea con el control de acceso, o se administra sólo desde la red interna? (recomendado: sólo red interna)"
+    ]
+   }
+  },
+  "refutacion": {
+   "frentes": [
+    {
+     "frente": "P3 · Quién arma y cambia el cuestionario",
+     "veredicto": "se_sostiene_con_ajuste",
+     "objeciones": [
+      "Lo central se sostiene. Lo verifiqué en la fuente: el renderizador es genérico (EncuestaRenderer.razor:2-7), la página pide la definición por el puente (Encuesta.razor:7-12), el id está fijo en el código (Inicio.razor:65, Encuesta.razor:121) y las reglas de evolución son las que dice la comisión (EvolucionDeDefiniciones.cs:5-38). También es correcto que hoy el cuestionario no se programa ni se compila, con el límite del punto siguiente.",
+      "La comisión dice que un tipo de pregunta nuevo «es contenido nuevo por el canal, sin reinstalar», y eso es falso. Lo repite en la aclaración para el PO y en el impacto («chico»). La definición también la lee el cascarón nativo, que lleva el contrato compilado adentro. Al bajarla, el Actualizador la lee con DefinicionEncuesta.Leer y, si no puede, la rechaza como PaqueteInvalido (Actualizador.cs:515-526). El enum TipoDePregunta tiene cinco valores (DefinicionEncuesta.cs:50-57) y el conversor no acepta valores desconocidos (JsonDelContrato.cs: JsonStringEnumConverter con allowIntegerValues false). Además, el almacén guarda la definición reescribiéndola desde el registro ya leído (AlmacenDeDefinicionesSqlite.cs:14-15): un campo de regla nuevo, por ejemplo un patrón, se pierde sin aviso. Y la Shell compila Core adentro (FrameworkConcept.Shell.csproj:201). Por eso un tipo «correo» o «dni», o una regla de patrón, obligan a sacar un cascarón nuevo, que se reinstala. Antes de la primera instalación de la PoC eso no cuesta nada, pero el mensaje al PO tiene que decirlo bien. Sin tocar el cascarón se pueden usar los tipos que ya existen: el DNI como «entero» con mínimo y máximo, y el correo como «texto» con largo mínimo, sin validar el formato.",
+      "F2 (encuestas.getVigentes, o que el índice informe la encuesta vigente) es un método del puente, y los métodos los atiende el cascarón nativo (DespachadorDelPuente.cs:176-198: «este cascarón no lo implementa»). Subir el menor del puente no evita reinstalar: un teléfono con el cascarón viejo no tiene ese método. Sirve si entra en el cascarón antes de la primera instalación. La comisión tiene que decirlo, porque si no la alternativa de costo cero parece equivalente.",
+      "F3 no es «ya previsto, costo casi nulo». La propuesta §5.1 manda Survey/ a la librería del contenido, pero no prevé que la use el panel. Además, EncuestaEnCurso usa FrameworkConcept.Core.Application.Definiciones (DefinicionValidator), y §5.1 manda Core/Application al ejemplo, no al framework (REF-0005:175). El proyecto Content es una app Blazor WebAssembly (FrameworkConcept.Content.csproj:1). Usar el renderizador en un panel Interactive Server exige separarlo en una librería Razor propia. Es chico, pero no es nulo.",
+      "Las comisiones proponen como «lo que la mesa aplicaría» cambios del framework (F1, F2 y F3). La propuesta del producto fija que toda fricción del framework va como reporte a UICascaron.Documentacion/Reportes/ y se arregla en el repo UICascaron, con su prueba y una versión nueva del paquete: «No se parcha en el ejemplo» (REF-0005:332-349). La mesa del producto puede pedirlos y justificarlos, pero no aplicarlos.",
+      "La comisión dice que D-11 «pasa a» un panel donde coordinación arma la edición. Eso da por hecho el escalón E2, que la misma comisión deja al PO. Con E1 solo, coordinación pega un JSON. El cambio de D-11 tiene que quedar condicionado a la respuesta del PO.",
+      "Lo de SurveyJS, Form.io y Microsoft Learn sale de la web y yo no la usé, así que no lo pude contrastar. No cambia la recomendación: la razón de fondo, que esas librerías usan otro formato y pierden la compuerta, es local y se sostiene (esquema.json, EvolucionDeDefiniciones.cs)."
+     ],
+     "errores_de_hecho": [
+      "Cita mal ubicada: la comisión atribuye «Tiene una versión: puede cambiar durante la encuesta» a 05-preguntas.md:69. Está en Idea-Inicial.md:69. La línea 69 de 05-preguntas.md es la opción A de P3, y la frase parecida de 05-preguntas.md:67 («Puede cambiar mientras dura la encuesta») es el contexto que escribió el agente, no palabra del PO.",
+      "«Pedir DNI o correo con validación obliga a cambiar el esquema, el validador y el renderizador. Eso es contenido nuevo por el canal, sin reinstalar» (hallazgo sobre esquema.json; también en vuelve_al_po y en el impacto). Las fuentes dicen otra cosa: el cascarón nativo lee y reescribe la definición con su contrato compilado (Actualizador.cs:515-526; AlmacenDeDefinicionesSqlite.cs:14-15; DefinicionEncuesta.cs:50-57; Shell.csproj:201). Un tipo nuevo se rechaza como PaqueteInvalido y una regla nueva se pierde: hace falta un cascarón nuevo.",
+      "«F3 ... ya está previsto en la propuesta §5.1»: §5.1 (REF-0005:173-178) asigna Survey/ a la librería del contenido, pero Core/Application, de la que depende EncuestaEnCurso, la asigna al ejemplo. No prevé su uso en el panel."
+     ],
+     "premisa_compartida": "La pregunta de la ronda, la evaluación de la fase 999 y la comisión comparten dos premisas. La primera es que el cuestionario cambia dentro de una misma encuesta (v1 a v2 con el mismo encuestaId, el foco ESC-4). La segunda es que, como el cuestionario es un dato, cambiarlo nunca obliga a reinstalar. La primera choca con «si o si se armar el cuestionario antes de lanzar ... la encuesta 2026 se edita su formulario y se lanza», y la comisión la manda bien al PO. La segunda vale para los textos, las preguntas de los cinco tipos existentes y aflojar reglas, pero no para tipos ni reglas nuevas, que tocan el contrato compilado en el cascarón nativo. Leyendo la fuente entera, se sostiene sólo con esa salvedad.",
+     "ajuste": "1) Corregir la aclaración al PO. Corregir textos, sumar preguntas de los tipos que ya existen o aflojar reglas llega sin reinstalar. Un tipo o una regla nuevos (correo, DNI con formato) cambian el contrato del cascarón nativo: entran antes de la primera instalación o piden reinstalar. 2) Decir que F2 también va en el cascarón, antes de la primera instalación. 3) Bajar F3 a «chico»: separar el renderizador y su validador en una librería Razor. 4) Mandar F1, F2 y F3 como reportes al framework (§6.4), no como cambios que aplica la mesa. 5) Dejar D-11 condicionada a la respuesta del PO sobre E2. 6) Corregir la cita a Idea-Inicial.md:69.",
+     "vuelve_al_po_faltante": [
+      "La edición 2026 como encuestaId nuevo, mientras se terminan de enviar las respuestas de 2025, son dos encuestas a la vez. Choca con la frase de la idea «Fuera de esta versión: ... más de una encuesta a la vez» (Idea-Inicial.md:83). La comisión lo deja como pregunta abierta, con su lectura («una activa para tomar y las viejas sólo para enviar»), pero tendría que ir en vuelve_al_po con esa frase."
+     ]
+    },
+    {
+     "frente": "P4 + TS-10 · Trabajo sin señal sin límite de fechas, y respuestas que llegan fuera de regla",
+     "veredicto": "se_sostiene_con_ajuste",
+     "objeciones": [
+      "El diagnóstico se sostiene. Verifiqué que PerderSesionAsync llama a QuitarDesbloqueoAsync (SesionDelUsuario.cs:581-585 y 596-603), que eso deja «identidad sí, desbloqueo no» y que el arranque en frío lleva entonces a SinCuenta (DISENO:184-190). También verifiqué que los alcances son una constante (Oidc.cs:259; ConfiguracionDelCascaron.cs:26) y los tiempos del realm (realm-fc-demo.json:10-13). Es además una desviación del propio diseño, que dice que la clave AES la borra el cierre de sesión (DISENO:322).",
+      "La opción TS-10 A está mal descripta, y eso infla la B. La comisión dice que lo rechazado «vive sólo en el teléfono». El receptor de la demo guarda la carta muerta en el servidor, visible: «va a CARTA MUERTA: se guarda, visible, y se contesta 422» (RecepcionDeRespuestas.cs:17-19). El hallazgo de la propia comisión lo dice. La regla B, «guarda todo lo que puede leer», ya es casi lo que hay hoy. Lo único nuevo de fondo es el cambio de P13.5.",
+      "El cambio de P13.5 (FW-4) no hace falta para la meta 1 y la mesa no lo puede aplicar sola. No hace falta porque la carta muerta ya queda guardada y visible en el servidor, y porque la misma comisión propone no retirar versiones mientras la edición esté abierta, cosa que alcanza para la PoC. No lo puede aplicar porque P13 es una regla del dictamen del framework (02-Cascaron:178-186, folio 035), y el plazo de 30 días de aviso para retirar una versión lo aprobó el PO en forma explícita (folio 036, líneas 21-25; ParametrosDeProducto.cs:24-25). Va como reporte al framework (propuesta §6.4) y, como cambia el sentido de un parámetro aprobado por el PO frente a su frase nueva de «meses» sin señal, el choque tiene que verlo el PO.",
+      "R-1 promete demasiado. Dice que ninguna fecha frena «ni la toma ni el envío», pero la R-4 de la misma comisión pone 180 días de tiempo sin uso de la sesión offline. Pasado ese plazo, el envío espera a que el encuestador vuelva a ingresar. Es razonable, porque al volver hay señal, pero R-1 tiene que decirlo.",
+      "R-3 y R-4 no encajan como están escritas. Con tokens offline, refresh_expires_in es 0 y el framework no fija vencimiento local (Oidc.cs:153-156). Entonces todo invalid_grant se clasifica como RenovacionRechazada y no como Vencida (SesionDelUsuario.cs:213-219), y el encuestador ve «El servidor cerró tu sesión». El teléfono no distingue «pasaron los 180 días» de «lo revocaron», así que con R-4 la distinción de R-3 (Vencida conserva, Revocada borra) no se aplica nunca. La prueba de 2 minutos sin uso tiene que esperar ese mensaje y ese camino. R-3 sigue sirviendo para emisores que informan el vencimiento.",
+      "La regla 5 de TS-10 (tomada después del cierre de la edición: «observada», no cuenta) cae justo sobre el caso del PO: un encuestador que pasa meses sin señal no puede enterarse del cierre. Además, el «cierre de una edición» no existe en la idea, cuyos procesos 1 a 7 no lo incluyen. Es un concepto de producto nuevo y no lo decide la mesa.",
+      "El emisor de cuentas se da por elegido (Keycloak con offline_access, PR-3). La propuesta dice que infra/keycloak va con el ejemplo «sólo si su Fase Previa elige ese emisor» (REF-0005:211), y la evaluación de la fase 999 ya lo marcó como faltante. Es técnico, y la mesa lo puede decidir, pero tiene que decidirlo de forma explícita y con su porqué, no suponerlo.",
+      "R-2 (desbloqueo obligatorio) se aparta del borrador del framework escrito por el PO: «se le ofrece \"usar la seguridad del teléfono para entrar\". Si acepta» (Framework-APP.md:151). Como opción por app se sostiene, porque la exige su frase de P4 y la sesión ya se la había propuesto antes de que contestara (05-respuestas.md §3). Pero hay que decirle al PO que deja afuera a los teléfonos sin bloqueo de pantalla o con Android menor que 11.",
+      "PR-2 y la pregunta sobre el número de orden: si va al contrato EnvioDeRespuesta, el cascarón nativo lo pierde, porque deserializa el envío con su contrato compilado (DespachadorDelPuente.cs:206-209). Va en el cascarón antes de la primera instalación, o se manda dentro de Valores.",
+      "Hay constantes que la comisión fija sin medir: el «+1 día» de fecha dudosa y los 90 días de la prueba de volumen, distintos de los 180 del tiempo sin uso. Tienen que figurar como criterio de la demo (protocolo R4). Además, un reloj atrasado a mano pasa el filtro de fecha dudosa y vuelve aceptable una respuesta de versión retirada (protocolo R2).",
+      "Igual que en P3, FW-1 a FW-5 son cambios del framework: van como reportes (§6.4), no como algo que aplica la mesa. Nota menor: las etiquetas R-1 a R-7 se pisan con el R-2 del integrador (riesgo de 280) y con las reglas R1 a R5 del protocolo."
+     ],
+     "errores_de_hecho": [
+      "TS-10 A: «Lo rechazado vive sólo en el teléfono: con meses de atraso y un retiro de por medio, se pierde para la oficina». Falso: el receptor guarda la carta muerta en el servidor y queda visible (RecepcionDeRespuestas.cs:17-19, 150-154).",
+      "«el código no lo cumple en dos puntos». El segundo punto (sin desbloqueo, el arranque en frío pide la cuenta) no es el código apartándose del diseño: es una decisión escrita del propio diseño (DISENO:190, corrector E03). Lo que se contradice es el principio de §3.1 con la tabla de §3.2. El primer punto, borrar la clave al vencer, sí se aparta del diseño (DISENO:322: «Cierre de sesión la borra»).",
+      "R-1: «Ninguna fecha frena nada en el teléfono: ni la toma ni el envío». Lo contradice R-4, de la misma comisión: con 180 días sin uso, el emisor contesta invalid_grant y el envío espera al reingreso."
+     ],
+     "premisa_compartida": "La pregunta, la evaluación de la fase 999 y la comisión comparten la premisa de que el límite de fechas es sólo cosa de la sesión con el servidor. El refutador de la fase 999 ya había mostrado que el arranque en frío sin desbloqueo también corta, y la comisión lo incorpora bien. Leyendo la fuente entera aparecen otros límites. Los vigentes son el retiro de versiones (P13.5, que la comisión encontró) y la vigencia de 30 días del índice firmado; ésta no afecta al teléfono sin señal, porque el índice sólo se verifica al bajarlo (Actualizador.cs:351-363). Y la comisión agrega dos nuevos: los 180 días sin uso y el cierre de la edición, que pega justo sobre el caso del Amazonas. La premisa se sostiene con el ajuste.",
+     "ajuste": "1) Corregir la descripción de TS-10 A: la carta muerta ya se guarda en el servidor. 2) Sacar FW-4 de lo que aplica la mesa: en la PoC alcanza con no retirar versiones mientras la edición esté abierta. El cambio de P13.5 va como reporte al framework y su choque con el parámetro aprobado en el folio 036 lo resuelve el PO. 3) Reescribir R-1: lo único que pide señal es ingresar, y después de 180 días sin uso, reingresar al volver. 4) Ajustar R-3 y R-4: con tokens offline, todo rechazo del emisor llega como «revocada», y la prueba tiene que esperar ese camino. 5) Declarar de forma explícita que la mesa elige Keycloak como emisor, y por qué. 6) Marcar el «+1 día», los 90 días y los 180 días como criterios de la demo. 7) Mandar FW-1 a FW-5 como reportes al framework.",
+     "vuelve_al_po_faltante": [
+      "Regla 5 de TS-10, edición cerrada: lo tomado después del cierre queda «observada» y no cuenta. Choca con la frase del PO «puede estar meses, recoleta los datos vuelve y sincroniza sus datos», porque el teléfono sin señal no puede saber que la edición se cerró. Además crea un concepto, el cierre de una edición, que la idea no tiene.",
+      "FW-4, cambio de P13.5: el PO aprobó en forma explícita «30 días de aviso para retirar una versión de encuesta» (folio 036) y ahora dice que no quiere límites de fechas. Resolver ese choque le corresponde a él. La mesa puede evitarlo en la PoC no retirando versiones mientras la edición esté abierta.",
+      "Desbloqueo obligatorio (R-2): se aparta de «Si acepta» del borrador del framework del PO (Framework-APP.md:151) y excluye teléfonos. No es una decisión nueva del PO, porque ya se le propuso y no la objetó, pero hay que informárselo con esa consecuencia."
+     ]
+    },
+    {
+     "frente": "P5 · Publicar la PoC en internet por túnel",
+     "veredicto": "se_sostiene_con_ajuste",
+     "objeciones": [
+      "Lo central se sostiene y lo verifiqué. Las URLs se fijan al compilar, con el valor por omisión canal.invalid (Shell.csproj:86-103; ConfiguracionDelCascaron.cs:15-16). SinCa es sólo HTTPS con las autoridades del sistema (SinCa/network_security_config.xml:1-6). La CA de demostración existe porque «P11 excluye el túnel público» (Demo/README.md:101). El túnel tiene 11 nombres sin puertos abiertos (REF-0012:671). B7 hace estáticas las páginas anónimas y la plantilla advierte sobre KnownNetworks (Knowledge-Template...:447 y 576). El riesgo §10 es el que cita la comisión (Propuesta:663). El dominio único sigue la frase del PO.",
+      "La comisión dice que en el integrador «se cierran TS-9 y D-13». D-13 abarca también la tecnología de paneles, servidor y despliegue (Documento-Integrador.md:144, que remite a TS-8 y TS-9), y la misma comisión dice que TS-8 «no la tocó el PO». No se puede cerrar D-13 entera: se cierra la parte de dónde corre (TS-9) y TS-8 sigue con dueño PO (Documento-Integrador.md:110). Toda la propuesta, con panel Blazor Interactive Server, PathBase y un host ASP.NET, se apoya en esa tecnología, que el PO no confirmó. Que no la haya objetado no es aprobarla. También sigue sin respuesta la duda de si «las aplicaciones» incluía los paneles.",
+      "El emisor se da por elegido (Keycloak bajo /cuentas), igual que en P4. La propuesta del producto lo condiciona a que la Fase Previa lo elija (Propuesta:211). La comisión lo deja como pregunta abierta, pero el diseño de las rutas ya lo supone.",
+      "Quedan dos sistemas de identidad: el panel con «login propio» y los encuestadores en Keycloak. La idea dice que coordinación «da de alta a los encuestadores» (Idea-Inicial.md:90). Desde el panel, eso exige la API de administración del emisor por la red interna. Es compatible con no publicar /cuentas/admin, pero hay que decirlo, porque si no, el alta queda sin camino.",
+      "El emisor en start-dev con H2, expuesto a internet y con la concesión por clave (ROPC) activa (realm-fc-demo.json:29; keycloak.sh:3), figura como riesgo pero no como decisión. La propuesta habla de «volumen persistente» y no dice si sigue en start-dev. Para una PoC académica se puede aceptar, pero que la acepte la mesa por escrito, con el bloqueo por intentos verificado contra ROPC.",
+      "Punto 5 (HMAC del DNI o el correo): decide sobre el frente P2. Lo correcto es que lo proponga la comisión de P2 o que vaya al PO, que es lo que hace su vuelve_al_po. Hay que cuidar que no se aplique por la vía de P5 antes de que P2 resuelva.",
+      "Frase del PO: «con los dominios mediantes tuneles que tenemos hoy». Esa frase favorece el túnel que ya existe. Un túnel propio es una decisión técnica de INFRA y no contradice al PO, pero conviene registrar que se aparta un poco de su frase.",
+      "Saneo: el resumen y los hallazgos nombran hosts internos (REF-0011, REF-0016, REF-0017), rutas privadas del scratchpad y la cantidad de nombres del túnel. La propuesta en sí está saneada, pero si los hallazgos se publican, hay que limpiarlos.",
+      "Nota menor: no hace falta compilar en Release. El APK de Debug sin claves/tls también usa SinCa (Shell.csproj:162-169). Release es una elección razonable, no un requisito.",
+      "FW-DOC interpreta P11, que es un dictamen del framework: va como reporte o como cambio de la guía en el repo del framework (§6.4). Lo que la comisión dice de REF-0002 y Keycloak (certificado de un solo nivel, ruteo por ruta, control de acceso, ruta relativa) es conocimiento general, y la comisión lo marca bien como [SIN VERIFICAR] y lo pone como condición previa a PUB-1. Por mi conocimiento general, sin verificar acá, coincide con lo que se sabe."
+     ],
+     "errores_de_hecho": [
+      "«En el integrador se cierran TS-9 y D-13 con la palabra del PO». D-13 incluye la tecnología, que es TS-8 (Documento-Integrador.md:110 y 144), y el PO no la contestó. Sólo se cierra TS-9 y la parte de D-13 sobre dónde corre la PoC.",
+      "«la app de Release ya confía en él sin la CA de demostración»: es cierto, pero también confía el APK de Debug compilado sin claves/tls (Shell.csproj:162-169). Se puede usar Release, pero no es la única forma."
+     ],
+     "premisa_compartida": "La pregunta y la evaluación de la fase 999 partían de que «público» quería decir «sin cuenta», no «en internet». El PO la desplazó y la comisión lo toma bien. La premisa nueva que comparten la comisión y el plan es que la tecnología propuesta (Blazor Interactive Server, ASP.NET con SQLite, Docker) y el emisor (Keycloak) ya están decididos. La fuente no lo sostiene: TS-8 sigue abierta con dueño PO y el emisor está condicionado a la Fase Previa (Propuesta:211). El resto del diseño de red se sostiene.",
+     "ajuste": "1) Cerrar sólo TS-9 y la parte de D-13 sobre dónde corre, y dejar TS-8 para que la confirme el PO, o asentarla en el normalizado como «propuesta sin objeción del PO». 2) Declarar Keycloak como elección de la mesa y decir cómo da coordinación de alta a los encuestadores desde el panel. 3) Que la mesa decida por escrito start-dev o start, y pruebe el bloqueo por intentos contra ROPC. 4) Sanear los hallazgos antes de cualquier publicación. 5) Mandar FW-DOC como reporte o PR del framework.",
+     "vuelve_al_po_faltante": [
+      "TS-8 y la duda sobre «las aplicaciones», es decir, la tecnología de los paneles y del servidor. El PO contestó P5 sólo con el dominio («como es academica podes darle dominio en REF-0002 ... REF-0001»). PUB-1 da por hecha esa tecnología y el integrador la tiene con dueño PO (Documento-Integrador.md:110)."
+     ]
+    }
+   ],
+   "cruces": "1) P3, P4 y P2 con el cascarón nativo. Tres propuestas tocan el contrato que el cascarón nativo trae compilado: los tipos o reglas nuevos para DNI y correo (P3/P2), F2 encuestas.getVigentes (P3) y el número de orden en EnvioDeRespuesta (P4). Las tres tienen que entrar en el cascarón antes de la primera instalación. Si no, piden reinstalar, cosa que ninguna comisión dice. Evidencia: Actualizador.cs:515-526, AlmacenDeDefinicionesSqlite.cs:14-15, DespachadorDelPuente.cs:176-209. 2) P3 con P4, ediciones. Con el modelo «una edición es un encuestaId nuevo» y la regla 5 de TS-10, el encuestador que pasa meses sin señal mientras cambia la edición vuelve con todo «observado», y eso choca con la frase del PO en P4. Además, tener 2025 pendiente de envío y 2026 activa son dos encuestas a la vez, lo que la idea deja afuera (Idea-Inicial.md:83). 3) P4 con P5, emisor. Las dos comisiones dan Keycloak por elegido, sin que nadie lo haya decidido (Propuesta:211). Con tokens offline de 180 días, un emisor publicado en internet, ROPC activo y start-dev, la decisión sobre el emisor deja de ser de detalle. La revocación desde la consola (P4, R-7) sólo se puede hacer por la red interna (P5), y conviene escribirlo. 4) P3 con P5, firma. E2 (lanzar desde el panel) pondría la llave de firma en un servidor expuesto a internet. E1 lo evita, y eso refuerza que E2 dependa del PO y de INFRA. 5) P5 con P2. La huella HMAC y el aviso «no cargue datos reales» deciden sobre los datos de P2. El dato repetido de la regla 6 de P4 funciona igual con una huella. Que la decisión quede en P2 o en el PO. 6) Las tres comisiones ponen cambios del framework (F1 a F3, FW-1 a FW-5, FW-DOC) en «lo que la mesa aplicaría». La propuesta exige que vayan como reportes, con su arreglo y su prueba en el repo del framework (Propuesta:332-349).",
+   "faltantes": "a) Nadie elige el emisor de cuentas de forma explícita. P4 y P5 lo dan por hecho, y la fase 999 ya lo había marcado. b) El cierre de una edición es un concepto nuevo que nadie define (P3 no lo tiene, P4 lo usa). c) El conflicto sobre el cambio de contraseña (D-17 contra la propuesta §6.8), señalado por la fase 999, no lo retoma ninguna comisión, aunque P4 y P5 tocan el ingreso y el alta de encuestadores. d) Para ninguna de las tres comisiones pude verificar las fuentes web (SurveyJS, Form.io, Microsoft Learn, SurveyCTO), porque esta ronda no usa la web: quedan como dicho de la comisión. e) TS-8, la tecnología de los paneles, sigue con dueño PO y nadie la lleva a vuelve_al_po."
+  }
+ }
+}

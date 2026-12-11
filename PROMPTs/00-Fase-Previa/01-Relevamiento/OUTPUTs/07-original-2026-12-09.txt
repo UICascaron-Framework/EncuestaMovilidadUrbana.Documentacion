@@ -1,0 +1,46 @@
+Testimonio de la ronda 07: los siete mensajes del PO en la consola de Mi-Claudia (transcripto 67826747), literales,
+en orden. Origen humano verificado en el transcripto. Lo copia el conductor [UICascaron 0936b47a]; no se edita.
+
+--- mensaje 1 · 2026-12-09 15:09:19 -03 · id f45f0fd6-7ac4-4936-b5ce-598d29cc962e · sha256 3a6fdba871234ac2ecada8c9ec1399920d0c943bde7d3cc7fc9409b9b9a200ce
+el P1, P2, P3 y P3 . lo habiamos hablado, telefono y opcional nombre  y dni -el P2,P3 y P4 necesito que expliques
+
+--- mensaje 2 · 2026-12-09 15:15:02 -03 · id 99850d92-5d3d-4b06-a67f-a1f8a49aaeae · sha256 4dff4b3e80e0677206ae31e20657c085d486ac0050dfa03bb06a1710ce3ee3cf
+entiendo, habia un editor de formularios de encuestas,  la idea es cuando se inicia la encuesta en un periodo , ese periodo es el activo durante el ciclo de encuesta que se defina , si un encuetador se va al amazonas, y vuelve dieza años despues, los datos encuestados serán rechazados porque el periodo encuestado se cerro , mientras este en el peroido valido al que corresponde el fomulario va a ser aceptada la sincronización - de ultima se aceptan los datos para tener auditoria luego, pero no forman parte de los calculos estadisticos- esto deberia estar en el documento de idea inicial para que sea reutilizado por otros
+
+si el , cambio de contraseña en el primer increo, esta bien , asi como tiene un panel Geometria para resetear por administrador la contraseña junto con la baja y inhabilitación del usuario
+
+que te parece ahí?
+
+--- mensaje 3 · 2026-12-09 15:18:41 -03 · id 7d686e4b-4386-454e-81d5-6e9153396a8b · sha256 3816239b5868c0682a8f221fcab614fc389f3bbb17507f14f0a7e158eae50fa1
+y si!, jaja, y si puede caer un meteorito tambien y se pierde el planeta entero, - si quedo en el telefono y no sincronizo y el telefono murio se perdio - ahora lo que decis de mostrar siempre en pantalla por enviar esta muy bien, y deberia tener un boton para forzar la sincronizacion
+
+--- mensaje 4 · 2026-12-09 15:18:54 -03 · id 0bf43a67-b37e-417b-94db-db7fdca1d928 · sha256 f869bacc90520cf3dcda045e276f88fcb123d763cc127339a6813e8ae2d0e840
+P1 como te dije y que corrija
+
+--- mensaje 5 · 2026-12-09 15:19:26 -03 · id 6ffade01-83c4-406c-b088-8ab9d74197de · sha256 c64c6656e7b09a631eed4654b66adc52e304949fb578888fa244eafcf213739c
+esto tal cual `
+
+<pasted_content id="3865">
+Jaja, de acuerdo: si el teléfono murió sin sincronizar, se perdió. Queda aceptado, con dos cosas en la pantalla:
+- **«Por enviar: N»** siempre a la vista;
+- **un botón para forzar la sincronización.**
+
+Ya está anotado. Me faltan tres respuestas cortas para mandarle todo junto a UICascaron:
+1. **P1:** el teléfono, ¿es **opcional** u **obligatorio**? Nombre y DNI ya quedaron como opcionales.
+2. **P3, el desbloqueo con huella o PIN obligatorio** en esta app, para poder trabajar meses sin señal. ¿Va?
+3. **P3, «las aplicaciones» son las del teléfono,** y los paneles y el servidor van con .NET 10, Blazor, SQLite y Docker. ¿Va?
+
+Y una de la P2: **el editor de formularios**, ¿queda para la versión siguiente o lo querés en esta?
+
+Por ejemplo: «teléfono obligatorio, desbloqueo va, aplicaciones va, editor después».
+</pasted_content id="3865">
+
+``
+
+aprobalo y envialo
+
+--- mensaje 6 · 2026-12-09 15:24:53 -03 · id 60bb63e7-d096-43b0-902f-5ed1342f55b7 · sha256 537039b57a1a39561a2adb14dcd120cdfe33a2c958205c12c3248b7af7e25b3f
+te pregunto que se hace normalmente en encuesta como esa que se pide ogligatorio y que no?
+
+--- mensaje 7 · 2026-12-09 15:28:37 -03 · id 0ec33655-6f85-46e9-a66b-9f7dbd6211c1 · sha256 dd77c3a00e2e04fd0ddd496bd672d45d4312f4040808159028e8def64411d383
+perfecto completa con tu recomendación y referencias y envialo

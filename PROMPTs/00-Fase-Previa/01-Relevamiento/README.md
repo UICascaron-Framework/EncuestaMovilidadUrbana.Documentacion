@@ -1,0 +1,47 @@
+# Tool-prompt 01 · Relevamiento y planteo de la idea inicial
+
+> Va en `<COM>/PROMPTs/00-Fase-Previa/01-Relevamiento/README.md`. Repetible: se invoca «Leer y ejecutar `<COM>/PROMPTs/00-Fase-Previa/01-Relevamiento/README.md`». Lo orquesta `<FW>/CDD/Orchestrator/00-Fase-Previa.md` §3.1.
+
+## Índice
+
+1. [Objetivo](#1-objetivo)
+2. [Entradas y salidas](#2-entradas-y-salidas)
+3. [Pasos](#3-pasos)
+4. [Criterio de salida](#4-criterio-de-salida)
+5. [Cómo se ejecutó esta vez](#5-cómo-se-ejecutó-esta-vez)
+
+## 1. Objetivo
+
+Reunir la información del producto y cerrarla en el **planteo de la idea inicial**, el punto final de la primera etapa de requerimientos.
+
+## 2. Entradas y salidas
+
+| Entra | Sale |
+|---|---|
+| Lo que la persona aporte (documentos, planillas, sistemas, antecedentes) y sus respuestas | `INPUTs/` (copias, conversaciones y lo que la persona deposita), `OUTPUTs/` (preguntas, retiros y transcripciones de un agente), `Inventario-Fuentes.md`, `Planteo-Idea-Inicial.md` |
+
+## 3. Pasos
+
+1. **Reunir.** Copiar a `INPUTs/` cada documento que la persona aporte, con fecha. Lo que no se puede copiar se referencia por ruta o URL. Una **fuente de dominio de referencia** (documentación de un producto parecido, no de la persona) se reúne e inventaría por ruta **sin leerla** quien entrevista, con «aislada» en «Leído» (regla de aislamiento D-5, `inventario.md` §1).
+2. **Inventario.** Plantilla `<FW>/CDD/Templates/fase-previa/inventario.md`: una fila por fuente, con hueco.
+3. **Elicitación por rondas.** Por cada hueco o sección del planteo sin cita, una ronda de hasta cinco preguntas, con el orden y el reparto de `<FW>/CDD/Orchestrator/00-Fase-Previa.md` §4. Un solo registro por ronda: con la persona en el chat, plantilla `conversacion.md`, respuesta literal en `INPUTs/Conversacion-NN-<tema>.md`; fuera del chat, plantilla `preguntas.md`: las preguntas, que escribe el agente, en `OUTPUTs/NN-preguntas.md`, y la contestación que deposita quien responde en `INPUTs/NN-respuestas.md` (plantilla `respuestas.md`; 0.15.6). Si un agente transcribe la respuesta de otro canal, la transcripción va a `OUTPUTs/NN-respuestas.md` con «transcribe: agente», canal y original con su sha256. Una ronda emitida sin ninguna respuesta se retira con `OUTPUTs/NN-retiro.md` (plantilla `retiro.md`), que nombra la ruta de las preguntas que retira (0.15.7), y se avisa a la persona, sin pedirle permiso. Un agente en rol que contesta declara su contexto («responde: <rol> [<id de sesión o despacho>]», el mismo id si el mismo contexto contesta varias rondas) y, si deposita su propia respuesta, «transcribe: no (deposita quien responde)»; su ronda no cuenta para el tope de cinco de la persona (0.15.7). Sin idea formulada, la ronda 01 arranca abierta. Una pregunta, una cosa; con opciones y recomendación cuando haya alternativas. Las opciones salen de lo que dijo la persona o de alternativas genéricas, **nunca** de una fuente de dominio de referencia: sus datos entran al planteo sólo como `supuesto:` que la cita (D-5, `inventario.md` §1; `cdd.py planteo` lo controla). **Oficio de la casa:** en la ronda de tecnología (o en una propia si ya cerró) se hace la pregunta de la fila «Oficio de la casa» de `<FW>/CDD/Orchestrator/00-Fase-Previa.md` §4: sus cuatro temas son fijos y la redacción puede adaptarse a la persona. **Lo que la persona pregunte** se contesta en la ronda siguiente o queda como `PA-n` con dueño (filas «Pregunta de la persona» y «Costo»).
+4. **Planteo.** Plantilla `planteo.md`: las siete secciones, cada frase con cita (`CNN:línea`, `Fn`) o `supuesto:`. **Qué hace y qué guarda:** una fila `D-n` por cosa que hace o dato que guarda, con su cita, o `sin dato` con su `PA-n`. **Valores observados:** cuando la persona da un valor (una cantidad, un tiempo, un rango, una tasa) o un documento lo trae, se registra como fila `V-n` de «Datos y valores observados» con la marca `medido` (salió de medir) o `reconstruido` (salió de un testimonio o de un documento, sin medir) y su cita `CNN:línea` o `ruta:línea`. Un valor sin fuente no es observado: va a §7 como pregunta. **Oficio de la casa:** cada oficio nombrado es una fila `O-n` de «Oficio de la casa» con su candidato `Alias@complementario`, tema, condición de carga y cita; si la persona dijo que no hay, `O-1` con `sin oficio` y la cita. Queda candidato: no se escribe `Conocimiento/` ni se toca el lock.
+5. **Repreguntar o cerrar.** Si una sección no cumple su «Listo cuando», nueva ronda (paso 3). Si la persona no sabe, la pregunta pasa a §7 con dueño.
+6. **Compuerta.** `python3 <FW>/CDD/Gates/cdd.py planteo --exigir-producto Planteo-Idea-Inicial.md` en 0. Exige el arraigo del paso 0 (`../00-Arraigo/Arraigo.md`) o, para una K0, la línea `Arraigo K0: <ruta:línea de la bitácora>` en el planteo (0.15.6).
+
+## 4. Criterio de salida
+
+El planteo está listo cuando: (a) las siete secciones tienen contenido o «sin dato» explícito; (b) toda frase cita fuente o es `supuesto:`, y ningún `supuesto:` está en §1 Problema, que sin fuente dice «sin dato» con su `PA-n` (lo controla `cdd.py planteo`); (c) **toda pregunta abierta tiene dueño** (persona o mesa), aunque no esté resuelta; (d) entra en dos páginas; (e) cada `V-n` tiene marca y cita que resuelve, o la sección no tiene filas; (e2) cada `O-n` tiene candidato `Alias@complementario` con tema y condición, o `sin oficio`, y cita que resuelve, o la sección no está; (e3) «Qué hace y qué guarda» tiene al menos una fila; (f) hubo al menos una ronda de elicitación registrada, o la persona aportó un documento que cubre §1–§3. Tope de rondas: cinco **de relevamiento** (lo que sabe la persona), sin contar las rondas de decisión, la de la K3 ni una ronda retirada sin respuestas (`<FW>/CDD/Orchestrator/00-Fase-Previa.md` §4); si después de cinco sigue sin cumplir (b) en §1, se detiene y se informa.
+
+## 5. Cómo se ejecutó esta vez
+
+**Estado: cerrado el 2026-12-05.** Cuatro rondas de relevamiento y el planteo, que pasa la compuerta.
+
+- **Quién.** Entrevistador [despacho-540-entrevistador], subagente de la sesión UICascaron, que conduce (tarea 81 de INFRA, fase 540). Responde un agente en rol de Product Owner, en otro contexto, con el mandato `OUTPUTs/mandato-respuestas-2026-12-03.md`. Sus rondas no cuentan para el tope de cinco de la persona. Lo que conteste sobre los siete pendientes de la idea queda como recomendación: el mandato no los baja de clase.
+- **Norma.** IA.CDD 0.15.8: este tool-prompt, `CDD/Orchestrator/00-Fase-Previa.md` §4 y las plantillas `inventario.md`, `preguntas.md`, `planteo.md` y `respuestas.md`. La guía de la Fase Previa se consultó por búsqueda, sólo para el caso del agente en rol.
+- **Fuentes leídas (2026-12-05).** La idea V1 y su procedencia, enteras; el mandato; el arraigo; del ejemplo base del PO, el resumen del `README.md` de `ia-db` (líneas 1-84) y `02_Dominio-Y-Reglas.md` §1 a §5 y §7. Detalle en `Inventario-Fuentes.md`.
+- **Aislamiento (D-5).** No se abrieron la demo del framework, `Framework-Concept`, los ensayos de `REF-0015` ni la propuesta de creación (REF-0005), ni durante las rondas ni después de «rondas cerradas»: el planteo no las necesitó. Siguen «aislada» en el inventario (F7 a F10). Las frases y decisiones del PO que vienen de la propuesta llegaron por el arraigo (§3, filas 5 y 6) o por las respuestas, citadas con su texto literal, y se citan como `Arr:n` o `CNN:n`. El único dato de la propuesta que no es palabra del PO, la cifra de arranque de la fila D7 (`C04:23`), entra al planteo §5 sólo como `supuesto:` que nombra F10. Nota: el ejemplo de §6 del orquestador es de este mismo dominio y se leyó junto con la norma; no se usó.
+- **Rondas.** Cuatro, todas `clase: relevamiento`, respondidas por el agente en rol Product Owner [despacho-540-rol-po], con `transcribe: no (deposita quien responde)`. No cuentan para el tope de cinco de la persona. 01 problema y para quién; 02 qué se busca y qué hace y qué guarda; 03 cierre de qué hace y qué guarda, tecnología y oficio de la casa, con la redacción de referencia; 04 experiencia y lo que no es. Cada una con cinco preguntas, en `OUTPUTs/NN-preguntas.md`, y su respuesta en `INPUTs/NN-respuestas.md`. Según quien conduce, las cuatro pasan la compuerta de respuestas con 0 errores y 0 avisos. No hizo falta una ronda 05.
+- **Pendientes de la idea.** Los siete se preguntaron: 1 y 4 en la 01; 2, 3, 5 y 6 en la 02; 7 en la 03. Lo que respondió el agente en rol queda en el planteo con la marca (R), como recomendación y no como decisión del PO: el mandato no los baja de clase (PA-5). El nombre del producto no se preguntó.
+- **Planteo.** `Planteo-Idea-Inicial.md`, versión 1.0. `python3 -I <FW>/CDD/Gates/cdd.py planteo Planteo-Idea-Inicial.md --exigir-producto` da «PASA planteo», salida 0, con 963 palabras (la primera versión tenía 1456 y no pasaba el tope de 1000: se recortó, y el detalle queda en las respuestas citadas). Las 74 citas se revisaron a mano contra la línea citada, porque la compuerta sólo comprueba que existan. Sin filas `V-n`: las cifras son supuestas o metas de prueba. Oficio de la casa: tres candidatos `@complementario`, sin dar de alta.
+- **Abierto, con dueño (§7).** PA-1, el mínimo de 5 por localidad, y PA-2, la regla de las publicaciones sucesivas: mesa, juntas. PA-3, dónde está escrita la referencia de estilo y si hay convenciones propias: PO. PA-4, la respuesta que el servidor encuentra fuera de regla: mesa. PA-5, las recomendaciones (R) de los siete pendientes: PO. PA-6, la paleta y el nombre visible (D14), ya consultados: PO.
