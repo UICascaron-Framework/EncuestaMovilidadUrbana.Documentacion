@@ -17,7 +17,7 @@ El producto se construye con IA.CDD a partir de la Fase Previa, que vive en este
 
 ## Qué se publica
 
-- La idea y los INPUTs del PO no se publican (D2).
+- La idea y los INPUTs del PO se publican desde el 2026-12-11, cuando el complementario pasó a público (opción C del PO). Hasta entonces no se publicaban (D2).
 - Las preguntas y las respuestas de las rondas se publican saneadas (D10). Las que da el agente en rol se declaran `tipo: agente en rol` y nunca figuran como palabras del PO.
 
 ## De dónde viene
