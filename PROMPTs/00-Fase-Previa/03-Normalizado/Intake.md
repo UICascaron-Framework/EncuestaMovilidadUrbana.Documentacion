@@ -4,9 +4,9 @@
 
 | Campo | Valor |
 |---|---|
-| versión | 1.3 |
+| versión | 1.4 |
 | estado | aprobado |
-| fecha | 2026-12-10 |
+| fecha | 2026-12-18 |
 | framework de destino | IA.CDD 0.16.0 (`84b99c6`) |
 
 ## Índice
@@ -60,7 +60,7 @@
 
 ## 4. Producto imaginado
 
-- **Piezas.** App de encuestas, panel de control, panel público, servidor (F1:76) y emisor de cuentas Keycloak (DT:132).
+- **Piezas.** App de encuestas, panel de control, panel público y servidor (F1:76). El encuestador ingresa con usuario y clave contra la API del servidor, y la app se desbloquea con la seguridad del teléfono. OIDC con un emisor externo queda sólo como teoría: el ejemplo no trae un servidor de identidad aparte (T11:11).
 - **Dónde corre.** Las cuatro piezas web, en la dirección REF-0001, por túnel de REF-0002 (R05:20, DT:175).
 - **Persona encuestada.** El teléfono, el nombre y el DNI son opcionales, y el correo no se pide. El teléfono va con la pregunta filtro y el control de repetidos para quien lo da. El consentimiento es obligatorio, y la pantalla dice para qué se usa cada dato (R07:80, R07:62, R07:65, R07:126; W6 arts. 5 y 6). Referencias:
   - el teléfono se pide opcional, explicando para qué se usa (W4);
@@ -133,6 +133,7 @@ Raíz: `PROMPTs/` del complementario, `EncuestaMovilidadUrbana.Documentacion`. E
 | W6 | Ley 25.326, texto actualizado (arts. 4, 5, 6, 9 y 28): https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/64790/texact.htm |
 | W7 | Ley 17.622, texto actualizado (art. 10, secreto estadístico; práctica de referencia, no obligación para esta PoC): https://servicios.infoleg.gob.ar/infolegInternet/anexos/20000-24999/24962/texact.htm |
 | F10:n | `REF-0005` (sólo su tabla de decisiones del PO) |
+| T11:n | `00-Fase-Previa/03-Normalizado/11-Respuestas.md` (PO, 2026-12-12, ronda 11, con su original; copia en `CDD/Testimonios/` del principal) |
 
 ## 8. Tecnología
 
@@ -141,7 +142,7 @@ Raíz: `PROMPTs/` del complementario, `EncuestaMovilidadUrbana.Documentacion`. E
 | App | UICascaron | F1:117, Arr:45 |
 | Paneles | .NET 10 con Blazor: el de control con cuenta y el público estático | R07:40, R07:112, DT:175 |
 | Servidor y base | .NET 10 con SQLite | R07:40, R07:112 |
-| Emisor de cuentas | Keycloak, con `offline_access` (180 días sin uso, como criterio de la demo) | DT:132 |
+| Ingreso y desbloqueo | Usuario y clave contra la API del servidor, que emite su propio token con renovación (la sesión dura 180 días sin uso, como criterio de la demo); desbloqueo obligatorio con la seguridad del teléfono; OIDC con un emisor externo, sólo teórico. Son las piezas B (`Api`) y A (`Sistema`) de la ADR-0002 de UICascaron | T11:11; 180 días: DT:132 |
 | Despliegue | Docker, en el host sin KVM, detrás del túnel de REF-0002; qué túnel y si queda prendida los decide INFRA | R05:20, DT:175 |
 | Cifrado local | Sólo los datos personales, con la criptografía de .NET y la clave en el Keystore | DT:86; supuesto: también el nombre y el DNI, si se dan |
 | Costo | Sin gasto mensual nuevo; túneles existentes | C03:49, R05:20 |
@@ -207,7 +208,9 @@ Diferida: la firma K3 de esta versión va en la ronda 10 del principal, `CDD/Tes
 
 ## 14. Aprobación
 
-`aprobado: mesa devolucion-0001 2026-12-10 versión: 1.3 sha256: 9c1bb298f786550f5933dc8350719c97150ea944bc0d8b0804a8c637a84dd49a delegacion: PROMPTs/00-Fase-Previa/03-Normalizado/10-Respuestas.md`
+`aprobado: mesa devolucion-0011 2026-12-18 versión: 1.4 sha256: 47510f7c574b7cf4ed7ce4e17847247f73d4e6e8ff638ef4dc1fd6dc9ab3bb80 delegacion: PROMPTs/00-Fase-Previa/03-Normalizado/11-Respuestas.md`
+
+La 1.4 sale de la respuesta del PO de la ronda 11 («hay que corregir eso», T11:11): la mesa firma por esa delegación, con la condición de que un auditor K1 distinto de quien redactó compruebe que el cambio dice sólo lo que el PO decidió (su veredicto va en el PR). La 1.3 la firmó la mesa devolucion-0001 el 2026-12-10, con huella `9c1bb298f786550f5933dc8350719c97150ea944bc0d8b0804a8c637a84dd49a` y la delegación de la ronda 10 (`PROMPTs/00-Fase-Previa/03-Normalizado/10-Respuestas.md`).
 
 La 1.2 la firmó el PO de EncuestaMovilidadUrbana el 2026-12-09, con huella `e70e74d99b41af78a42e1138df1aed4caed90bf1e6c33d3343642e886a92fb52` y testimonio en `PROMPTs/00-Fase-Previa/01-Relevamiento/OUTPUTs/08-respuestas.md` del complementario.
 
@@ -219,3 +222,4 @@ La 1.2 la firmó el PO de EncuestaMovilidadUrbana el 2026-12-09, con huella `e70
 | 1.1 | 2026-12-06 | La ronda 06 pasa a ser la respuesta del agente en rol (F19), con las líneas nuevas. Se suman la regla de retiro precisada y la condición de la llamada de control. El registro del conductor queda como F20 | — |
 | 1.2 | 2026-12-09 | El PO contestó la ronda 07 (F21) y no firmó la 1.1. P1: teléfono, nombre y DNI opcionales y sin correo; consentimiento obligatorio y pregunta filtro (corrección del PO de las 15:28, con referencias W1 a W7). P2: se suma la administración de usuarios. P3: la regla del período reemplaza la de retiro, con el supuesto [MC] de la hora de llegada; botón para forzar la sincronización; desbloqueo y tecnología confirmados. Se suman supuestos por oficio en §4. §11 queda sin preguntas: TS-12 y TS-13 pasan a §13 | — |
 | 1.3 | 2026-12-10 | Migración a IA.CDD 0.16.0 (ADR-0041; orquestador 07 §11): el texto pasa a `CDD/Intake.md` del principal, que es público, y lo privado se reemplaza por referencias de `EncuestaMovilidadUrbana.Private`: la dirección de producción (REF-0001) y el proveedor del túnel (REF-0002) en §4 y §8, el equipo de CE-6 (REF-0003) en §9 y las rutas de F6 (REF-0004) y F10 (REF-0005) en §7. La raíz de §7 pasa a ser `PROMPTs/` del complementario, la fila R08 dice que firmó la 1.2 y la firma K3 de esta versión va en la ronda 10 (§11, §14). Ninguna frase cambia de sentido | — |
+| 1.4 | 2026-12-18 | Sin Keycloak (ronda 11, T11:11): §4 «Piezas» y la fila de §8 pasan a ingreso con usuario y clave contra la API del servidor, desbloqueo con la seguridad del teléfono y OIDC sólo teórico; se suma la cita T11 en §7. Nada más cambia | K3 |
