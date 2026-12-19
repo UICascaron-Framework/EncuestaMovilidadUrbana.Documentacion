@@ -32,7 +32,7 @@
 ## 4. Capturas y consola
 
 - Capturas de los estados de piso `<ancho>-<vista>-<estado>.png` y de los estados propios `propios/<ancho>-<vista>-<estado>.png`, más las del recorrido con el teclado y de la marca.
-- Sólo se versionan las que cita `Hallazgos.md`; las demás se citan por su huella en `Capturas-De-Trabajo.md`.
+- Se versionan las capturas que cita la matriz, una por celda, y las que cita `Hallazgos.md`, en `recorrido/`.
 - Consola: `consola.txt`. Red: `red.txt`. Medidas por celda y recorridos de foco: `medidas.json`.
 
 ## 5. Condición de «listo»

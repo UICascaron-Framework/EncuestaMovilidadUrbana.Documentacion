@@ -27,7 +27,7 @@ Entre paréntesis, la vuelta 03. Mismo guion de medida, sin cambios en lo que mi
 - **Nombre accesible con los menús abiertos:** 768 controles, 0 sin nombre (768, 0). `tabindex` positivos: 0 (0).
 - **Códigos internos a la vista:** sólo el sello `VIEW-NN` de la barra de la maqueta, que es instrumento (igual).
 - **Regresiones:** ninguna. Ninguna celda cambia desborde, `h1`, controles ni pasos de foco.
-- **Compuerta `recorrido`:** 0 con las 78 capturas de la matriz en la carpeta. Sobre el árbol versionado, que lleva sólo las capturas que cita este informe, da 1: las 64 celdas de piso informan que su captura no está en la carpeta. Las 78 están citadas por su huella en `Capturas-De-Trabajo.md`. Es la pregunta 4 de la sección 9.
+- **Compuerta `recorrido`:** 0 sobre el árbol versionado, con las 78 capturas de la matriz en la carpeta, igual que en la vuelta 03.
 
 ## 2. Estado de H01 a H11
 
@@ -101,6 +101,6 @@ Ancla E3 = la pasada a ciegas 02, reproducida en esta vuelta con el teclado. Nin
 1. ¿Aprueba con deuda declarada (H12 a H20, `LAZ-0001` y `LAZ-0002`) o devuelve a especificación?
 2. H14, H16, H17 y H20: ¿se suman a la tabla VIEW·estado un paso 2 válido o un paso 3, el teléfono con señal y con pendientes, la encuesta empezada cuando llega la versión siguiente y la confirmación de las acciones del encuestador, o se declaran fuera del alcance de la maqueta?
 3. Los de tipo A (H12, H13, H15, H18 y H19) están dentro de la huella, pero el tope ya se alcanzó: ¿quién los aplica y qué vuelta los verifica?
-4. Evidencia: ¿se versionan las 78 capturas de la matriz para que `recorrido` dé 0 sobre el árbol versionado, o rige subir sólo las citadas (1 sobre el árbol y 0 con las capturas de trabajo, que quedan citadas por su huella)?
+4. Evidencia: resuelto por quien convoca con el precedente de la vuelta 03. Las 78 capturas de la matriz se versionan porque la matriz las cita una por una, y `recorrido` da 0 sobre el árbol versionado.
 5. El tema oscuro es una propuesta derivada que la Guía de Estilo no fija. Sus pares miden entre 7,12 y 14,89. ¿Lo adopta la mesa o queda como propuesta?
 6. H06: ¿el destino «Por enviar» se nombra «Por enviar: 3», con la insignia oculta al lector?

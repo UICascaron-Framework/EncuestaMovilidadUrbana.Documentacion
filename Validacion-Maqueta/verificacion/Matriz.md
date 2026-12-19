@@ -1,6 +1,6 @@
 # Matriz del recorrido · maqueta, vuelta de verificación
 
-> Vuelta de verificación del juicio de la maqueta, con la marca «Trayecto» aplicada. Mismos ejes que la vuelta 03: las ocho vistas de `REQ-CON-Maqueta` §2, los cuatro estados de piso y los dos anchos; los estados propios de una sola vista van en la sección 3. Las capturas de esta matriz son material de trabajo: se citan por su huella en `Capturas-De-Trabajo.md` y no se versionan (sección 4).
+> Vuelta de verificación del juicio de la maqueta, con la marca «Trayecto» aplicada. Mismos ejes que la vuelta 03: las ocho vistas de `REQ-CON-Maqueta` §2, los cuatro estados de piso y los dos anchos; los estados propios de una sola vista van en la sección 3. Cada celda cita su captura, que se versiona en esta carpeta (sección 4).
 
 ## Índice
 
@@ -107,4 +107,4 @@ Misma medida de «listo» que las celdas de piso (sección 5 del guion).
 
 ## 4. Dónde están las capturas
 
-Las 78 capturas de las secciones 2 y 3 se tomaron en esta vuelta y se citan por su huella sha256 en `Capturas-De-Trabajo.md`. En el repositorio sólo van las que cita `Hallazgos.md`, en `recorrido/`. Con las 78 en la carpeta, la compuerta `recorrido` da 0; sin ellas, cada celda informa que su captura no está en la carpeta (ver `Hallazgos.md`, sección 1).
+Las 78 capturas de las secciones 2 y 3 se tomaron en esta vuelta y van en esta carpeta, porque cada celda de la matriz las cita y la compuerta `recorrido` exige el archivo de cada una. Las que cita `Hallazgos.md` fuera de la matriz van en `recorrido/`.
