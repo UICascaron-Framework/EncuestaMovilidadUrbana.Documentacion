@@ -1,0 +1,794 @@
+{
+ "H12_splash_inicial": {
+  "estado": "cargando",
+  "en_seccion": [],
+  "fuera_barra": []
+ },
+ "H12_splash_5s": {
+  "url": "app-splash.html",
+  "estado": "cargando",
+  "chip": null,
+  "texto": "Trayecto Encuesta de movilidad Preparando el cuestionario guardado…"
+ },
+ "H18_ingreso_vacio": {
+  "url": "app-ingreso.html",
+  "estado": "vacio",
+  "chip": "Sin señal",
+  "texto": "Ingresar Con tu usuario y tu clave. Ingresar pide señal; después la app trabaja sin ella. Usuario Clave Ingresar Pregunta abierta: ¿Qué hace quien olvidó la clave? El corpus sólo dice que un administrador la resetea desd"
+ },
+ "H13_campos": [
+  {
+   "no_encontrado": "Usuario",
+   "recorrido": [
+    "Formulario",
+    "Verificando",
+    "Desbloqueo",
+    "Clave incorrecta",
+    "Sin señal",
+    "",
+    "",
+    "Ingresar",
+    "Formulario",
+    "Verificando",
+    "Desbloqueo",
+    "Clave incorrecta",
+    "Sin señal",
+    "",
+    "",
+    "Ingresar",
+    "Formulario",
+    "Verificando",
+    "Desbloqueo",
+    "Clave incorrecta",
+    "Sin señal",
+    "",
+    "",
+    "Ingresar",
+    "Formulario"
+   ]
+  },
+  {
+   "no_encontrado": "Clave",
+   "recorrido": [
+    "Ingresar",
+    "Formulario",
+    "Verificando",
+    "Desbloqueo",
+    "Clave incorrecta",
+    "Sin señal",
+    "",
+    "encuestador.01",
+    "Ingresar",
+    "Formulario",
+    "Verificando",
+    "Desbloqueo",
+    "Clave incorrecta",
+    "Sin señal",
+    "",
+    "encuestador.01",
+    "Ingresar",
+    "Formulario",
+    "Verificando",
+    "Desbloqueo",
+    "Clave incorrecta",
+    "Sin señal",
+    "",
+    "encuestador.01",
+    "Ingresar"
+   ]
+  },
+  [
+   "",
+   "encuestador.01"
+  ]
+ ],
+ "H13_ingresar": {
+  "accion": "Ingresar",
+  "foco": {
+   "t": "Ingresar",
+   "tag": "a",
+   "barra": false,
+   "href": "#",
+   "ir": null,
+   "id": ""
+  },
+  "antes": {
+   "url": "app-ingreso.html",
+   "estado": "vacio",
+   "chip": "Sin señal",
+   "texto": "Ingresar Con tu usuario y tu clave. Ingresar pide señal; después la app trabaja sin ella. Usuario Clave Ingresar Pregunta abierta: ¿Qué hace quien olvidó la clave? El corpus sólo dice que un administrador la resetea desd"
+  },
+  "despues": {
+   "url": "app-ingreso.html",
+   "estado": "vacio",
+   "chip": "Sin señal",
+   "texto": "Ingresar Con tu usuario y tu clave. Ingresar pide señal; después la app trabaja sin ella. Usuario Clave Ingresar Pregunta abierta: ¿Qué hace quien olvidó la clave? El corpus sólo dice que un administrador la resetea desd"
+  }
+ },
+ "H18_ingreso_sin_senal": {
+  "url": "app-ingreso.html?estado=sin-senal",
+  "estado": "vacio",
+  "chip": "Sin señal",
+  "texto": "Ingresar Con tu usuario y tu clave. Ingresar pide señal; después la app trabaja sin ella. Usuario Clave Ingresar Pregunta abierta: ¿Qué hace quien olvidó la clave? El corpus sólo dice que un administrador la resetea desd"
+ },
+ "H10_describedby": [
+  {
+   "label": "Clave nueva",
+   "describedby": "nueva-q",
+   "desc": "Pregunta abierta: ¿Qué requisitos tiene la clave nueva (largo, caracteres)? El corpus no los fija."
+  },
+  {
+   "label": "Repetí la clave nueva",
+   "describedby": null,
+   "desc": ""
+  }
+ ],
+ "H08_guardar_clave": {
+  "accion": "Guardar la clave",
+  "foco": {
+   "t": "Guardar la clave",
+   "tag": "a",
+   "barra": false,
+   "href": "?estado=desbloqueo",
+   "ir": "desbloqueo",
+   "id": ""
+  },
+  "antes": {
+   "url": "app-primer-ingreso.html",
+   "estado": "vacio",
+   "chip": "Con señal",
+   "texto": "Cambiá la clave provisoria Es tu primer ingreso: antes de encuestar, elegí una clave nueva. Clave nueva Pregunta abierta: ¿Qué requisitos tiene la clave nueva (largo, caracteres)? El corpus no los fija. Repetí la clave n"
+  },
+  "despues": {
+   "url": "app-primer-ingreso.html",
+   "estado": "desbloqueo",
+   "chip": "Con señal",
+   "texto": "Configurá el desbloqueo La app se abre con la huella o el PIN del teléfono. Es obligatorio para encuestar. Configurar huella o PIN"
+  }
+ },
+ "H08_configurar": {
+  "accion": "Configurar huella o PIN",
+  "foco": {
+   "t": "Configurar huella o PIN",
+   "tag": "a",
+   "barra": false,
+   "href": "?estado=datos",
+   "ir": "datos",
+   "id": ""
+  },
+  "antes": {
+   "url": "app-primer-ingreso.html",
+   "estado": "desbloqueo",
+   "chip": "Con señal",
+   "texto": "Configurá el desbloqueo La app se abre con la huella o el PIN del teléfono. Es obligatorio para encuestar. Configurar huella o PIN"
+  },
+  "despues": {
+   "url": "app-primer-ingreso.html",
+   "estado": "datos",
+   "chip": "Con señal",
+   "texto": "Listo para encuestar sin señal Cuestionario Versión 3 Localidades 128, de 4 provincias Empezar"
+  }
+ },
+ "H15_empezar": {
+  "accion": "Empezar",
+  "foco": {
+   "t": "Empezar",
+   "tag": "a",
+   "barra": false,
+   "href": "app-encuesta.html",
+   "ir": null,
+   "id": ""
+  },
+  "antes": {
+   "url": "app-primer-ingreso.html",
+   "estado": "datos",
+   "chip": "Con señal",
+   "texto": "Listo para encuestar sin señal Cuestionario Versión 3 Localidades 128, de 4 provincias Empezar"
+  },
+  "despues": {
+   "url": "app-encuesta.html",
+   "estado": "datos",
+   "chip": "Sin señal",
+   "texto": "Paso 1 de 3 Edad Entre 16 y 110 años. Localidad Elegí la localidad con su provincia. San Justo (Santa Fe) San Justo (Buenos Aires) Rosario (Santa Fe) Medios de transporte Elegí al menos uno. Colectivo Auto particular Bic"
+  }
+ },
+ "H08_consiente": {
+  "accion": "Consiente",
+  "foco": {
+   "t": "Consiente",
+   "tag": "a",
+   "barra": false,
+   "href": "?estado=form",
+   "ir": "form",
+   "id": ""
+  },
+  "antes": {
+   "url": "app-consentimiento.html",
+   "estado": "datos",
+   "chip": "Sin señal",
+   "texto": "Antes de pedir datos personales Teléfono · optativo Sirve para detectar si la persona ya respondió. El número no se guarda en el servidor. Nombre · optativo Finalidad por definir. DNI · optativo Finalidad por definir. Si"
+  },
+  "despues": {
+   "url": "app-consentimiento.html",
+   "estado": "form",
+   "chip": "Sin señal",
+   "texto": "Datos opcionales de la persona Cada dato se pide sólo si la persona consiente. El correo no se pide. Teléfono (optativo) Nombre (optativo) DNI (optativo) Seguir con la encuesta Pregunta abierta: ¿Cuál es la pregunta filt"
+  }
+ },
+ "H08_no_consiente": {
+  "accion": "No consiente",
+  "foco": {
+   "t": "No consiente",
+   "tag": "a",
+   "barra": false,
+   "href": "?estado=vacio",
+   "ir": "vacio",
+   "id": ""
+  },
+  "antes": {
+   "url": "app-consentimiento.html",
+   "estado": "datos",
+   "chip": "Sin señal",
+   "texto": "Antes de pedir datos personales Teléfono · optativo Sirve para detectar si la persona ya respondió. El número no se guarda en el servidor. Nombre · optativo Finalidad por definir. DNI · optativo Finalidad por definir. Si"
+  },
+  "despues": {
+   "url": "app-consentimiento.html",
+   "estado": "vacio",
+   "chip": "Sin señal",
+   "texto": "Sin datos personales La persona no consintió: no se guardan su teléfono, su nombre ni su DNI. Seguir con la encuesta"
+  }
+ },
+ "H08_seguir_encuesta": {
+  "accion": "Seguir con la encuesta",
+  "foco": {
+   "t": "Seguir con la encuesta",
+   "tag": "a",
+   "barra": false,
+   "href": "app-encuesta.html",
+   "ir": null,
+   "id": ""
+  },
+  "antes": {
+   "url": "app-consentimiento.html",
+   "estado": "vacio",
+   "chip": "Sin señal",
+   "texto": "Sin datos personales La persona no consintió: no se guardan su teléfono, su nombre ni su DNI. Seguir con la encuesta"
+  },
+  "despues": {
+   "url": "app-encuesta.html",
+   "estado": "datos",
+   "chip": "Sin señal",
+   "texto": "Paso 1 de 3 Edad Entre 16 y 110 años. Localidad Elegí la localidad con su provincia. San Justo (Santa Fe) San Justo (Buenos Aires) Rosario (Santa Fe) Medios de transporte Elegí al menos uno. Colectivo Auto particular Bic"
+  }
+ },
+ "H09_paso1_controles": [
+  "",
+  "San Justo (Santa Fe)\nSan Justo (Buenos A",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "Siguiente"
+ ],
+ "H14_siguiente_1": {
+  "accion": "Siguiente",
+  "foco": {
+   "t": "Siguiente",
+   "tag": "a",
+   "barra": false,
+   "href": "?estado=form-error",
+   "ir": "form-error",
+   "id": ""
+  },
+  "antes": {
+   "url": "app-encuesta.html",
+   "estado": "datos",
+   "chip": "Sin señal",
+   "texto": "Paso 1 de 3 Edad Entre 16 y 110 años. Localidad Elegí la localidad con su provincia. San Justo (Santa Fe) San Justo (Buenos Aires) Rosario (Santa Fe) Medios de transporte Elegí al menos uno. Colectivo Auto particular Bic"
+  },
+  "despues": {
+   "url": "app-encuesta.html",
+   "estado": "form-error",
+   "chip": "Sin señal",
+   "texto": "Paso 2 de 3 No se puede avanzar: revisá la distancia. Distancia por día (km) De 0 a 500 km por día. 520 km supera el máximo de 500. Tiempo de viaje por día (minutos) De 1 a 600 minutos. Anterior Siguiente"
+  }
+ },
+ "H14_valor_distancia": [
+  "Distancia por día (km)=520",
+  "Tiempo de viaje por día (minut=45"
+ ],
+ "H14_corregido": [
+  "50",
+  "45"
+ ],
+ "H14_siguiente_2": {
+  "accion": "Siguiente",
+  "foco": {
+   "t": "Siguiente",
+   "tag": "a",
+   "barra": false,
+   "href": "?estado=form-error",
+   "ir": "form-error",
+   "id": ""
+  },
+  "antes": {
+   "url": "app-encuesta.html",
+   "estado": "form-error",
+   "chip": "Sin señal",
+   "texto": "Paso 2 de 3 No se puede avanzar: revisá la distancia. Distancia por día (km) De 0 a 500 km por día. 520 km supera el máximo de 500. Tiempo de viaje por día (minutos) De 1 a 600 minutos. Anterior Siguiente"
+  },
+  "despues": {
+   "url": "app-encuesta.html",
+   "estado": "form-error",
+   "chip": "Sin señal",
+   "texto": "Paso 2 de 3 No se puede avanzar: revisá la distancia. Distancia por día (km) De 0 a 500 km por día. 520 km supera el máximo de 500. Tiempo de viaje por día (minutos) De 1 a 600 minutos. Anterior Siguiente"
+  }
+ },
+ "H09_corregir": {
+  "accion": "Corregir desde el paso 1",
+  "foco": {
+   "t": "Corregir desde el paso 1",
+   "tag": "a",
+   "barra": false,
+   "href": "?estado=datos",
+   "ir": "datos",
+   "id": ""
+  },
+  "antes": {
+   "url": "app-encuesta.html?estado=resumen",
+   "estado": "resumen",
+   "chip": "Sin señal",
+   "texto": "Resumen para confirmar con la persona Edad 34 Localidad San Justo (Santa Fe) Medios Colectivo, a pie Frecuencia Todos los días Distancia 12 km por día Tiempo 45 minutos por día Motivo Trabajo Corregir desde el paso 1 Con"
+  },
+  "despues": {
+   "url": "app-encuesta.html?estado=resumen",
+   "estado": "datos",
+   "chip": "Sin señal",
+   "texto": "Paso 1 de 3 Edad Entre 16 y 110 años. Localidad Elegí la localidad con su provincia. San Justo (Santa Fe) San Justo (Buenos Aires) Rosario (Santa Fe) Medios de transporte Elegí al menos uno. Colectivo Auto particular Bic"
+  }
+ },
+ "H08_confirmar": {
+  "accion": "Confirmar y guardar",
+  "foco": {
+   "t": "Confirmar y guardar",
+   "tag": "a",
+   "barra": false,
+   "href": "?estado=exito",
+   "ir": "exito",
+   "id": ""
+  },
+  "antes": {
+   "url": "app-encuesta.html?estado=resumen",
+   "estado": "resumen",
+   "chip": "Sin señal",
+   "texto": "Resumen para confirmar con la persona Edad 34 Localidad San Justo (Santa Fe) Medios Colectivo, a pie Frecuencia Todos los días Distancia 12 km por día Tiempo 45 minutos por día Motivo Trabajo Corregir desde el paso 1 Con"
+  },
+  "despues": {
+   "url": "app-encuesta.html?estado=resumen",
+   "estado": "exito",
+   "chip": "Sin señal",
+   "texto": "Encuesta guardada Quedó en el teléfono con la versión 3 del cuestionario. Se envía sola cuando haya señal. Por enviar: 4. Nueva encuesta"
+  }
+ },
+ "H08_nueva": {
+  "accion": "Nueva encuesta",
+  "foco": {
+   "t": "Nueva encuesta",
+   "tag": "a",
+   "barra": false,
+   "href": "?estado=datos",
+   "ir": "datos",
+   "id": ""
+  },
+  "antes": {
+   "url": "app-encuesta.html?estado=resumen",
+   "estado": "exito",
+   "chip": "Sin señal",
+   "texto": "Encuesta guardada Quedó en el teléfono con la versión 3 del cuestionario. Se envía sola cuando haya señal. Por enviar: 4. Nueva encuesta"
+  },
+  "despues": {
+   "url": "app-encuesta.html?estado=resumen",
+   "estado": "datos",
+   "chip": "Sin señal",
+   "texto": "Paso 1 de 3 Edad Entre 16 y 110 años. Localidad Elegí la localidad con su provincia. San Justo (Santa Fe) San Justo (Buenos Aires) Rosario (Santa Fe) Medios de transporte Elegí al menos uno. Colectivo Auto particular Bic"
+  }
+ },
+ "H16_sincronizar": {
+  "accion": "Sincronizar ahora",
+  "foco": {
+   "t": "Sincronizar ahora",
+   "tag": "a",
+   "barra": false,
+   "href": "#",
+   "ir": null,
+   "id": ""
+  },
+  "antes": {
+   "url": "app-envios.html",
+   "estado": "datos",
+   "chip": "Sin señal",
+   "texto": "Por enviar: 3 Sin señal. Se envían solas cuando vuelva la conexión. Tomada el 18/12 10:42 Pendiente Tomada el 18/12 11:15 Pendiente Tomada el 19/12 09:03 Pendiente Sincronizar ahora Pregunta abierta: Sin señal, ¿el botón"
+  },
+  "despues": {
+   "url": "app-envios.html",
+   "estado": "datos",
+   "chip": "Sin señal",
+   "texto": "Por enviar: 3 Sin señal. Se envían solas cuando vuelva la conexión. Tomada el 18/12 10:42 Pendiente Tomada el 18/12 11:15 Pendiente Tomada el 19/12 09:03 Pendiente Sincronizar ahora Pregunta abierta: Sin señal, ¿el botón"
+  }
+ },
+ "H16_enviando": {
+  "url": "app-envios.html?estado=cargando",
+  "estado": "cargando",
+  "chip": "Sin señal",
+  "texto": "Enviando 3 encuestas… Por enviar: 3"
+ },
+ "H06_por_enviar": [
+  {
+   "texto": "Encuestar",
+   "aria": null,
+   "current": null,
+   "href": "app-encuesta.html"
+  },
+  {
+   "texto": "3 Por enviar",
+   "aria": null,
+   "current": "page",
+   "href": "app-envios.html"
+  },
+  {
+   "texto": "Diagnóstico",
+   "aria": null,
+   "current": null,
+   "href": "#"
+  }
+ ],
+ "H17_version": {
+  "accion": "Versión del cuestionario",
+  "foco": {
+   "t": "Versión del cuestionario",
+   "tag": "a",
+   "barra": false,
+   "href": "#",
+   "ir": null,
+   "id": ""
+  },
+  "antes": {
+   "url": "app-envios.html",
+   "estado": "datos",
+   "chip": "Sin señal",
+   "texto": "Por enviar: 3 Sin señal. Se envían solas cuando vuelva la conexión. Tomada el 18/12 10:42 Pendiente Tomada el 18/12 11:15 Pendiente Tomada el 19/12 09:03 Pendiente Sincronizar ahora Pregunta abierta: Sin señal, ¿el botón"
+  },
+  "despues": {
+   "url": "app-envios.html",
+   "estado": "datos",
+   "chip": "Sin señal",
+   "texto": "Por enviar: 3 Sin señal. Se envían solas cuando vuelva la conexión. Tomada el 18/12 10:42 Pendiente Tomada el 18/12 11:15 Pendiente Tomada el 19/12 09:03 Pendiente Sincronizar ahora Pregunta abierta: Sin señal, ¿el botón"
+  }
+ },
+ "V07_alta": {
+  "accion": "Dar de alta",
+  "foco": {
+   "t": "Dar de alta",
+   "tag": "a",
+   "barra": false,
+   "href": "?estado=alta",
+   "ir": "alta",
+   "id": ""
+  },
+  "antes": {
+   "url": "panel-encuestadores.html",
+   "estado": "datos",
+   "chip": null,
+   "texto": "Encuestadores Usuario Estado Clave Último envío Acciones encuestador.01 Activo Cambiada 19/12 09:12 encuestador.02 Activo Provisoria, sin cambiar Nunca encuestador.07 Inhabilitado Cambiada 02/12 17:40 encuestador.11 Dado"
+  },
+  "despues": {
+   "url": "panel-encuestadores.html",
+   "estado": "alta",
+   "chip": null,
+   "texto": "Dar de alta un encuestador Usuario Al guardar se genera una clave provisoria, que la persona cambia en su primer ingreso con señal. Guardar y generar la clave Pregunta abierta: ¿Cómo le llega la clave provisoria al encue"
+  }
+ },
+ "V07_menu_fila": [
+  {
+   "t": "Acciones de encuestador.01",
+   "tag": "summary",
+   "barra": false,
+   "href": null,
+   "ir": null,
+   "id": ""
+  },
+  [
+   "Resetear la clave -> boton",
+   "Inhabilitar -> boton",
+   "Dar de baja… -> boton"
+  ]
+ ],
+ "V07_resetear": {
+  "accion": "Resetear la clave",
+  "foco": {
+   "t": "Resetear la clave",
+   "tag": "button",
+   "barra": false,
+   "href": null,
+   "ir": null,
+   "id": ""
+  },
+  "antes": {
+   "url": "panel-encuestadores.html",
+   "estado": "datos",
+   "chip": null,
+   "texto": "Encuestadores Usuario Estado Clave Último envío Acciones encuestador.01 Activo Cambiada 19/12 09:12 Resetear la clave Inhabilitar Dar de baja… encuestador.02 Activo Provisoria, sin cambiar Nunca encuestador.07 Inhabilita"
+  },
+  "despues": {
+   "url": "panel-encuestadores.html",
+   "estado": "datos",
+   "chip": null,
+   "texto": "Encuestadores Usuario Estado Clave Último envío Acciones encuestador.01 Activo Cambiada 19/12 09:12 Resetear la clave Inhabilitar Dar de baja… encuestador.02 Activo Provisoria, sin cambiar Nunca encuestador.07 Inhabilita"
+  }
+ },
+ "V08_tab": [
+  "Todos -> select",
+  "Todos -> select",
+  "Todas -> select"
+ ],
+ "V08_estado": {
+  "url": "panel-seguimiento.html",
+  "estado": "datos",
+  "chip": null,
+  "texto": "1.284 Recibidas en el período 12 Observadas 3 Fuera de período 5 Posibles repetidas Día Todos Encuestador Todos Localidad Todas Lo que llegó Día Encuestador Localidad Recibidas Marcas 19/12 encuestador.01 San Justo (Sant"
+ },
+ "index_enlaces": [
+  "app-splash.html",
+  "app-ingreso.html",
+  "app-primer-ingreso.html",
+  "app-consentimiento.html",
+  "app-encuesta.html",
+  "app-envios.html",
+  "panel-encuestadores.html",
+  "panel-seguimiento.html"
+ ],
+ "marca_contraste_light": [
+  [
+   "--sobre-primario",
+   "--primario",
+   "#ffffff",
+   "#1D5E84",
+   7.03
+  ],
+  [
+   "--primario",
+   "--surface",
+   "#1D5E84",
+   "#ffffff",
+   7.03
+  ],
+  [
+   "--primario",
+   "--bg",
+   "#1D5E84",
+   "#f5f6f8",
+   6.5
+  ],
+  [
+   "--primario",
+   "--primario-tint",
+   "#1D5E84",
+   "#E3EEF5",
+   5.96
+  ],
+  [
+   "--primario-deep",
+   "--surface",
+   "#154A6A",
+   "#ffffff",
+   9.46
+  ],
+  [
+   "--ink",
+   "--bg",
+   "#1f2933",
+   "#f5f6f8",
+   13.65
+  ],
+  [
+   "--muted",
+   "--surface",
+   "#5f6b7a",
+   "#ffffff",
+   5.43
+  ],
+  [
+   "--muted",
+   "--bg",
+   "#5f6b7a",
+   "#f5f6f8",
+   5.02
+  ],
+  [
+   "--danger",
+   "--surface",
+   "#a3222f",
+   "#ffffff",
+   7.43
+  ]
+ ],
+ "marca_emblema_light": [
+  {
+   "w": 96,
+   "h": 96,
+   "x": 672,
+   "y": 149.984375,
+   "fondo": "rgb(29, 94, 132)",
+   "trazo": "rgb(255, 255, 255)"
+  }
+ ],
+ "marca_emblema_barra_light": [
+  {
+   "w": 24,
+   "h": 24,
+   "x": 25,
+   "y": 197.5,
+   "fondo": "rgb(29, 94, 132)",
+   "trazo": "rgb(255, 255, 255)"
+  }
+ ],
+ "marca_contraste_dark": [
+  [
+   "--sobre-primario",
+   "--primario",
+   "#0B1A24",
+   "#8CC4E6",
+   9.39
+  ],
+  [
+   "--primario",
+   "--surface",
+   "#8CC4E6",
+   "#1c2128",
+   8.6
+  ],
+  [
+   "--primario",
+   "--bg",
+   "#8CC4E6",
+   "#14181d",
+   9.47
+  ],
+  [
+   "--primario",
+   "--primario-tint",
+   "#8CC4E6",
+   "#15303F",
+   7.31
+  ],
+  [
+   "--primario-deep",
+   "--surface",
+   "#BEDDF0",
+   "#1c2128",
+   11.4
+  ],
+  [
+   "--ink",
+   "--bg",
+   "#e7ebf0",
+   "#14181d",
+   14.89
+  ],
+  [
+   "--muted",
+   "--surface",
+   "#a3adba",
+   "#1c2128",
+   7.12
+  ],
+  [
+   "--muted",
+   "--bg",
+   "#a3adba",
+   "#14181d",
+   7.85
+  ],
+  [
+   "--danger",
+   "--surface",
+   "#f2b8bd",
+   "#1c2128",
+   9.53
+  ]
+ ],
+ "marca_emblema_dark": [
+  {
+   "w": 96,
+   "h": 96,
+   "x": 672,
+   "y": 149.984375,
+   "fondo": "rgb(140, 196, 230)",
+   "trazo": "rgb(11, 26, 36)"
+  }
+ ],
+ "marca_emblema_barra_dark": [
+  {
+   "w": 24,
+   "h": 24,
+   "x": 25,
+   "y": 197.5,
+   "fondo": "rgb(140, 196, 230)",
+   "trazo": "rgb(11, 26, 36)"
+  }
+ ],
+ "marca_320": {
+  "index.html": {
+   "desborde": 0,
+   "malos": [],
+   "nombre": [
+    "Maqueta de Trayecto, la encuesta de movilidad urba"
+   ]
+  },
+  "app-splash.html": {
+   "desborde": 0,
+   "malos": [],
+   "nombre": [
+    "Trayecto\nEncuesta de movilidad"
+   ]
+  },
+  "app-splash.html?estado=vacio": {
+   "desborde": 0,
+   "malos": [],
+   "nombre": [
+    "Trayecto\nEncuesta de movilidad"
+   ]
+  },
+  "app-ingreso.html": {
+   "desborde": 0,
+   "malos": [],
+   "nombre": [
+    "Trayecto\nEncuesta de movilidad"
+   ]
+  },
+  "app-primer-ingreso.html": {
+   "desborde": 0,
+   "malos": [],
+   "nombre": [
+    "Trayecto"
+   ]
+  },
+  "app-consentimiento.html": {
+   "desborde": 0,
+   "malos": [],
+   "nombre": [
+    "Trayecto"
+   ]
+  },
+  "app-encuesta.html": {
+   "desborde": 0,
+   "malos": [],
+   "nombre": [
+    "Trayecto"
+   ]
+  },
+  "app-envios.html": {
+   "desborde": 0,
+   "malos": [],
+   "nombre": [
+    "Trayecto"
+   ]
+  },
+  "panel-encuestadores.html": {
+   "desborde": 0,
+   "malos": [],
+   "nombre": [
+    "Encuestadores"
+   ]
+  },
+  "panel-seguimiento.html": {
+   "desborde": 0,
+   "malos": [],
+   "nombre": [
+    "Seguimiento"
+   ]
+  }
+ }
+}

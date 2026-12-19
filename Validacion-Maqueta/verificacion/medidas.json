@@ -1,0 +1,3522 @@
+{
+ "medidas": [
+  {
+   "listo": true,
+   "ms": 13,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-01"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 4,
+   "vista": "VIEW-01",
+   "estado": "cargando",
+   "ancho": 360,
+   "captura": "360-VIEW-01-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 4
+  },
+  {
+   "listo": true,
+   "ms": 18,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-01"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-01",
+   "estado": "vacio",
+   "ancho": 360,
+   "captura": "360-VIEW-01-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 5
+  },
+  {
+   "listo": true,
+   "ms": 13,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-01"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-01",
+   "estado": "datos",
+   "ancho": 360,
+   "captura": "360-VIEW-01-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 5
+  },
+  {
+   "listo": true,
+   "ms": 20,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-01"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 6,
+   "vista": "VIEW-01",
+   "estado": "error",
+   "ancho": 360,
+   "captura": "360-VIEW-01-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 5
+  },
+  {
+   "listo": true,
+   "ms": 14,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-01"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 4,
+   "vista": "VIEW-01",
+   "estado": "cargando",
+   "ancho": 1440,
+   "captura": "1440-VIEW-01-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 4
+  },
+  {
+   "listo": true,
+   "ms": 16,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-01"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-01",
+   "estado": "vacio",
+   "ancho": 1440,
+   "captura": "1440-VIEW-01-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 5
+  },
+  {
+   "listo": true,
+   "ms": 17,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-01"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-01",
+   "estado": "datos",
+   "ancho": 1440,
+   "captura": "1440-VIEW-01-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 5
+  },
+  {
+   "listo": true,
+   "ms": 17,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-01"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 6,
+   "vista": "VIEW-01",
+   "estado": "error",
+   "ancho": 1440,
+   "captura": "1440-VIEW-01-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 5
+  },
+  {
+   "listo": true,
+   "ms": 18,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-02"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 8,
+   "vista": "VIEW-02",
+   "estado": "vacio",
+   "ancho": 360,
+   "captura": "360-VIEW-02-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 8,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 8
+  },
+  {
+   "listo": true,
+   "ms": 19,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-02"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-02",
+   "estado": "cargando",
+   "ancho": 360,
+   "captura": "360-VIEW-02-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 5
+  },
+  {
+   "listo": true,
+   "ms": 19,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-02"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-02",
+   "estado": "datos",
+   "ancho": 360,
+   "captura": "360-VIEW-02-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 20,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-02"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 9,
+   "vista": "VIEW-02",
+   "estado": "error",
+   "ancho": 360,
+   "captura": "360-VIEW-02-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 3,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 8
+  },
+  {
+   "listo": true,
+   "ms": 18,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-02"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-02",
+   "estado": "sin-senal",
+   "ancho": 360,
+   "captura": "propios/360-VIEW-02-sin-senal.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 16,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-02"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 8,
+   "vista": "VIEW-02",
+   "estado": "vacio",
+   "ancho": 1440,
+   "captura": "1440-VIEW-02-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 8,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 8
+  },
+  {
+   "listo": true,
+   "ms": 17,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-02"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-02",
+   "estado": "cargando",
+   "ancho": 1440,
+   "captura": "1440-VIEW-02-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 5
+  },
+  {
+   "listo": true,
+   "ms": 18,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-02"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-02",
+   "estado": "datos",
+   "ancho": 1440,
+   "captura": "1440-VIEW-02-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 13,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-02"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 9,
+   "vista": "VIEW-02",
+   "estado": "error",
+   "ancho": 1440,
+   "captura": "1440-VIEW-02-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 3,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 8
+  },
+  {
+   "listo": true,
+   "ms": 12,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-02"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-02",
+   "estado": "sin-senal",
+   "ancho": 1440,
+   "captura": "propios/1440-VIEW-02-sin-senal.png",
+   "foco_tapado": [],
+   "focos_medidos": 6,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 17,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-03"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 8,
+   "vista": "VIEW-03",
+   "estado": "vacio",
+   "ancho": 360,
+   "captura": "360-VIEW-03-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 8,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 8
+  },
+  {
+   "listo": true,
+   "ms": 18,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-03"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-03",
+   "estado": "desbloqueo",
+   "ancho": 360,
+   "captura": "propios/360-VIEW-03-desbloqueo.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 14,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-03"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-03",
+   "estado": "cargando",
+   "ancho": 360,
+   "captura": "360-VIEW-03-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 5
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-03"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-03",
+   "estado": "datos",
+   "ancho": 360,
+   "captura": "360-VIEW-03-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 6,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-03"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-03",
+   "estado": "error",
+   "ancho": 360,
+   "captura": "360-VIEW-03-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 13,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-03"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 8,
+   "vista": "VIEW-03",
+   "estado": "vacio",
+   "ancho": 1440,
+   "captura": "1440-VIEW-03-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 8,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 8
+  },
+  {
+   "listo": true,
+   "ms": 16,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-03"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-03",
+   "estado": "desbloqueo",
+   "ancho": 1440,
+   "captura": "propios/1440-VIEW-03-desbloqueo.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 63,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-03"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-03",
+   "estado": "cargando",
+   "ancho": 1440,
+   "captura": "1440-VIEW-03-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 5
+  },
+  {
+   "listo": true,
+   "ms": 62,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-03"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-03",
+   "estado": "datos",
+   "ancho": 1440,
+   "captura": "1440-VIEW-03-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 12,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-03"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-03",
+   "estado": "error",
+   "ancho": 1440,
+   "captura": "1440-VIEW-03-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 14,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-04"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 13,
+   "vista": "VIEW-04",
+   "estado": "datos",
+   "ancho": 360,
+   "captura": "360-VIEW-04-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 11,
+   "final": {
+    "nav_top": 690,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": [
+     {
+      "y": 558,
+      "fondo": 662
+     }
+    ]
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 14,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Consiente",
+    "Datos opcionales",
+    "Diagnóstico",
+    "Encuestar",
+    "Explicación",
+    "Más opciones",
+    "No consiente",
+    "Teléfono inválido",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-04"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 15,
+   "vista": "VIEW-04",
+   "estado": "form",
+   "ancho": 360,
+   "captura": "propios/360-VIEW-04-form.png",
+   "foco_tapado": [],
+   "focos_medidos": 13,
+   "final": {
+    "nav_top": 690,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": [
+     {
+      "y": 578,
+      "fondo": 662
+     }
+    ]
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 16,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "DNI (optativo)",
+    "Datos opcionales",
+    "Diagnóstico",
+    "Encuestar",
+    "Explicación",
+    "Más opciones",
+    "No consiente",
+    "Nombre (optativo)",
+    "Seguir con la encuesta",
+    "Teléfono (optativo)",
+    "Teléfono inválido",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 17,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-04"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 13,
+   "vista": "VIEW-04",
+   "estado": "vacio",
+   "ancho": 360,
+   "captura": "360-VIEW-04-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 659,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 13,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Datos opcionales",
+    "Diagnóstico",
+    "Encuestar",
+    "Explicación",
+    "Más opciones",
+    "No consiente",
+    "Seguir con la encuesta",
+    "Teléfono inválido",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 18,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-04"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 11,
+   "vista": "VIEW-04",
+   "estado": "cargando",
+   "ancho": 360,
+   "captura": "360-VIEW-04-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 9,
+   "final": {
+    "nav_top": 474,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 12,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Datos opcionales",
+    "Diagnóstico",
+    "Encuestar",
+    "Explicación",
+    "Más opciones",
+    "No consiente",
+    "Teléfono inválido",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 17,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-04"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 14,
+   "vista": "VIEW-04",
+   "estado": "error",
+   "ancho": 360,
+   "captura": "360-VIEW-04-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": {
+    "nav_top": 574,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 14,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Datos opcionales",
+    "Diagnóstico",
+    "Encuestar",
+    "Explicación",
+    "Más opciones",
+    "No consiente",
+    "Seguir con la encuesta",
+    "Teléfono (optativo)",
+    "Teléfono inválido",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 17,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-04"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 13,
+   "vista": "VIEW-04",
+   "estado": "datos",
+   "ancho": 1440,
+   "captura": "1440-VIEW-04-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 11,
+   "final": {
+    "nav_top": 592,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": [
+     {
+      "y": 480,
+      "fondo": 564
+     }
+    ]
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 14,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Consiente",
+    "Datos opcionales",
+    "Diagnóstico",
+    "Encuestar",
+    "Explicación",
+    "Más opciones",
+    "No consiente",
+    "Teléfono inválido",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 14,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-04"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 15,
+   "vista": "VIEW-04",
+   "estado": "form",
+   "ancho": 1440,
+   "captura": "propios/1440-VIEW-04-form.png",
+   "foco_tapado": [],
+   "focos_medidos": 13,
+   "final": {
+    "nav_top": 709,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": [
+     {
+      "y": 597,
+      "fondo": 681
+     }
+    ]
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 16,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "DNI (optativo)",
+    "Datos opcionales",
+    "Diagnóstico",
+    "Encuestar",
+    "Explicación",
+    "Más opciones",
+    "No consiente",
+    "Nombre (optativo)",
+    "Seguir con la encuesta",
+    "Teléfono (optativo)",
+    "Teléfono inválido",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 18,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-04"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 13,
+   "vista": "VIEW-04",
+   "estado": "vacio",
+   "ancho": 1440,
+   "captura": "1440-VIEW-04-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 535,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 13,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Datos opcionales",
+    "Diagnóstico",
+    "Encuestar",
+    "Explicación",
+    "Más opciones",
+    "No consiente",
+    "Seguir con la encuesta",
+    "Teléfono inválido",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 17,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-04"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 11,
+   "vista": "VIEW-04",
+   "estado": "cargando",
+   "ancho": 1440,
+   "captura": "1440-VIEW-04-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 9,
+   "final": {
+    "nav_top": 353,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 12,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Datos opcionales",
+    "Diagnóstico",
+    "Encuestar",
+    "Explicación",
+    "Más opciones",
+    "No consiente",
+    "Teléfono inválido",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 12,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-04"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 14,
+   "vista": "VIEW-04",
+   "estado": "error",
+   "ancho": 1440,
+   "captura": "1440-VIEW-04-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": {
+    "nav_top": 451,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 14,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Datos opcionales",
+    "Diagnóstico",
+    "Encuestar",
+    "Explicación",
+    "Más opciones",
+    "No consiente",
+    "Seguir con la encuesta",
+    "Teléfono (optativo)",
+    "Teléfono inválido",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 21,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 15,
+   "vista": "VIEW-05",
+   "estado": "vacio",
+   "ancho": 360,
+   "captura": "360-VIEW-05-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 683,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 15,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Ingresar",
+    "Más opciones",
+    "Paso 1",
+    "Resumen",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 20,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 13,
+   "vista": "VIEW-05",
+   "estado": "cargando",
+   "ancho": 360,
+   "captura": "360-VIEW-05-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 11,
+   "final": {
+    "nav_top": 454,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 14,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Más opciones",
+    "Paso 1",
+    "Resumen",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 16,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 22,
+   "vista": "VIEW-05",
+   "estado": "datos",
+   "ancho": 360,
+   "captura": "360-VIEW-05-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 20,
+   "final": {
+    "nav_top": 690,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": [
+     {
+      "y": 558,
+      "fondo": 662
+     }
+    ]
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 22,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "A pie",
+    "Auto particular",
+    "Bicicleta",
+    "Cargando",
+    "Cerrar sesión",
+    "Colectivo",
+    "Diagnóstico",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Localidad",
+    "Moto",
+    "Más opciones",
+    "Paso 1",
+    "Resumen",
+    "Siguiente",
+    "Sin cuestionario",
+    "Tren",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 18,
+   "vista": "VIEW-05",
+   "estado": "form-error",
+   "ancho": 360,
+   "captura": "propios/360-VIEW-05-form-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 7,
+   "final": {
+    "nav_top": 690,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 16,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Anterior",
+    "Cargando",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Más opciones",
+    "Paso 1",
+    "Resumen",
+    "Siguiente",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 19,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 16,
+   "vista": "VIEW-05",
+   "estado": "resumen",
+   "ancho": 360,
+   "captura": "propios/360-VIEW-05-resumen.png",
+   "foco_tapado": [],
+   "focos_medidos": 13,
+   "final": {
+    "nav_top": 690,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 16,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Confirmar y guardar",
+    "Corregir desde el paso 1",
+    "Diagnóstico",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Más opciones",
+    "Paso 1",
+    "Resumen",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 16,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 15,
+   "vista": "VIEW-05",
+   "estado": "exito",
+   "ancho": 360,
+   "captura": "propios/360-VIEW-05-exito.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 681,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 15,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Más opciones",
+    "Nueva encuesta",
+    "Paso 1",
+    "Resumen",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 15,
+   "vista": "VIEW-05",
+   "estado": "error",
+   "ancho": 360,
+   "captura": "360-VIEW-05-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 468,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 15,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Más opciones",
+    "Paso 1",
+    "Reintentar",
+    "Resumen",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 15,
+   "vista": "VIEW-05",
+   "estado": "vacio",
+   "ancho": 1440,
+   "captura": "1440-VIEW-05-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 558,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 15,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Ingresar",
+    "Más opciones",
+    "Paso 1",
+    "Resumen",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 13,
+   "vista": "VIEW-05",
+   "estado": "cargando",
+   "ancho": 1440,
+   "captura": "1440-VIEW-05-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 11,
+   "final": {
+    "nav_top": 353,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 14,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Más opciones",
+    "Paso 1",
+    "Resumen",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 22,
+   "vista": "VIEW-05",
+   "estado": "datos",
+   "ancho": 1440,
+   "captura": "1440-VIEW-05-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 20,
+   "final": {
+    "nav_top": 810,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": [
+     {
+      "y": 698,
+      "fondo": 782
+     }
+    ]
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 22,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "A pie",
+    "Auto particular",
+    "Bicicleta",
+    "Cargando",
+    "Cerrar sesión",
+    "Colectivo",
+    "Diagnóstico",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Localidad",
+    "Moto",
+    "Más opciones",
+    "Paso 1",
+    "Resumen",
+    "Siguiente",
+    "Sin cuestionario",
+    "Tren",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 19,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 18,
+   "vista": "VIEW-05",
+   "estado": "form-error",
+   "ancho": 1440,
+   "captura": "propios/1440-VIEW-05-form-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 7,
+   "final": {
+    "nav_top": 621,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 16,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Anterior",
+    "Cargando",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Más opciones",
+    "Paso 1",
+    "Resumen",
+    "Siguiente",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 16,
+   "vista": "VIEW-05",
+   "estado": "resumen",
+   "ancho": 1440,
+   "captura": "propios/1440-VIEW-05-resumen.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": {
+    "nav_top": 506,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 16,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Confirmar y guardar",
+    "Corregir desde el paso 1",
+    "Diagnóstico",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Más opciones",
+    "Paso 1",
+    "Resumen",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 14,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 15,
+   "vista": "VIEW-05",
+   "estado": "exito",
+   "ancho": 1440,
+   "captura": "propios/1440-VIEW-05-exito.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 558,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 15,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Más opciones",
+    "Nueva encuesta",
+    "Paso 1",
+    "Resumen",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 13,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 15,
+   "vista": "VIEW-05",
+   "estado": "error",
+   "ancho": 1440,
+   "captura": "1440-VIEW-05-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 12,
+   "final": {
+    "nav_top": 367,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 15,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Más opciones",
+    "Paso 1",
+    "Reintentar",
+    "Resumen",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 21,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-06"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 11,
+   "vista": "VIEW-06",
+   "estado": "datos",
+   "ancho": 360,
+   "captura": "360-VIEW-06-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 9,
+   "final": {
+    "nav_top": 690,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": [
+     {
+      "y": 403,
+      "fondo": 527
+     }
+    ]
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 12,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Encuestar",
+    "Enviando",
+    "Más opciones",
+    "Nada por enviar",
+    "Rechazada o con error",
+    "Sin señal, con pendientes",
+    "Sincronizar ahora",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 18,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-06"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 12,
+   "vista": "VIEW-06",
+   "estado": "vacio",
+   "ancho": 360,
+   "captura": "360-VIEW-06-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 690,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 12,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Encuestar",
+    "Enviando",
+    "Más opciones",
+    "Nada por enviar",
+    "Nueva encuesta",
+    "Rechazada o con error",
+    "Sin señal, con pendientes",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 63,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-06"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 10,
+   "vista": "VIEW-06",
+   "estado": "cargando",
+   "ancho": 360,
+   "captura": "360-VIEW-06-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 8,
+   "final": {
+    "nav_top": 602,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 11,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Encuestar",
+    "Enviando",
+    "Más opciones",
+    "Nada por enviar",
+    "Rechazada o con error",
+    "Sin señal, con pendientes",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-06"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 12,
+   "vista": "VIEW-06",
+   "estado": "error",
+   "ancho": 360,
+   "captura": "360-VIEW-06-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 9,
+   "final": {
+    "nav_top": 690,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 12,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Abrir Diagnóstico",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Encuestar",
+    "Enviando",
+    "Más opciones",
+    "Nada por enviar",
+    "Rechazada o con error",
+    "Sin señal, con pendientes",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 12,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-06"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 11,
+   "vista": "VIEW-06",
+   "estado": "datos",
+   "ancho": 1440,
+   "captura": "1440-VIEW-06-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 9,
+   "final": {
+    "nav_top": 777,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": [
+     {
+      "y": 529,
+      "fondo": 633
+     }
+    ]
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 12,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Encuestar",
+    "Enviando",
+    "Más opciones",
+    "Nada por enviar",
+    "Rechazada o con error",
+    "Sin señal, con pendientes",
+    "Sincronizar ahora",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 17,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-06"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 12,
+   "vista": "VIEW-06",
+   "estado": "vacio",
+   "ancho": 1440,
+   "captura": "1440-VIEW-06-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 663,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 12,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Encuestar",
+    "Enviando",
+    "Más opciones",
+    "Nada por enviar",
+    "Nueva encuesta",
+    "Rechazada o con error",
+    "Sin señal, con pendientes",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 16,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-06"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 10,
+   "vista": "VIEW-06",
+   "estado": "cargando",
+   "ancho": 1440,
+   "captura": "1440-VIEW-06-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 8,
+   "final": {
+    "nav_top": 481,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 11,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Encuestar",
+    "Enviando",
+    "Más opciones",
+    "Nada por enviar",
+    "Rechazada o con error",
+    "Sin señal, con pendientes",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 18,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\">Diagnóstico</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"#\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-06"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 12,
+   "vista": "VIEW-06",
+   "estado": "error",
+   "ancho": 1440,
+   "captura": "1440-VIEW-06-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 9,
+   "final": {
+    "nav_top": 626,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 12,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Abrir Diagnóstico",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Encuestar",
+    "Enviando",
+    "Más opciones",
+    "Nada por enviar",
+    "Rechazada o con error",
+    "Sin señal, con pendientes",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-07"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 8,
+   "vista": "VIEW-07",
+   "estado": "vacio",
+   "ancho": 360,
+   "captura": "360-VIEW-07-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 7
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-07"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 6,
+   "vista": "VIEW-07",
+   "estado": "cargando",
+   "ancho": 360,
+   "captura": "360-VIEW-07-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 6,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [
+    "<button type=\"button\" class=\"menu__item\">Resetear la clave</button>",
+    "<button type=\"button\" class=\"menu__item\">Inhabilitar</button>",
+    "<button type=\"button\" class=\"menu__item menu__item--peligro\" data-destructivo=\"\">Dar de baja…</button>",
+    "<button type=\"button\" class=\"menu__item\">Resetear la clave</button>",
+    "<button type=\"button\" class=\"menu__item\">Inhabilitar</button>",
+    "<button type=\"button\" class=\"menu__item menu__item--peligro\" data-destructivo=\"\">Dar de baja…</button>",
+    "<button type=\"button\" class=\"menu__item\">Resetear la clave</button>",
+    "<button type=\"button\" class=\"menu__item\">Inhabilitar</button>",
+    "<button type=\"button\" class=\"menu__item menu__item--peligro\" data-destructivo=\"\">Dar de baja…</button>",
+    "<button type=\"button\" class=\"menu__item\">Resetear la clave</button>",
+    "<button type=\"button\" class=\"menu__item\">Inhabilitar</button>",
+    "<button type=\"button\" class=\"menu__item menu__item--peligro\" data-destructivo=\"\">Dar de baja…</button>"
+   ],
+   "codigos": [
+    "VIEW-07"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 22,
+   "vista": "VIEW-07",
+   "estado": "datos",
+   "ancho": 360,
+   "captura": "360-VIEW-07-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 14,
+   "final": null,
+   "menus_abiertos": 4,
+   "ax_sin_nombre": [],
+   "ax_controles": 26,
+   "ax_nombres": [
+    "Acciones de encuestador.01",
+    "Acciones de encuestador.02",
+    "Acciones de encuestador.07",
+    "Acciones de encuestador.11",
+    "Alta",
+    "Cargando",
+    "Con datos",
+    "Dar de alta",
+    "Dar de baja…",
+    "Error",
+    "Inhabilitar",
+    "Resetear la clave",
+    "Sin encuestadores",
+    "encuestador.01",
+    "encuestador.02",
+    "encuestador.07",
+    "encuestador.11"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 16,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-07"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 9,
+   "vista": "VIEW-07",
+   "estado": "alta",
+   "ancho": 360,
+   "captura": "propios/360-VIEW-07-alta.png",
+   "foco_tapado": [],
+   "focos_medidos": 8,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 8
+  },
+  {
+   "listo": true,
+   "ms": 17,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-07"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-07",
+   "estado": "error",
+   "ancho": 360,
+   "captura": "360-VIEW-07-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 6,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 12,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-07"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 8,
+   "vista": "VIEW-07",
+   "estado": "vacio",
+   "ancho": 1440,
+   "captura": "1440-VIEW-07-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 7
+  },
+  {
+   "listo": true,
+   "ms": 20,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-07"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 6,
+   "vista": "VIEW-07",
+   "estado": "cargando",
+   "ancho": 1440,
+   "captura": "1440-VIEW-07-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 6,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 12,
+   "desborde": 0,
+   "sin_nombre": [
+    "<button type=\"button\" class=\"menu__item\">Resetear la clave</button>",
+    "<button type=\"button\" class=\"menu__item\">Inhabilitar</button>",
+    "<button type=\"button\" class=\"menu__item menu__item--peligro\" data-destructivo=\"\">Dar de baja…</button>",
+    "<button type=\"button\" class=\"menu__item\">Resetear la clave</button>",
+    "<button type=\"button\" class=\"menu__item\">Inhabilitar</button>",
+    "<button type=\"button\" class=\"menu__item menu__item--peligro\" data-destructivo=\"\">Dar de baja…</button>",
+    "<button type=\"button\" class=\"menu__item\">Resetear la clave</button>",
+    "<button type=\"button\" class=\"menu__item\">Inhabilitar</button>",
+    "<button type=\"button\" class=\"menu__item menu__item--peligro\" data-destructivo=\"\">Dar de baja…</button>",
+    "<button type=\"button\" class=\"menu__item\">Resetear la clave</button>",
+    "<button type=\"button\" class=\"menu__item\">Inhabilitar</button>",
+    "<button type=\"button\" class=\"menu__item menu__item--peligro\" data-destructivo=\"\">Dar de baja…</button>"
+   ],
+   "codigos": [
+    "VIEW-07"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 22,
+   "vista": "VIEW-07",
+   "estado": "datos",
+   "ancho": 1440,
+   "captura": "1440-VIEW-07-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 14,
+   "final": null,
+   "menus_abiertos": 4,
+   "ax_sin_nombre": [],
+   "ax_controles": 26,
+   "ax_nombres": [
+    "Acciones de encuestador.01",
+    "Acciones de encuestador.02",
+    "Acciones de encuestador.07",
+    "Acciones de encuestador.11",
+    "Alta",
+    "Cargando",
+    "Con datos",
+    "Dar de alta",
+    "Dar de baja…",
+    "Error",
+    "Inhabilitar",
+    "Resetear la clave",
+    "Sin encuestadores",
+    "encuestador.01",
+    "encuestador.02",
+    "encuestador.07",
+    "encuestador.11"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 20,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-07"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 9,
+   "vista": "VIEW-07",
+   "estado": "alta",
+   "ancho": 1440,
+   "captura": "propios/1440-VIEW-07-alta.png",
+   "foco_tapado": [],
+   "focos_medidos": 2,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 8
+  },
+  {
+   "listo": true,
+   "ms": 17,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-07"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-07",
+   "estado": "error",
+   "ancho": 1440,
+   "captura": "1440-VIEW-07-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 6,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 63,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-08"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-08",
+   "estado": "vacio",
+   "ancho": 360,
+   "captura": "360-VIEW-08-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 0,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 4
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-08"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 4,
+   "vista": "VIEW-08",
+   "estado": "cargando",
+   "ancho": 360,
+   "captura": "360-VIEW-08-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 4
+  },
+  {
+   "listo": true,
+   "ms": 14,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-08"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-08",
+   "estado": "datos",
+   "ancho": 360,
+   "captura": "360-VIEW-08-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 7,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 7
+  },
+  {
+   "listo": true,
+   "ms": 64,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-08"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-08",
+   "estado": "error",
+   "ancho": 360,
+   "captura": "360-VIEW-08-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 4
+  },
+  {
+   "listo": true,
+   "ms": 16,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-08"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-08",
+   "estado": "vacio",
+   "ancho": 1440,
+   "captura": "1440-VIEW-08-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 0,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 4
+  },
+  {
+   "listo": true,
+   "ms": 20,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-08"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 4,
+   "vista": "VIEW-08",
+   "estado": "cargando",
+   "ancho": 1440,
+   "captura": "1440-VIEW-08-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 4
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-08"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-08",
+   "estado": "datos",
+   "ancho": 1440,
+   "captura": "1440-VIEW-08-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 7,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 7
+  },
+  {
+   "listo": true,
+   "ms": 13,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-08"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-08",
+   "estado": "error",
+   "ancho": 1440,
+   "captura": "1440-VIEW-08-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 4
+  }
+ ],
+ "foco": {
+  "360-VIEW-01": [
+   {
+    "el": "button Arrancando",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Sin sesión",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Con sesión",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Actualización fallida",
+    "visible": true,
+    "y": 89
+   }
+  ],
+  "1440-VIEW-01": [
+   {
+    "el": "button Arrancando",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Sin sesión",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Con sesión",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Actualización fallida",
+    "visible": true,
+    "y": 25
+   }
+  ],
+  "360-VIEW-02": [
+   {
+    "el": "button Formulario",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Verificando",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Desbloqueo",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Clave incorrecta",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Sin señal",
+    "visible": true,
+    "y": 126
+   },
+   {
+    "el": "input#usuario ",
+    "visible": true,
+    "y": 387
+   },
+   {
+    "el": "input#clave ",
+    "visible": true,
+    "y": 477
+   },
+   {
+    "el": "a Ingresar",
+    "visible": true,
+    "y": 541
+   }
+  ],
+  "1440-VIEW-02": [
+   {
+    "el": "button Formulario",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Verificando",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Desbloqueo",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Clave incorrecta",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Sin señal",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "input#usuario ",
+    "visible": true,
+    "y": 286
+   },
+   {
+    "el": "input#clave ",
+    "visible": true,
+    "y": 376
+   },
+   {
+    "el": "a Ingresar",
+    "visible": true,
+    "y": 440
+   }
+  ],
+  "360-VIEW-03": [
+   {
+    "el": "button Cambiar la clave",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Configurar desbloqueo",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Bajando datos",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Listo",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Sin descarga",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "input#nueva ",
+    "visible": true,
+    "y": 372
+   },
+   {
+    "el": "input#repite ",
+    "visible": true,
+    "y": 575
+   },
+   {
+    "el": "a Guardar la clave",
+    "visible": true,
+    "y": 639
+   }
+  ],
+  "1440-VIEW-03": [
+   {
+    "el": "button Cambiar la clave",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Configurar desbloqueo",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Bajando datos",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Listo",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Sin descarga",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "input#nueva ",
+    "visible": true,
+    "y": 308
+   },
+   {
+    "el": "input#repite ",
+    "visible": true,
+    "y": 492
+   },
+   {
+    "el": "a Guardar la clave",
+    "visible": true,
+    "y": 556
+   }
+  ],
+  "360-VIEW-04": [
+   {
+    "el": "button Explicación",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Datos opcionales",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button No consiente",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Cargando",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Teléfono inválido",
+    "visible": true,
+    "y": 126
+   },
+   {
+    "el": "summary Más opciones",
+    "visible": true,
+    "y": 186
+   },
+   {
+    "el": "a No consiente",
+    "visible": true,
+    "y": 569
+   },
+   {
+    "el": "a Consiente",
+    "visible": true,
+    "y": 643
+   },
+   {
+    "el": "a Encuestar",
+    "visible": true,
+    "y": 854
+   },
+   {
+    "el": "a 3\nPor enviar",
+    "visible": true,
+    "y": 854
+   },
+   {
+    "el": "a Diagnóstico",
+    "visible": true,
+    "y": 854
+   }
+  ],
+  "1440-VIEW-04": [
+   {
+    "el": "button Explicación",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Datos opcionales",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button No consiente",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Cargando",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Teléfono inválido",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "summary Más opciones",
+    "visible": true,
+    "y": 85
+   },
+   {
+    "el": "a No consiente",
+    "visible": true,
+    "y": 402
+   },
+   {
+    "el": "a Consiente",
+    "visible": true,
+    "y": 402
+   },
+   {
+    "el": "a Encuestar",
+    "visible": true,
+    "y": 593
+   },
+   {
+    "el": "a 3\nPor enviar",
+    "visible": true,
+    "y": 593
+   },
+   {
+    "el": "a Diagnóstico",
+    "visible": true,
+    "y": 593
+   }
+  ],
+  "360-VIEW-05": [
+   {
+    "el": "button Sin cuestionario",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Cargando",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Paso 1",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Fuera de regla",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Resumen",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Guardada",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Error",
+    "visible": true,
+    "y": 126
+   },
+   {
+    "el": "summary Más opciones",
+    "visible": true,
+    "y": 186
+   },
+   {
+    "el": "input#edad 34",
+    "visible": true,
+    "y": 376
+   },
+   {
+    "el": "select#loc San Justo (Santa Fe)\nSan Justo",
+    "visible": true,
+    "y": 490
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 610
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 658
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 706
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 754
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 802
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 850
+   },
+   {
+    "el": "a Siguiente",
+    "visible": true,
+    "y": 900
+   },
+   {
+    "el": "a Encuestar",
+    "visible": true,
+    "y": 1111
+   },
+   {
+    "el": "a 3\nPor enviar",
+    "visible": true,
+    "y": 1111
+   },
+   {
+    "el": "a Diagnóstico",
+    "visible": true,
+    "y": 1111
+   }
+  ],
+  "1440-VIEW-05": [
+   {
+    "el": "button Sin cuestionario",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Cargando",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Paso 1",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Fuera de regla",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Resumen",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Guardada",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Error",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "summary Más opciones",
+    "visible": true,
+    "y": 85
+   },
+   {
+    "el": "input#edad 34",
+    "visible": true,
+    "y": 275
+   },
+   {
+    "el": "select#loc San Justo (Santa Fe)\nSan Justo",
+    "visible": true,
+    "y": 389
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 509
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 557
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 605
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 653
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 701
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 749
+   },
+   {
+    "el": "a Siguiente",
+    "visible": true,
+    "y": 799
+   },
+   {
+    "el": "a Encuestar",
+    "visible": true,
+    "y": 990
+   },
+   {
+    "el": "a 3\nPor enviar",
+    "visible": true,
+    "y": 990
+   },
+   {
+    "el": "a Diagnóstico",
+    "visible": true,
+    "y": 990
+   }
+  ],
+  "360-VIEW-06": [
+   {
+    "el": "button Sin señal, con pendientes",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Nada por enviar",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Enviando",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Rechazada o con error",
+    "visible": true,
+    "y": 126
+   },
+   {
+    "el": "summary Más opciones",
+    "visible": true,
+    "y": 186
+   },
+   {
+    "el": "a Sincronizar ahora",
+    "visible": true,
+    "y": 571
+   },
+   {
+    "el": "a Encuestar",
+    "visible": true,
+    "y": 937
+   },
+   {
+    "el": "a 3\nPor enviar",
+    "visible": true,
+    "y": 937
+   },
+   {
+    "el": "a Diagnóstico",
+    "visible": true,
+    "y": 937
+   }
+  ],
+  "1440-VIEW-06": [
+   {
+    "el": "button Sin señal, con pendientes",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Nada por enviar",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Enviando",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Rechazada o con error",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "summary Más opciones",
+    "visible": true,
+    "y": 85
+   },
+   {
+    "el": "a Sincronizar ahora",
+    "visible": true,
+    "y": 451
+   },
+   {
+    "el": "a Encuestar",
+    "visible": true,
+    "y": 778
+   },
+   {
+    "el": "a 3\nPor enviar",
+    "visible": true,
+    "y": 778
+   },
+   {
+    "el": "a Diagnóstico",
+    "visible": true,
+    "y": 778
+   }
+  ],
+  "360-VIEW-07": [
+   {
+    "el": "button Sin encuestadores",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Cargando",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Con datos",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Alta",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Error",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "a Dar de alta",
+    "visible": true,
+    "y": 303
+   },
+   {
+    "el": "a encuestador.01",
+    "visible": true,
+    "y": 487
+   },
+   {
+    "el": "summary Acciones de encuestador.01",
+    "visible": true,
+    "y": 460
+   },
+   {
+    "el": "a encuestador.02",
+    "visible": true,
+    "y": 719
+   },
+   {
+    "el": "summary Acciones de encuestador.02",
+    "visible": true,
+    "y": 692
+   },
+   {
+    "el": "a encuestador.07",
+    "visible": true,
+    "y": 951
+   },
+   {
+    "el": "summary Acciones de encuestador.07",
+    "visible": true,
+    "y": 924
+   },
+   {
+    "el": "a encuestador.11",
+    "visible": true,
+    "y": 1183
+   },
+   {
+    "el": "summary Acciones de encuestador.11",
+    "visible": true,
+    "y": 1156
+   }
+  ],
+  "1440-VIEW-07": [
+   {
+    "el": "button Sin encuestadores",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Cargando",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Con datos",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Alta",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Error",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "a Dar de alta",
+    "visible": true,
+    "y": 128
+   },
+   {
+    "el": "a encuestador.01",
+    "visible": true,
+    "y": 354
+   },
+   {
+    "el": "summary Acciones de encuestador.01",
+    "visible": true,
+    "y": 351
+   },
+   {
+    "el": "a encuestador.02",
+    "visible": true,
+    "y": 404
+   },
+   {
+    "el": "summary Acciones de encuestador.02",
+    "visible": true,
+    "y": 402
+   },
+   {
+    "el": "a encuestador.07",
+    "visible": true,
+    "y": 455
+   },
+   {
+    "el": "summary Acciones de encuestador.07",
+    "visible": true,
+    "y": 452
+   },
+   {
+    "el": "a encuestador.11",
+    "visible": true,
+    "y": 505
+   },
+   {
+    "el": "summary Acciones de encuestador.11",
+    "visible": true,
+    "y": 503
+   }
+  ],
+  "360-VIEW-08": [
+   {
+    "el": "button Sin respuestas",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Cargando",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Con datos",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Error",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "select#f0 Todos",
+    "visible": true,
+    "y": 712
+   },
+   {
+    "el": "select#f1 Todos",
+    "visible": true,
+    "y": 791
+   },
+   {
+    "el": "select#f2 Todas",
+    "visible": true,
+    "y": 869
+   }
+  ],
+  "1440-VIEW-08": [
+   {
+    "el": "button Sin respuestas",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Cargando",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Con datos",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Error",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "select#f0 Todos",
+    "visible": true,
+    "y": 345
+   },
+   {
+    "el": "select#f1 Todos",
+    "visible": true,
+    "y": 345
+   },
+   {
+    "el": "select#f2 Todas",
+    "visible": true,
+    "y": 345
+   }
+  ]
+ }
+}
