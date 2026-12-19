@@ -1,0 +1,4497 @@
+{
+ "medidas": [
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-01"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 4,
+   "vista": "VIEW-01",
+   "estado": "cargando",
+   "ancho": 360,
+   "captura": "360-VIEW-01-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 4
+  },
+  {
+   "listo": true,
+   "ms": 13,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-01"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-01",
+   "estado": "vacio",
+   "ancho": 360,
+   "captura": "360-VIEW-01-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 5
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-01"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-01",
+   "estado": "datos",
+   "ancho": 360,
+   "captura": "360-VIEW-01-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 5
+  },
+  {
+   "listo": true,
+   "ms": 13,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-01"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 6,
+   "vista": "VIEW-01",
+   "estado": "error",
+   "ancho": 360,
+   "captura": "360-VIEW-01-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 5
+  },
+  {
+   "listo": true,
+   "ms": 14,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-01"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 4,
+   "vista": "VIEW-01",
+   "estado": "cargando",
+   "ancho": 1440,
+   "captura": "1440-VIEW-01-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 4
+  },
+  {
+   "listo": true,
+   "ms": 17,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-01"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-01",
+   "estado": "vacio",
+   "ancho": 1440,
+   "captura": "1440-VIEW-01-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 5
+  },
+  {
+   "listo": true,
+   "ms": 19,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-01"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-01",
+   "estado": "datos",
+   "ancho": 1440,
+   "captura": "1440-VIEW-01-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 5
+  },
+  {
+   "listo": true,
+   "ms": 12,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-01"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 6,
+   "vista": "VIEW-01",
+   "estado": "error",
+   "ancho": 1440,
+   "captura": "1440-VIEW-01-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 5
+  },
+  {
+   "listo": true,
+   "ms": 12,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-02"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 8,
+   "vista": "VIEW-02",
+   "estado": "vacio",
+   "ancho": 360,
+   "captura": "360-VIEW-02-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 8,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 8
+  },
+  {
+   "listo": true,
+   "ms": 12,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-02"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-02",
+   "estado": "cargando",
+   "ancho": 360,
+   "captura": "360-VIEW-02-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 5
+  },
+  {
+   "listo": true,
+   "ms": 16,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-02"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-02",
+   "estado": "datos",
+   "ancho": 360,
+   "captura": "360-VIEW-02-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 19,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-02"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 9,
+   "vista": "VIEW-02",
+   "estado": "error",
+   "ancho": 360,
+   "captura": "360-VIEW-02-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 3,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 8
+  },
+  {
+   "listo": true,
+   "ms": 12,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-02"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-02",
+   "estado": "sin-senal",
+   "ancho": 360,
+   "captura": "propios/360-VIEW-02-sin-senal.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 11,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-02"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 8,
+   "vista": "VIEW-02",
+   "estado": "vacio",
+   "ancho": 1440,
+   "captura": "1440-VIEW-02-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 8,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 8
+  },
+  {
+   "listo": true,
+   "ms": 18,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-02"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-02",
+   "estado": "cargando",
+   "ancho": 1440,
+   "captura": "1440-VIEW-02-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 5
+  },
+  {
+   "listo": true,
+   "ms": 19,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-02"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-02",
+   "estado": "datos",
+   "ancho": 1440,
+   "captura": "1440-VIEW-02-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 21,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-02"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 9,
+   "vista": "VIEW-02",
+   "estado": "error",
+   "ancho": 1440,
+   "captura": "1440-VIEW-02-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 3,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 8
+  },
+  {
+   "listo": true,
+   "ms": 64,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-02"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-02",
+   "estado": "sin-senal",
+   "ancho": 1440,
+   "captura": "propios/1440-VIEW-02-sin-senal.png",
+   "foco_tapado": [],
+   "focos_medidos": 6,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 17,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-03"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 8,
+   "vista": "VIEW-03",
+   "estado": "vacio",
+   "ancho": 360,
+   "captura": "360-VIEW-03-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 8,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 8
+  },
+  {
+   "listo": true,
+   "ms": 13,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-03"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-03",
+   "estado": "desbloqueo",
+   "ancho": 360,
+   "captura": "propios/360-VIEW-03-desbloqueo.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 14,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-03"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-03",
+   "estado": "cargando",
+   "ancho": 360,
+   "captura": "360-VIEW-03-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 5
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-03"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-03",
+   "estado": "datos",
+   "ancho": 360,
+   "captura": "360-VIEW-03-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 6,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 13,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-03"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-03",
+   "estado": "error",
+   "ancho": 360,
+   "captura": "360-VIEW-03-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 13,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-03"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 8,
+   "vista": "VIEW-03",
+   "estado": "vacio",
+   "ancho": 1440,
+   "captura": "1440-VIEW-03-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 8,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 8
+  },
+  {
+   "listo": true,
+   "ms": 17,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-03"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-03",
+   "estado": "desbloqueo",
+   "ancho": 1440,
+   "captura": "propios/1440-VIEW-03-desbloqueo.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 18,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-03"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-03",
+   "estado": "cargando",
+   "ancho": 1440,
+   "captura": "1440-VIEW-03-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 5
+  },
+  {
+   "listo": true,
+   "ms": 14,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-03"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-03",
+   "estado": "datos",
+   "ancho": 1440,
+   "captura": "1440-VIEW-03-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 18,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-03"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-03",
+   "estado": "error",
+   "ancho": 1440,
+   "captura": "1440-VIEW-03-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-04"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 13,
+   "vista": "VIEW-04",
+   "estado": "datos",
+   "ancho": 360,
+   "captura": "360-VIEW-04-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 11,
+   "final": {
+    "nav_top": 690,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": [
+     {
+      "y": 558,
+      "fondo": 662
+     }
+    ]
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 14,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Consiente",
+    "Datos opcionales",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Explicación",
+    "Más opciones",
+    "No consiente",
+    "Teléfono inválido",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 18,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-04"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 15,
+   "vista": "VIEW-04",
+   "estado": "form",
+   "ancho": 360,
+   "captura": "propios/360-VIEW-04-form.png",
+   "foco_tapado": [],
+   "focos_medidos": 13,
+   "final": {
+    "nav_top": 690,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": [
+     {
+      "y": 578,
+      "fondo": 662
+     }
+    ]
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 16,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "DNI (optativo)",
+    "Datos opcionales",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Explicación",
+    "Más opciones",
+    "No consiente",
+    "Nombre (optativo)",
+    "Seguir con la encuesta",
+    "Teléfono (optativo)",
+    "Teléfono inválido",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 12,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-04"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 13,
+   "vista": "VIEW-04",
+   "estado": "vacio",
+   "ancho": 360,
+   "captura": "360-VIEW-04-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 659,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 13,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Datos opcionales",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Explicación",
+    "Más opciones",
+    "No consiente",
+    "Seguir con la encuesta",
+    "Teléfono inválido",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 16,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-04"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 11,
+   "vista": "VIEW-04",
+   "estado": "cargando",
+   "ancho": 360,
+   "captura": "360-VIEW-04-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 9,
+   "final": {
+    "nav_top": 474,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 12,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Datos opcionales",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Explicación",
+    "Más opciones",
+    "No consiente",
+    "Teléfono inválido",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 19,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-04"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 14,
+   "vista": "VIEW-04",
+   "estado": "error",
+   "ancho": 360,
+   "captura": "360-VIEW-04-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": {
+    "nav_top": 574,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 14,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Datos opcionales",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Explicación",
+    "Más opciones",
+    "No consiente",
+    "Seguir con la encuesta",
+    "Teléfono (optativo)",
+    "Teléfono inválido",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 62,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-04"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 13,
+   "vista": "VIEW-04",
+   "estado": "datos",
+   "ancho": 1440,
+   "captura": "1440-VIEW-04-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 11,
+   "final": {
+    "nav_top": 592,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": [
+     {
+      "y": 480,
+      "fondo": 564
+     }
+    ]
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 14,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Consiente",
+    "Datos opcionales",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Explicación",
+    "Más opciones",
+    "No consiente",
+    "Teléfono inválido",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 13,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-04"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 15,
+   "vista": "VIEW-04",
+   "estado": "form",
+   "ancho": 1440,
+   "captura": "propios/1440-VIEW-04-form.png",
+   "foco_tapado": [],
+   "focos_medidos": 13,
+   "final": {
+    "nav_top": 709,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": [
+     {
+      "y": 597,
+      "fondo": 681
+     }
+    ]
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 16,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "DNI (optativo)",
+    "Datos opcionales",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Explicación",
+    "Más opciones",
+    "No consiente",
+    "Nombre (optativo)",
+    "Seguir con la encuesta",
+    "Teléfono (optativo)",
+    "Teléfono inválido",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-04"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 13,
+   "vista": "VIEW-04",
+   "estado": "vacio",
+   "ancho": 1440,
+   "captura": "1440-VIEW-04-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 535,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 13,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Datos opcionales",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Explicación",
+    "Más opciones",
+    "No consiente",
+    "Seguir con la encuesta",
+    "Teléfono inválido",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 14,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-04"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 11,
+   "vista": "VIEW-04",
+   "estado": "cargando",
+   "ancho": 1440,
+   "captura": "1440-VIEW-04-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 9,
+   "final": {
+    "nav_top": 353,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 12,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Datos opcionales",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Explicación",
+    "Más opciones",
+    "No consiente",
+    "Teléfono inválido",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 17,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-04"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 14,
+   "vista": "VIEW-04",
+   "estado": "error",
+   "ancho": 1440,
+   "captura": "1440-VIEW-04-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": {
+    "nav_top": 451,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 14,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Datos opcionales",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Explicación",
+    "Más opciones",
+    "No consiente",
+    "Seguir con la encuesta",
+    "Teléfono (optativo)",
+    "Teléfono inválido",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 16,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 15,
+   "vista": "VIEW-05",
+   "estado": "vacio",
+   "ancho": 360,
+   "captura": "360-VIEW-05-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 683,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 15,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Ingresar",
+    "Más opciones",
+    "Paso 1",
+    "Resumen",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 13,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 13,
+   "vista": "VIEW-05",
+   "estado": "cargando",
+   "ancho": 360,
+   "captura": "360-VIEW-05-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 11,
+   "final": {
+    "nav_top": 454,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 14,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Más opciones",
+    "Paso 1",
+    "Resumen",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 12,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 22,
+   "vista": "VIEW-05",
+   "estado": "datos",
+   "ancho": 360,
+   "captura": "360-VIEW-05-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 20,
+   "final": {
+    "nav_top": 690,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": [
+     {
+      "y": 558,
+      "fondo": 662
+     }
+    ]
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 22,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "A pie",
+    "Auto particular",
+    "Bicicleta",
+    "Cargando",
+    "Cerrar sesión",
+    "Colectivo",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Localidad",
+    "Moto",
+    "Más opciones",
+    "Paso 1",
+    "Resumen",
+    "Siguiente",
+    "Sin cuestionario",
+    "Tren",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 19,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 18,
+   "vista": "VIEW-05",
+   "estado": "form-error",
+   "ancho": 360,
+   "captura": "propios/360-VIEW-05-form-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 7,
+   "final": {
+    "nav_top": 690,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 16,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Anterior",
+    "Cargando",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Más opciones",
+    "Paso 1",
+    "Resumen",
+    "Siguiente",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 64,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 16,
+   "vista": "VIEW-05",
+   "estado": "resumen",
+   "ancho": 360,
+   "captura": "propios/360-VIEW-05-resumen.png",
+   "foco_tapado": [],
+   "focos_medidos": 13,
+   "final": {
+    "nav_top": 690,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 16,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Confirmar y guardar",
+    "Corregir desde el paso 1",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Más opciones",
+    "Paso 1",
+    "Resumen",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 15,
+   "vista": "VIEW-05",
+   "estado": "exito",
+   "ancho": 360,
+   "captura": "propios/360-VIEW-05-exito.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 681,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 15,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Más opciones",
+    "Nueva encuesta",
+    "Paso 1",
+    "Resumen",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 13,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 15,
+   "vista": "VIEW-05",
+   "estado": "error",
+   "ancho": 360,
+   "captura": "360-VIEW-05-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 468,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 15,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Más opciones",
+    "Paso 1",
+    "Reintentar",
+    "Resumen",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 12,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 15,
+   "vista": "VIEW-05",
+   "estado": "vacio",
+   "ancho": 1440,
+   "captura": "1440-VIEW-05-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 558,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 15,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Ingresar",
+    "Más opciones",
+    "Paso 1",
+    "Resumen",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 18,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 13,
+   "vista": "VIEW-05",
+   "estado": "cargando",
+   "ancho": 1440,
+   "captura": "1440-VIEW-05-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 11,
+   "final": {
+    "nav_top": 353,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 14,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Más opciones",
+    "Paso 1",
+    "Resumen",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 22,
+   "vista": "VIEW-05",
+   "estado": "datos",
+   "ancho": 1440,
+   "captura": "1440-VIEW-05-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 20,
+   "final": {
+    "nav_top": 810,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": [
+     {
+      "y": 698,
+      "fondo": 782
+     }
+    ]
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 22,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "A pie",
+    "Auto particular",
+    "Bicicleta",
+    "Cargando",
+    "Cerrar sesión",
+    "Colectivo",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Localidad",
+    "Moto",
+    "Más opciones",
+    "Paso 1",
+    "Resumen",
+    "Siguiente",
+    "Sin cuestionario",
+    "Tren",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 16,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 18,
+   "vista": "VIEW-05",
+   "estado": "form-error",
+   "ancho": 1440,
+   "captura": "propios/1440-VIEW-05-form-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 7,
+   "final": {
+    "nav_top": 621,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 16,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Anterior",
+    "Cargando",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Más opciones",
+    "Paso 1",
+    "Resumen",
+    "Siguiente",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 16,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 16,
+   "vista": "VIEW-05",
+   "estado": "resumen",
+   "ancho": 1440,
+   "captura": "propios/1440-VIEW-05-resumen.png",
+   "foco_tapado": [],
+   "focos_medidos": 5,
+   "final": {
+    "nav_top": 506,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 16,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Confirmar y guardar",
+    "Corregir desde el paso 1",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Más opciones",
+    "Paso 1",
+    "Resumen",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 15,
+   "vista": "VIEW-05",
+   "estado": "exito",
+   "ancho": 1440,
+   "captura": "propios/1440-VIEW-05-exito.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 558,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 15,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Más opciones",
+    "Nueva encuesta",
+    "Paso 1",
+    "Resumen",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 18,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-05"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 15,
+   "vista": "VIEW-05",
+   "estado": "error",
+   "ancho": 1440,
+   "captura": "1440-VIEW-05-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 12,
+   "final": {
+    "nav_top": 367,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 15,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cargando",
+    "Cerrar sesión",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Error",
+    "Fuera de regla",
+    "Guardada",
+    "Más opciones",
+    "Paso 1",
+    "Reintentar",
+    "Resumen",
+    "Sin cuestionario",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 14,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-06"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 12,
+   "vista": "VIEW-06",
+   "estado": "datos",
+   "ancho": 360,
+   "captura": "360-VIEW-06-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 10,
+   "final": {
+    "nav_top": 690,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": [
+     {
+      "y": 403,
+      "fondo": 526
+     }
+    ]
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 13,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cerrar sesión",
+    "Con señal, con pendientes",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Enviando",
+    "Más opciones",
+    "Nada por enviar",
+    "Rechazada o con error",
+    "Sin señal, con pendientes",
+    "Sincronizar ahora",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 18,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-06"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 13,
+   "vista": "VIEW-06",
+   "estado": "con-senal",
+   "ancho": 360,
+   "captura": "propios/360-VIEW-06-con-senal.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 690,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 13,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cerrar sesión",
+    "Con señal, con pendientes",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Enviando",
+    "Más opciones",
+    "Nada por enviar",
+    "Rechazada o con error",
+    "Sin señal, con pendientes",
+    "Sincronizar ahora",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 18,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-06"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 13,
+   "vista": "VIEW-06",
+   "estado": "vacio",
+   "ancho": 360,
+   "captura": "360-VIEW-06-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 690,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 13,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cerrar sesión",
+    "Con señal, con pendientes",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Enviando",
+    "Más opciones",
+    "Nada por enviar",
+    "Nueva encuesta",
+    "Rechazada o con error",
+    "Sin señal, con pendientes",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 19,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-06"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 11,
+   "vista": "VIEW-06",
+   "estado": "cargando",
+   "ancho": 360,
+   "captura": "360-VIEW-06-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 9,
+   "final": {
+    "nav_top": 639,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 12,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cerrar sesión",
+    "Con señal, con pendientes",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Enviando",
+    "Más opciones",
+    "Nada por enviar",
+    "Rechazada o con error",
+    "Sin señal, con pendientes",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 64,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-06"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 13,
+   "vista": "VIEW-06",
+   "estado": "error",
+   "ancho": 360,
+   "captura": "360-VIEW-06-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 690,
+    "alto_vp": 780,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 13,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Abrir Diagnóstico",
+    "Cerrar sesión",
+    "Con señal, con pendientes",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Enviando",
+    "Más opciones",
+    "Nada por enviar",
+    "Rechazada o con error",
+    "Sin señal, con pendientes",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 13,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-06"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 12,
+   "vista": "VIEW-06",
+   "estado": "datos",
+   "ancho": 1440,
+   "captura": "1440-VIEW-06-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 10,
+   "final": {
+    "nav_top": 777,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": [
+     {
+      "y": 529,
+      "fondo": 633
+     }
+    ]
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 13,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cerrar sesión",
+    "Con señal, con pendientes",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Enviando",
+    "Más opciones",
+    "Nada por enviar",
+    "Rechazada o con error",
+    "Sin señal, con pendientes",
+    "Sincronizar ahora",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 13,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-06"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 13,
+   "vista": "VIEW-06",
+   "estado": "con-senal",
+   "ancho": 1440,
+   "captura": "propios/1440-VIEW-06-con-senal.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 680,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 13,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cerrar sesión",
+    "Con señal, con pendientes",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Enviando",
+    "Más opciones",
+    "Nada por enviar",
+    "Rechazada o con error",
+    "Sin señal, con pendientes",
+    "Sincronizar ahora",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 13,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-06"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 13,
+   "vista": "VIEW-06",
+   "estado": "vacio",
+   "ancho": 1440,
+   "captura": "1440-VIEW-06-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 10,
+   "final": {
+    "nav_top": 663,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 13,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cerrar sesión",
+    "Con señal, con pendientes",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Enviando",
+    "Más opciones",
+    "Nada por enviar",
+    "Nueva encuesta",
+    "Rechazada o con error",
+    "Sin señal, con pendientes",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 16,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-06"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 11,
+   "vista": "VIEW-06",
+   "estado": "cargando",
+   "ancho": 1440,
+   "captura": "1440-VIEW-06-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 9,
+   "final": {
+    "nav_top": 481,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 12,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Cerrar sesión",
+    "Con señal, con pendientes",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Enviando",
+    "Más opciones",
+    "Nada por enviar",
+    "Rechazada o con error",
+    "Sin señal, con pendientes",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [
+    "<a class=\"menu__item\" href=\"#\" aria-disabled=\"true\">Diagnóstico (no incluido en esta maqueta)</a>",
+    "<a class=\"menu__item\" href=\"#\">Versión del cuestionario</a>",
+    "<a class=\"menu__item\" href=\"app-ingreso.html\">Cerrar sesión</a>"
+   ],
+   "codigos": [
+    "VIEW-06"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 13,
+   "vista": "VIEW-06",
+   "estado": "error",
+   "ancho": 1440,
+   "captura": "1440-VIEW-06-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": {
+    "nav_top": 626,
+    "alto_vp": 900,
+    "tapados": [],
+    "notas": []
+   },
+   "menus_abiertos": 1,
+   "ax_sin_nombre": [],
+   "ax_controles": 13,
+   "ax_nombres": [
+    "3 por enviar Por enviar",
+    "Abrir Diagnóstico",
+    "Cerrar sesión",
+    "Con señal, con pendientes",
+    "Diagnóstico",
+    "Diagnóstico (no incluido en esta maqueta)",
+    "Encuestar",
+    "Enviando",
+    "Más opciones",
+    "Nada por enviar",
+    "Rechazada o con error",
+    "Sin señal, con pendientes",
+    "Versión del cuestionario"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 18,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-07"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 8,
+   "vista": "VIEW-07",
+   "estado": "vacio",
+   "ancho": 360,
+   "captura": "360-VIEW-07-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 1,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 7
+  },
+  {
+   "listo": true,
+   "ms": 64,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-07"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 6,
+   "vista": "VIEW-07",
+   "estado": "cargando",
+   "ancho": 360,
+   "captura": "360-VIEW-07-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 6,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 17,
+   "desborde": 0,
+   "sin_nombre": [
+    "<button type=\"button\" class=\"menu__item\">Resetear la clave</button>",
+    "<button type=\"button\" class=\"menu__item\">Inhabilitar</button>",
+    "<button type=\"button\" class=\"menu__item menu__item--peligro\" data-destructivo=\"\">Dar de baja…</button>",
+    "<button type=\"button\" class=\"menu__item\">Resetear la clave</button>",
+    "<button type=\"button\" class=\"menu__item\">Inhabilitar</button>",
+    "<button type=\"button\" class=\"menu__item menu__item--peligro\" data-destructivo=\"\">Dar de baja…</button>",
+    "<button type=\"button\" class=\"menu__item\">Resetear la clave</button>",
+    "<button type=\"button\" class=\"menu__item\">Inhabilitar</button>",
+    "<button type=\"button\" class=\"menu__item menu__item--peligro\" data-destructivo=\"\">Dar de baja…</button>",
+    "<button type=\"button\" class=\"menu__item\">Resetear la clave</button>",
+    "<button type=\"button\" class=\"menu__item\">Inhabilitar</button>",
+    "<button type=\"button\" class=\"menu__item menu__item--peligro\" data-destructivo=\"\">Dar de baja…</button>"
+   ],
+   "codigos": [
+    "VIEW-07"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 22,
+   "vista": "VIEW-07",
+   "estado": "datos",
+   "ancho": 360,
+   "captura": "360-VIEW-07-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 14,
+   "final": null,
+   "menus_abiertos": 4,
+   "ax_sin_nombre": [],
+   "ax_controles": 26,
+   "ax_nombres": [
+    "Acciones de encuestador.01",
+    "Acciones de encuestador.02",
+    "Acciones de encuestador.07",
+    "Acciones de encuestador.11",
+    "Alta",
+    "Cargando",
+    "Con datos",
+    "Dar de alta",
+    "Dar de baja…",
+    "Error",
+    "Inhabilitar",
+    "Resetear la clave",
+    "Sin encuestadores",
+    "encuestador.01",
+    "encuestador.02",
+    "encuestador.07",
+    "encuestador.11"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 17,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-07"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 9,
+   "vista": "VIEW-07",
+   "estado": "alta",
+   "ancho": 360,
+   "captura": "propios/360-VIEW-07-alta.png",
+   "foco_tapado": [],
+   "focos_medidos": 2,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 8
+  },
+  {
+   "listo": true,
+   "ms": 16,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-07"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-07",
+   "estado": "error",
+   "ancho": 360,
+   "captura": "360-VIEW-07-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 6,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 12,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-07"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 8,
+   "vista": "VIEW-07",
+   "estado": "vacio",
+   "ancho": 1440,
+   "captura": "1440-VIEW-07-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 6,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 7
+  },
+  {
+   "listo": true,
+   "ms": 19,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-07"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 6,
+   "vista": "VIEW-07",
+   "estado": "cargando",
+   "ancho": 1440,
+   "captura": "1440-VIEW-07-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 6,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 17,
+   "desborde": 0,
+   "sin_nombre": [
+    "<button type=\"button\" class=\"menu__item\">Resetear la clave</button>",
+    "<button type=\"button\" class=\"menu__item\">Inhabilitar</button>",
+    "<button type=\"button\" class=\"menu__item menu__item--peligro\" data-destructivo=\"\">Dar de baja…</button>",
+    "<button type=\"button\" class=\"menu__item\">Resetear la clave</button>",
+    "<button type=\"button\" class=\"menu__item\">Inhabilitar</button>",
+    "<button type=\"button\" class=\"menu__item menu__item--peligro\" data-destructivo=\"\">Dar de baja…</button>",
+    "<button type=\"button\" class=\"menu__item\">Resetear la clave</button>",
+    "<button type=\"button\" class=\"menu__item\">Inhabilitar</button>",
+    "<button type=\"button\" class=\"menu__item menu__item--peligro\" data-destructivo=\"\">Dar de baja…</button>",
+    "<button type=\"button\" class=\"menu__item\">Resetear la clave</button>",
+    "<button type=\"button\" class=\"menu__item\">Inhabilitar</button>",
+    "<button type=\"button\" class=\"menu__item menu__item--peligro\" data-destructivo=\"\">Dar de baja…</button>"
+   ],
+   "codigos": [
+    "VIEW-07"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 22,
+   "vista": "VIEW-07",
+   "estado": "datos",
+   "ancho": 1440,
+   "captura": "1440-VIEW-07-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 14,
+   "final": null,
+   "menus_abiertos": 4,
+   "ax_sin_nombre": [],
+   "ax_controles": 26,
+   "ax_nombres": [
+    "Acciones de encuestador.01",
+    "Acciones de encuestador.02",
+    "Acciones de encuestador.07",
+    "Acciones de encuestador.11",
+    "Alta",
+    "Cargando",
+    "Con datos",
+    "Dar de alta",
+    "Dar de baja…",
+    "Error",
+    "Inhabilitar",
+    "Resetear la clave",
+    "Sin encuestadores",
+    "encuestador.01",
+    "encuestador.02",
+    "encuestador.07",
+    "encuestador.11"
+   ]
+  },
+  {
+   "listo": true,
+   "ms": 20,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-07"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 9,
+   "vista": "VIEW-07",
+   "estado": "alta",
+   "ancho": 1440,
+   "captura": "propios/1440-VIEW-07-alta.png",
+   "foco_tapado": [],
+   "focos_medidos": 2,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 8
+  },
+  {
+   "listo": true,
+   "ms": 17,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-07"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-07",
+   "estado": "error",
+   "ancho": 1440,
+   "captura": "1440-VIEW-07-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 6,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 6
+  },
+  {
+   "listo": true,
+   "ms": 17,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-08"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-08",
+   "estado": "vacio",
+   "ancho": 360,
+   "captura": "360-VIEW-08-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 0,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 4
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-08"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 4,
+   "vista": "VIEW-08",
+   "estado": "cargando",
+   "ancho": 360,
+   "captura": "360-VIEW-08-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 4
+  },
+  {
+   "listo": true,
+   "ms": 14,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-08"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-08",
+   "estado": "datos",
+   "ancho": 360,
+   "captura": "360-VIEW-08-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 7,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 7
+  },
+  {
+   "listo": true,
+   "ms": 13,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-08"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-08",
+   "estado": "error",
+   "ancho": 360,
+   "captura": "360-VIEW-08-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 4
+  },
+  {
+   "listo": true,
+   "ms": 14,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-08"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-08",
+   "estado": "vacio",
+   "ancho": 1440,
+   "captura": "1440-VIEW-08-vacio.png",
+   "foco_tapado": [],
+   "focos_medidos": 0,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 4
+  },
+  {
+   "listo": true,
+   "ms": 18,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-08"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 4,
+   "vista": "VIEW-08",
+   "estado": "cargando",
+   "ancho": 1440,
+   "captura": "1440-VIEW-08-cargando.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 4
+  },
+  {
+   "listo": true,
+   "ms": 14,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-08"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 7,
+   "vista": "VIEW-08",
+   "estado": "datos",
+   "ancho": 1440,
+   "captura": "1440-VIEW-08-datos.png",
+   "foco_tapado": [],
+   "focos_medidos": 7,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 7
+  },
+  {
+   "listo": true,
+   "ms": 15,
+   "desborde": 0,
+   "sin_nombre": [],
+   "codigos": [
+    "VIEW-08"
+   ],
+   "tabindex_pos": 0,
+   "h1": 1,
+   "primarias": 0,
+   "controles": 5,
+   "vista": "VIEW-08",
+   "estado": "error",
+   "ancho": 1440,
+   "captura": "1440-VIEW-08-error.png",
+   "foco_tapado": [],
+   "focos_medidos": 4,
+   "final": null,
+   "menus_abiertos": 0,
+   "ax_sin_nombre": [],
+   "ax_controles": 4
+  }
+ ],
+ "foco": {
+  "360-VIEW-01": [
+   {
+    "el": "button Arrancando",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Sin sesión",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Con sesión",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Actualización fallida",
+    "visible": true,
+    "y": 89
+   }
+  ],
+  "1440-VIEW-01": [
+   {
+    "el": "button Arrancando",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Sin sesión",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Con sesión",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Actualización fallida",
+    "visible": true,
+    "y": 25
+   }
+  ],
+  "360-VIEW-02": [
+   {
+    "el": "button Formulario",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Verificando",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Desbloqueo",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Clave incorrecta",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Sin señal",
+    "visible": true,
+    "y": 126
+   },
+   {
+    "el": "input#usuario ",
+    "visible": true,
+    "y": 387
+   },
+   {
+    "el": "input#clave ",
+    "visible": true,
+    "y": 477
+   },
+   {
+    "el": "a Ingresar",
+    "visible": true,
+    "y": 541
+   }
+  ],
+  "1440-VIEW-02": [
+   {
+    "el": "button Formulario",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Verificando",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Desbloqueo",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Clave incorrecta",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Sin señal",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "input#usuario ",
+    "visible": true,
+    "y": 286
+   },
+   {
+    "el": "input#clave ",
+    "visible": true,
+    "y": 376
+   },
+   {
+    "el": "a Ingresar",
+    "visible": true,
+    "y": 440
+   }
+  ],
+  "360-VIEW-03": [
+   {
+    "el": "button Cambiar la clave",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Configurar desbloqueo",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Bajando datos",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Listo",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Sin descarga",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "input#nueva ",
+    "visible": true,
+    "y": 372
+   },
+   {
+    "el": "input#repite ",
+    "visible": true,
+    "y": 575
+   },
+   {
+    "el": "a Guardar la clave",
+    "visible": true,
+    "y": 639
+   }
+  ],
+  "1440-VIEW-03": [
+   {
+    "el": "button Cambiar la clave",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Configurar desbloqueo",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Bajando datos",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Listo",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Sin descarga",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "input#nueva ",
+    "visible": true,
+    "y": 308
+   },
+   {
+    "el": "input#repite ",
+    "visible": true,
+    "y": 492
+   },
+   {
+    "el": "a Guardar la clave",
+    "visible": true,
+    "y": 556
+   }
+  ],
+  "360-VIEW-04": [
+   {
+    "el": "button Explicación",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Datos opcionales",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button No consiente",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Cargando",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Teléfono inválido",
+    "visible": true,
+    "y": 126
+   },
+   {
+    "el": "summary Más opciones",
+    "visible": true,
+    "y": 186
+   },
+   {
+    "el": "a No consiente",
+    "visible": true,
+    "y": 569
+   },
+   {
+    "el": "a Consiente",
+    "visible": true,
+    "y": 643
+   },
+   {
+    "el": "a Encuestar",
+    "visible": true,
+    "y": 854
+   },
+   {
+    "el": "a 3\nPor enviar",
+    "visible": true,
+    "y": 854
+   },
+   {
+    "el": "a Diagnóstico",
+    "visible": true,
+    "y": 854
+   }
+  ],
+  "1440-VIEW-04": [
+   {
+    "el": "button Explicación",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Datos opcionales",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button No consiente",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Cargando",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Teléfono inválido",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "summary Más opciones",
+    "visible": true,
+    "y": 85
+   },
+   {
+    "el": "a No consiente",
+    "visible": true,
+    "y": 402
+   },
+   {
+    "el": "a Consiente",
+    "visible": true,
+    "y": 402
+   },
+   {
+    "el": "a Encuestar",
+    "visible": true,
+    "y": 593
+   },
+   {
+    "el": "a 3\nPor enviar",
+    "visible": true,
+    "y": 593
+   },
+   {
+    "el": "a Diagnóstico",
+    "visible": true,
+    "y": 593
+   }
+  ],
+  "360-VIEW-05": [
+   {
+    "el": "button Sin cuestionario",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Cargando",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Paso 1",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Fuera de regla",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Resumen",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Guardada",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Error",
+    "visible": true,
+    "y": 126
+   },
+   {
+    "el": "summary Más opciones",
+    "visible": true,
+    "y": 186
+   },
+   {
+    "el": "input#edad 34",
+    "visible": true,
+    "y": 376
+   },
+   {
+    "el": "select#loc San Justo (Santa Fe)\nSan Justo",
+    "visible": true,
+    "y": 490
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 610
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 658
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 706
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 754
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 802
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 850
+   },
+   {
+    "el": "a Siguiente",
+    "visible": true,
+    "y": 908
+   },
+   {
+    "el": "a Encuestar",
+    "visible": true,
+    "y": 1127
+   },
+   {
+    "el": "a 3\nPor enviar",
+    "visible": true,
+    "y": 1127
+   },
+   {
+    "el": "a Diagnóstico",
+    "visible": true,
+    "y": 1127
+   }
+  ],
+  "1440-VIEW-05": [
+   {
+    "el": "button Sin cuestionario",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Cargando",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Paso 1",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Fuera de regla",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Resumen",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Guardada",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Error",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "summary Más opciones",
+    "visible": true,
+    "y": 85
+   },
+   {
+    "el": "input#edad 34",
+    "visible": true,
+    "y": 275
+   },
+   {
+    "el": "select#loc San Justo (Santa Fe)\nSan Justo",
+    "visible": true,
+    "y": 389
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 509
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 557
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 605
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 653
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 701
+   },
+   {
+    "el": "input on",
+    "visible": true,
+    "y": 749
+   },
+   {
+    "el": "a Siguiente",
+    "visible": true,
+    "y": 754
+   },
+   {
+    "el": "a Encuestar",
+    "visible": true,
+    "y": 1006
+   },
+   {
+    "el": "a 3\nPor enviar",
+    "visible": true,
+    "y": 1006
+   },
+   {
+    "el": "a Diagnóstico",
+    "visible": true,
+    "y": 1006
+   }
+  ],
+  "360-VIEW-06": [
+   {
+    "el": "button Sin señal, con pendientes",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Con señal, con pendientes",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Nada por enviar",
+    "visible": true,
+    "y": 126
+   },
+   {
+    "el": "button Enviando",
+    "visible": true,
+    "y": 126
+   },
+   {
+    "el": "button Rechazada o con error",
+    "visible": true,
+    "y": 164
+   },
+   {
+    "el": "summary Más opciones",
+    "visible": true,
+    "y": 223
+   },
+   {
+    "el": "a Sincronizar ahora",
+    "visible": true,
+    "y": 609
+   },
+   {
+    "el": "a Encuestar",
+    "visible": true,
+    "y": 975
+   },
+   {
+    "el": "a 3\nPor enviar",
+    "visible": true,
+    "y": 975
+   },
+   {
+    "el": "a Diagnóstico",
+    "visible": true,
+    "y": 975
+   }
+  ],
+  "1440-VIEW-06": [
+   {
+    "el": "button Sin señal, con pendientes",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Con señal, con pendientes",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Nada por enviar",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Enviando",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Rechazada o con error",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "summary Más opciones",
+    "visible": true,
+    "y": 85
+   },
+   {
+    "el": "a Sincronizar ahora",
+    "visible": true,
+    "y": 451
+   },
+   {
+    "el": "a Encuestar",
+    "visible": true,
+    "y": 778
+   },
+   {
+    "el": "a 3\nPor enviar",
+    "visible": true,
+    "y": 778
+   },
+   {
+    "el": "a Diagnóstico",
+    "visible": true,
+    "y": 778
+   }
+  ],
+  "360-VIEW-07": [
+   {
+    "el": "button Sin encuestadores",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Cargando",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Con datos",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Alta",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Error",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "a Dar de alta",
+    "visible": true,
+    "y": 303
+   },
+   {
+    "el": "a encuestador.01",
+    "visible": true,
+    "y": 487
+   },
+   {
+    "el": "summary Acciones de encuestador.01",
+    "visible": true,
+    "y": 460
+   },
+   {
+    "el": "a encuestador.02",
+    "visible": true,
+    "y": 719
+   },
+   {
+    "el": "summary Acciones de encuestador.02",
+    "visible": true,
+    "y": 692
+   },
+   {
+    "el": "a encuestador.07",
+    "visible": true,
+    "y": 951
+   },
+   {
+    "el": "summary Acciones de encuestador.07",
+    "visible": true,
+    "y": 924
+   },
+   {
+    "el": "a encuestador.11",
+    "visible": true,
+    "y": 1183
+   },
+   {
+    "el": "summary Acciones de encuestador.11",
+    "visible": true,
+    "y": 1156
+   }
+  ],
+  "1440-VIEW-07": [
+   {
+    "el": "button Sin encuestadores",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Cargando",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Con datos",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Alta",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Error",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "a Dar de alta",
+    "visible": true,
+    "y": 128
+   },
+   {
+    "el": "a encuestador.01",
+    "visible": true,
+    "y": 354
+   },
+   {
+    "el": "summary Acciones de encuestador.01",
+    "visible": true,
+    "y": 351
+   },
+   {
+    "el": "a encuestador.02",
+    "visible": true,
+    "y": 404
+   },
+   {
+    "el": "summary Acciones de encuestador.02",
+    "visible": true,
+    "y": 402
+   },
+   {
+    "el": "a encuestador.07",
+    "visible": true,
+    "y": 455
+   },
+   {
+    "el": "summary Acciones de encuestador.07",
+    "visible": true,
+    "y": 452
+   },
+   {
+    "el": "a encuestador.11",
+    "visible": true,
+    "y": 505
+   },
+   {
+    "el": "summary Acciones de encuestador.11",
+    "visible": true,
+    "y": 503
+   }
+  ],
+  "360-VIEW-08": [
+   {
+    "el": "button Sin respuestas",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Cargando",
+    "visible": true,
+    "y": 51
+   },
+   {
+    "el": "button Con datos",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "button Error",
+    "visible": true,
+    "y": 89
+   },
+   {
+    "el": "select#f0 Todos",
+    "visible": true,
+    "y": 712
+   },
+   {
+    "el": "select#f1 Todos",
+    "visible": true,
+    "y": 791
+   },
+   {
+    "el": "select#f2 Todas",
+    "visible": true,
+    "y": 869
+   }
+  ],
+  "1440-VIEW-08": [
+   {
+    "el": "button Sin respuestas",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Cargando",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Con datos",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "button Error",
+    "visible": true,
+    "y": 25
+   },
+   {
+    "el": "select#f0 Todos",
+    "visible": true,
+    "y": 345
+   },
+   {
+    "el": "select#f1 Todos",
+    "visible": true,
+    "y": 345
+   },
+   {
+    "el": "select#f2 Todas",
+    "visible": true,
+    "y": 345
+   }
+  ]
+ },
+ "teclado": {
+  "splash_inicial": {
+   "estado": "cargando",
+   "en_seccion": [],
+   "fuera_barra": []
+  },
+  "splash_5s": {
+   "url": "app-splash.html",
+   "estado": "cargando",
+   "chip": null,
+   "texto": "Trayecto Encuesta de movilidad Preparando el cuestionario guardado…"
+  },
+  "splash_vacio_Ingresar": {
+   "accion": "Ingresar",
+   "foco": {
+    "t": "Ingresar",
+    "tag": "a",
+    "barra": false,
+    "href": "app-ingreso.html",
+    "ir": null,
+    "id": ""
+   },
+   "antes": {
+    "url": "app-splash.html?estado=vacio",
+    "estado": "vacio",
+    "chip": null,
+    "texto": "Trayecto Encuesta de movilidad Este teléfono todavía no tiene sesión. Para ingresar hace falta señal. Ingresar"
+   },
+   "despues": {
+    "url": "app-ingreso.html",
+    "estado": "vacio",
+    "chip": "Sin señal",
+    "texto": "Ingresar Con tu usuario y tu clave. Ingresar pide señal; después la app trabaja sin ella. Usuario Clave Ingresar Pregunta abierta: ¿Qué hace quien olvidó la clave? El corpus sólo dice que un administrador la resetea desde el panel."
+   }
+  },
+  "splash_datos_Desbloquear": {
+   "accion": "Desbloquear",
+   "foco": {
+    "t": "Desbloquear",
+    "tag": "a",
+    "barra": false,
+    "href": "app-ingreso.html",
+    "ir": null,
+    "id": ""
+   },
+   "antes": {
+    "url": "app-splash.html?estado=datos",
+    "estado": "datos",
+    "chip": null,
+    "texto": "Trayecto Encuesta de movilidad Sesión vigente. Desbloqueá el teléfono para seguir. Desbloquear"
+   },
+   "despues": {
+    "url": "app-ingreso.html",
+    "estado": "vacio",
+    "chip": "Sin señal",
+    "texto": "Ingresar Con tu usuario y tu clave. Ingresar pide señal; después la app trabaja sin ella. Usuario Clave Ingresar Pregunta abierta: ¿Qué hace quien olvidó la clave? El corpus sólo dice que un administrador la resetea desde el panel."
+   }
+  },
+  "splash_error_Continuar": {
+   "accion": "Continuar",
+   "foco": {
+    "t": "Continuar",
+    "tag": "a",
+    "barra": false,
+    "href": "app-consentimiento.html",
+    "ir": null,
+    "id": ""
+   },
+   "antes": {
+    "url": "app-splash.html?estado=error",
+    "estado": "error",
+    "chip": null,
+    "texto": "Trayecto Encuesta de movilidad La actualización del cuestionario no se pudo verificar. Seguís con la versión 3, la que ya tenías. Continuar"
+   },
+   "despues": {
+    "url": "app-consentimiento.html",
+    "estado": "datos",
+    "chip": "Sin señal",
+    "texto": "Antes de pedir datos personales Teléfono · optativo Sirve para detectar si la persona ya respondió. El número no se guarda en el servidor. Nombre · optativo Finalidad por definir. DNI · optativo Finalidad por definir. Si no consiente, la encuesta sigue igual, "
+   }
+  },
+  "ingreso_vacio": {
+   "url": "app-ingreso.html",
+   "estado": "vacio",
+   "chip": "Sin señal",
+   "texto": "Ingresar Con tu usuario y tu clave. Ingresar pide señal; después la app trabaja sin ella. Usuario Clave Ingresar Pregunta abierta: ¿Qué hace quien olvidó la clave? El corpus sólo dice que un administrador la resetea desde el panel."
+  },
+  "ingreso_ingresar": {
+   "accion": "Ingresar",
+   "foco": {
+    "t": "Ingresar",
+    "tag": "a",
+    "barra": false,
+    "href": "?estado=datos",
+    "ir": "datos",
+    "id": ""
+   },
+   "antes": {
+    "url": "app-ingreso.html",
+    "estado": "vacio",
+    "chip": "Sin señal",
+    "texto": "Ingresar Con tu usuario y tu clave. Ingresar pide señal; después la app trabaja sin ella. Usuario Clave Ingresar Pregunta abierta: ¿Qué hace quien olvidó la clave? El corpus sólo dice que un administrador la resetea desde el panel."
+   },
+   "despues": {
+    "url": "app-ingreso.html",
+    "estado": "datos",
+    "chip": "Sin señal",
+    "texto": "Desbloquear Tu sesión sigue vigente. Usá la huella o el PIN del teléfono. Desbloquear con huella o PIN"
+   }
+  },
+  "ingreso_desbloquear": {
+   "accion": "Desbloquear",
+   "foco": {
+    "t": "Desbloquear con huella o PIN",
+    "tag": "a",
+    "barra": false,
+    "href": "?estado=datos",
+    "ir": "datos",
+    "id": ""
+   },
+   "antes": {
+    "url": "app-ingreso.html",
+    "estado": "datos",
+    "chip": "Sin señal",
+    "texto": "Desbloquear Tu sesión sigue vigente. Usá la huella o el PIN del teléfono. Desbloquear con huella o PIN"
+   },
+   "despues": {
+    "url": "app-ingreso.html",
+    "estado": "datos",
+    "chip": "Sin señal",
+    "texto": "Desbloquear Tu sesión sigue vigente. Usá la huella o el PIN del teléfono. Desbloquear con huella o PIN"
+   }
+  },
+  "ingreso_volver": {
+   "accion": "Volver a intentar",
+   "foco": {
+    "t": "Volver a intentar",
+    "tag": "a",
+    "barra": false,
+    "href": "?estado=vacio",
+    "ir": "vacio",
+    "id": ""
+   },
+   "antes": {
+    "url": "app-ingreso.html?estado=error",
+    "estado": "error",
+    "chip": "Sin señal",
+    "texto": "El usuario o la clave no coinciden. Si tu cuenta está inhabilitada o dada de baja, tampoco podés ingresar: consultá a la coordinación. Usuario Clave Volver a intentar Pregunta abierta: ¿Hay un tope de intentos fallidos? El corpus no lo dice."
+   },
+   "despues": {
+    "url": "app-ingreso.html?estado=error",
+    "estado": "vacio",
+    "chip": "Sin señal",
+    "texto": "Ingresar Con tu usuario y tu clave. Ingresar pide señal; después la app trabaja sin ella. Usuario Clave Ingresar Pregunta abierta: ¿Qué hace quien olvidó la clave? El corpus sólo dice que un administrador la resetea desde el panel."
+   }
+  },
+  "ingreso_seguir": {
+   "accion": "Seguir encuestando",
+   "foco": {
+    "t": "Seguir encuestando",
+    "tag": "a",
+    "barra": false,
+    "href": "app-consentimiento.html",
+    "ir": null,
+    "id": ""
+   },
+   "antes": {
+    "url": "app-ingreso.html?estado=sin-senal",
+    "estado": "sin-senal",
+    "chip": "Sin señal",
+    "texto": "No hay señal: ingresar la necesita. Tu sesión venció, pero podés seguir encuestando; lo que guardes se envía después de volver a ingresar. Seguir encuestando"
+   },
+   "despues": {
+    "url": "app-consentimiento.html",
+    "estado": "datos",
+    "chip": "Sin señal",
+    "texto": "Antes de pedir datos personales Teléfono · optativo Sirve para detectar si la persona ya respondió. El número no se guarda en el servidor. Nombre · optativo Finalidad por definir. DNI · optativo Finalidad por definir. Si no consiente, la encuesta sigue igual, "
+   }
+  },
+  "ingreso_cargando": {
+   "url": "app-ingreso.html?estado=cargando",
+   "estado": "cargando",
+   "chip": "Sin señal",
+   "texto": "Verificando el usuario con el servidor…"
+  },
+  "clave_describedby": [
+   {
+    "id": "nueva",
+    "db": null,
+    "desc": ""
+   },
+   {
+    "id": "repite",
+    "db": null,
+    "desc": ""
+   }
+  ],
+  "primer_Guardar la clave": {
+   "accion": "Guardar la clave",
+   "foco": {
+    "t": "Guardar la clave",
+    "tag": "a",
+    "barra": false,
+    "href": "?estado=desbloqueo",
+    "ir": "desbloqueo",
+    "id": ""
+   },
+   "antes": {
+    "url": "app-primer-ingreso.html",
+    "estado": "vacio",
+    "chip": "Con señal",
+    "texto": "Cambiá la clave provisoria Es tu primer ingreso: antes de encuestar, elegí una clave nueva. Clave nueva Pregunta abierta: ¿Qué requisitos tiene la clave nueva (largo, caracteres)? El corpus no los fija. Repetí la clave nueva Guardar la clave"
+   },
+   "despues": {
+    "url": "app-primer-ingreso.html",
+    "estado": "desbloqueo",
+    "chip": "Con señal",
+    "texto": "Configurá el desbloqueo La app se abre con la huella o el PIN del teléfono. Es obligatorio para encuestar. Configurar huella o PIN"
+   }
+  },
+  "primer_Configurar huella o PIN": {
+   "accion": "Configurar huella o PIN",
+   "foco": {
+    "t": "Configurar huella o PIN",
+    "tag": "a",
+    "barra": false,
+    "href": "?estado=datos",
+    "ir": "datos",
+    "id": ""
+   },
+   "antes": {
+    "url": "app-primer-ingreso.html",
+    "estado": "desbloqueo",
+    "chip": "Con señal",
+    "texto": "Configurá el desbloqueo La app se abre con la huella o el PIN del teléfono. Es obligatorio para encuestar. Configurar huella o PIN"
+   },
+   "despues": {
+    "url": "app-primer-ingreso.html",
+    "estado": "datos",
+    "chip": "Con señal",
+    "texto": "Listo para encuestar sin señal Cuestionario Versión 3 Localidades 128, de 4 provincias Empezar"
+   }
+  },
+  "primer_Empezar": {
+   "accion": "Empezar",
+   "foco": {
+    "t": "Empezar",
+    "tag": "a",
+    "barra": false,
+    "href": "app-consentimiento.html",
+    "ir": null,
+    "id": ""
+   },
+   "antes": {
+    "url": "app-primer-ingreso.html",
+    "estado": "datos",
+    "chip": "Con señal",
+    "texto": "Listo para encuestar sin señal Cuestionario Versión 3 Localidades 128, de 4 provincias Empezar"
+   },
+   "despues": {
+    "url": "app-consentimiento.html",
+    "estado": "datos",
+    "chip": "Sin señal",
+    "texto": "Antes de pedir datos personales Teléfono · optativo Sirve para detectar si la persona ya respondió. El número no se guarda en el servidor. Nombre · optativo Finalidad por definir. DNI · optativo Finalidad por definir. Si no consiente, la encuesta sigue igual, "
+   }
+  },
+  "primer_reintentar": {
+   "accion": "Reintentar",
+   "foco": {
+    "t": "Reintentar",
+    "tag": "a",
+    "barra": false,
+    "href": "?estado=cargando",
+    "ir": "cargando",
+    "id": ""
+   },
+   "antes": {
+    "url": "app-primer-ingreso.html?estado=error",
+    "estado": "error",
+    "chip": "Con señal",
+    "texto": "No se pudo bajar el cuestionario. El primer ingreso necesita señal hasta el final: buscá conexión y reintentá. Reintentar"
+   },
+   "despues": {
+    "url": "app-primer-ingreso.html?estado=error",
+    "estado": "cargando",
+    "chip": "Con señal",
+    "texto": "Bajando el cuestionario vigente y las localidades…"
+   }
+  },
+  "encuestar_app-consentimiento.html": {
+   "accion": "Encuestar",
+   "foco": {
+    "t": "Encuestar",
+    "tag": "a",
+    "barra": false,
+    "href": "app-encuesta.html",
+    "ir": null,
+    "id": ""
+   },
+   "antes": {
+    "url": "app-consentimiento.html",
+    "estado": "datos",
+    "chip": "Sin señal",
+    "texto": "Antes de pedir datos personales Teléfono · optativo Sirve para detectar si la persona ya respondió. El número no se guarda en el servidor. Nombre · optativo Finalidad por definir. DNI · optativo Finalidad por definir. Si no consiente, la encuesta sigue igual, "
+   },
+   "despues": {
+    "url": "app-encuesta.html",
+    "estado": "datos",
+    "chip": "Sin señal",
+    "texto": "Paso 1 de 3 Edad Entre 16 y 110 años. Localidad Elegí la localidad con su provincia. San Justo (Santa Fe) San Justo (Buenos Aires) Rosario (Santa Fe) Medios de transporte Elegí al menos uno. Colectivo Auto particular Bicicleta Moto A pie Tren Siguiente Pregunt"
+   }
+  },
+  "encuestar_app-encuesta.html": {
+   "accion": "Encuestar",
+   "foco": {
+    "t": "Encuestar",
+    "tag": "a",
+    "barra": false,
+    "href": "app-encuesta.html",
+    "ir": null,
+    "id": ""
+   },
+   "antes": {
+    "url": "app-encuesta.html",
+    "estado": "datos",
+    "chip": "Sin señal",
+    "texto": "Paso 1 de 3 Edad Entre 16 y 110 años. Localidad Elegí la localidad con su provincia. San Justo (Santa Fe) San Justo (Buenos Aires) Rosario (Santa Fe) Medios de transporte Elegí al menos uno. Colectivo Auto particular Bicicleta Moto A pie Tren Siguiente Pregunt"
+   },
+   "despues": {
+    "url": "app-encuesta.html",
+    "estado": "datos",
+    "chip": "Sin señal",
+    "texto": "Paso 1 de 3 Edad Entre 16 y 110 años. Localidad Elegí la localidad con su provincia. San Justo (Santa Fe) San Justo (Buenos Aires) Rosario (Santa Fe) Medios de transporte Elegí al menos uno. Colectivo Auto particular Bicicleta Moto A pie Tren Siguiente Pregunt"
+   }
+  },
+  "encuestar_app-envios.html": {
+   "accion": "Encuestar",
+   "foco": {
+    "t": "Encuestar",
+    "tag": "a",
+    "barra": false,
+    "href": "app-consentimiento.html",
+    "ir": null,
+    "id": ""
+   },
+   "antes": {
+    "url": "app-envios.html",
+    "estado": "datos",
+    "chip": "Sin señal",
+    "texto": "Por enviar: 3 Sin señal. Se envían solas cuando vuelva la conexión. Tomada el 18/12 10:42 Pendiente Tomada el 18/12 11:15 Pendiente Tomada el 19/12 09:03 Pendiente Sincronizar ahora Pregunta abierta: Sin señal, ¿el botón «Sincronizar ahora» se ve deshabilitado"
+   },
+   "despues": {
+    "url": "app-consentimiento.html",
+    "estado": "datos",
+    "chip": "Sin señal",
+    "texto": "Antes de pedir datos personales Teléfono · optativo Sirve para detectar si la persona ya respondió. El número no se guarda en el servidor. Nombre · optativo Finalidad por definir. DNI · optativo Finalidad por definir. Si no consiente, la encuesta sigue igual, "
+   }
+  },
+  "menu": [
+   {
+    "t": "Diagnóstico (no incluido en esta maqueta)",
+    "href": "#",
+    "alto": 84,
+    "title": null,
+    "ad": null,
+    "nota": "Versión del cuestionario"
+   },
+   {
+    "t": "Versión del cuestionario",
+    "href": "#",
+    "alto": 61,
+    "title": null,
+    "ad": null,
+    "nota": "Cerrar sesión"
+   },
+   {
+    "t": "Cerrar sesión",
+    "href": "app-ingreso.html",
+    "alto": 48,
+    "title": null,
+    "ad": null
+   }
+  ],
+  "menu_diag": {
+   "antes": "app-consentimiento.html",
+   "despues": "app-consentimiento.html#",
+   "alerta": "Pregunta abierta: ¿Para qué se usan el nombre y el DNI en esta encuesta? La pantalla tiene que decir la finalidad de cada dato, y el corpus no la da.",
+   "texto_item": "Diagnóstico (no incluido en esta maqueta)"
+  },
+  "menu_diag_url": "app-consentimiento.html",
+  "menu_cerrar": "app-ingreso.html",
+  "paso1": {
+   "top": 654,
+   "bottom": 720,
+   "alto_vp": 800,
+   "nav_top": 727,
+   "pos": [
+    "emu-acciones emu-acciones--fija:sticky"
+   ],
+   "inputs": [
+    "Edad=34",
+    "Localidad=San Justo (Santa Fe)",
+    "Colectivo=on",
+    "Auto particular=on",
+    "Bicicleta=on",
+    "Moto=on",
+    "A pie=on",
+    "Tren=on"
+   ],
+   "paso": "Paso 1 de 3"
+  },
+  "enc_sig1": {
+   "accion": "Siguiente",
+   "foco": {
+    "t": "Siguiente",
+    "tag": "a",
+    "barra": false,
+    "href": "?estado=form-error",
+    "ir": "form-error",
+    "id": ""
+   },
+   "antes": {
+    "url": "app-encuesta.html",
+    "estado": "datos",
+    "chip": "Sin señal",
+    "texto": "Paso 1 de 3 Edad Entre 16 y 110 años. Localidad Elegí la localidad con su provincia. San Justo (Santa Fe) San Justo (Buenos Aires) Rosario (Santa Fe) Medios de transporte Elegí al menos uno. Colectivo Auto particular Bicicleta Moto A pie Tren Siguiente Pregunt"
+   },
+   "despues": {
+    "url": "app-encuesta.html",
+    "estado": "form-error",
+    "chip": "Sin señal",
+    "texto": "Paso 2 de 3 No se puede avanzar: revisá la distancia. Distancia por día (km) De 0 a 500 km por día. 520 km supera el máximo de 500. Tiempo de viaje por día (minutos) De 1 a 600 minutos. Anterior Siguiente"
+   }
+  },
+  "paso2_inputs": [
+   "Distancia por día (km)= inv",
+   "Tiempo de viaje por día (minut=45"
+  ],
+  "enc_sig2": {
+   "accion": "Siguiente",
+   "foco": {
+    "t": "Siguiente",
+    "tag": "a",
+    "barra": false,
+    "href": "?estado=resumen",
+    "ir": "resumen",
+    "id": ""
+   },
+   "antes": {
+    "url": "app-encuesta.html",
+    "estado": "form-error",
+    "chip": "Sin señal",
+    "texto": "Paso 2 de 3 No se puede avanzar: revisá la distancia. Distancia por día (km) De 0 a 500 km por día. 520 km supera el máximo de 500. Tiempo de viaje por día (minutos) De 1 a 600 minutos. Anterior Siguiente"
+   },
+   "despues": {
+    "url": "app-encuesta.html",
+    "estado": "resumen",
+    "chip": "Sin señal",
+    "texto": "Resumen para confirmar con la persona Edad 34 Localidad San Justo (Santa Fe) Medios Colectivo, a pie Frecuencia Todos los días Distancia 12 km por día Tiempo 45 minutos por día Motivo Trabajo Corregir desde el paso 1 Confirmar y guardar"
+   }
+  },
+  "enc_confirmar": {
+   "accion": "Confirmar y guardar",
+   "foco": {
+    "t": "Confirmar y guardar",
+    "tag": "a",
+    "barra": false,
+    "href": "?estado=exito",
+    "ir": "exito",
+    "id": ""
+   },
+   "antes": {
+    "url": "app-encuesta.html",
+    "estado": "resumen",
+    "chip": "Sin señal",
+    "texto": "Resumen para confirmar con la persona Edad 34 Localidad San Justo (Santa Fe) Medios Colectivo, a pie Frecuencia Todos los días Distancia 12 km por día Tiempo 45 minutos por día Motivo Trabajo Corregir desde el paso 1 Confirmar y guardar"
+   },
+   "despues": {
+    "url": "app-encuesta.html",
+    "estado": "exito",
+    "chip": "Sin señal",
+    "texto": "Encuesta guardada Quedó en el teléfono con la versión 3 del cuestionario. Se envía sola cuando haya señal. Por enviar: 4. Nueva encuesta"
+   }
+  },
+  "nav_badge": null,
+  "envios_datos": {
+   "url": "app-envios.html?estado=datos",
+   "estado": "datos",
+   "chip": "Sin señal",
+   "texto": "Por enviar: 3 Sin señal. Se envían solas cuando vuelva la conexión. Tomada el 18/12 10:42 Pendiente Tomada el 18/12 11:15 Pendiente Tomada el 19/12 09:03 Pendiente Sincronizar ahora Pregunta abierta: Sin señal, ¿el botón «Sincronizar ahora» se ve deshabilitado"
+  },
+  "envios_con-senal": {
+   "url": "app-envios.html?estado=con-senal",
+   "estado": "con-senal",
+   "chip": "Con señal",
+   "texto": "Por enviar: 3 Volvió la señal. Se envían solas; para no esperar, sincronizá ahora. Tomada el 18/12 10:42 Pendiente Tomada el 18/12 11:15 Pendiente Tomada el 19/12 09:03 Pendiente Sincronizar ahora"
+  },
+  "envios_cargando": {
+   "url": "app-envios.html?estado=cargando",
+   "estado": "cargando",
+   "chip": "Con señal",
+   "texto": "Enviando 3 encuestas… Por enviar: 3"
+  },
+  "envios_vacio": {
+   "url": "app-envios.html?estado=vacio",
+   "estado": "vacio",
+   "chip": "Con señal",
+   "texto": "Por enviar: 0 El servidor confirmó todas las encuestas de este teléfono. Nueva encuesta"
+  },
+  "envios_error": {
+   "url": "app-envios.html?estado=error",
+   "estado": "error",
+   "chip": "Con señal",
+   "texto": "Una encuesta fue rechazada y otra quedó con error. No se reintentan solas y ya no cuentan en «Por enviar». Tomada el 18/12 10:42 Rechazada: versión del cuestionario no publicada Tomada el 18/12 11:15 Con error: ver Diagnóstico Abrir Diagnóstico"
+  },
+  "sinc_con_senal": {
+   "accion": "Sincronizar ahora",
+   "foco": {
+    "t": "Sincronizar ahora",
+    "tag": "a",
+    "barra": false,
+    "href": "#",
+    "ir": "cargando",
+    "id": ""
+   },
+   "antes": {
+    "url": "app-envios.html?estado=con-senal",
+    "estado": "con-senal",
+    "chip": "Con señal",
+    "texto": "Por enviar: 3 Volvió la señal. Se envían solas; para no esperar, sincronizá ahora. Tomada el 18/12 10:42 Pendiente Tomada el 18/12 11:15 Pendiente Tomada el 19/12 09:03 Pendiente Sincronizar ahora"
+   },
+   "despues": {
+    "url": "app-envios.html?estado=con-senal",
+    "estado": "cargando",
+    "chip": "Con señal",
+    "texto": "Enviando 3 encuestas… Por enviar: 3"
+   }
+  },
+  "sinc_sin_senal": {
+   "accion": "Sincronizar ahora",
+   "foco": {
+    "t": "Sincronizar ahora",
+    "tag": "a",
+    "barra": false,
+    "href": "#",
+    "ir": null,
+    "id": ""
+   },
+   "antes": {
+    "url": "app-envios.html",
+    "estado": "datos",
+    "chip": "Sin señal",
+    "texto": "Por enviar: 3 Sin señal. Se envían solas cuando vuelva la conexión. Tomada el 18/12 10:42 Pendiente Tomada el 18/12 11:15 Pendiente Tomada el 19/12 09:03 Pendiente Sincronizar ahora Pregunta abierta: Sin señal, ¿el botón «Sincronizar ahora» se ve deshabilitado"
+   },
+   "despues": {
+    "url": "app-envios.html",
+    "estado": "datos",
+    "chip": "Sin señal",
+    "texto": "Por enviar: 3 Sin señal. Se envían solas cuando vuelva la conexión. Tomada el 18/12 10:42 Pendiente Tomada el 18/12 11:15 Pendiente Tomada el 19/12 09:03 Pendiente Sincronizar ahora Pregunta abierta: Sin señal, ¿el botón «Sincronizar ahora» se ve deshabilitado"
+   }
+  },
+  "sinc_sin_senal_attr": {
+   "href": "#",
+   "ad": null,
+   "cls": "btn btn--primario"
+  },
+  "abrir_diag": {
+   "accion": "Abrir Diagn",
+   "foco": {
+    "t": "Abrir Diagnóstico",
+    "tag": "a",
+    "barra": false,
+    "href": "#",
+    "ir": null,
+    "id": ""
+   },
+   "antes": {
+    "url": "app-envios.html?estado=error",
+    "estado": "error",
+    "chip": "Con señal",
+    "texto": "Una encuesta fue rechazada y otra quedó con error. No se reintentan solas y ya no cuentan en «Por enviar». Tomada el 18/12 10:42 Rechazada: versión del cuestionario no publicada Tomada el 18/12 11:15 Con error: ver Diagnóstico Abrir Diagnóstico"
+   },
+   "despues": {
+    "url": "app-envios.html?estado=error",
+    "estado": "error",
+    "chip": "Con señal",
+    "texto": "Una encuesta fue rechazada y otra quedó con error. No se reintentan solas y ya no cuentan en «Por enviar». Tomada el 18/12 10:42 Rechazada: versión del cuestionario no publicada Tomada el 18/12 11:15 Con error: ver Diagnóstico Abrir Diagnóstico"
+   }
+  },
+  "insignia_claro": {
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(87, 83, 78)",
+   "secundario": "#57534E",
+   "sobre": "#ffffff",
+   "contraste": 7.63
+  },
+  "insignia_oscuro": {
+   "fg": "rgb(28, 25, 23)",
+   "bg": "rgb(214, 211, 209)",
+   "secundario": "#D6D3D1",
+   "sobre": "#1C1917",
+   "contraste": 11.74
+  },
+  "enc7_Resetear": {
+   "accion": "Resetear",
+   "resultado": {
+    "no_encontrado": "Resetear",
+    "recorrido": [
+     "encuestador.01",
+     "Acciones de encuestador.01",
+     "encuestador.02",
+     "Acciones de encuestador.02",
+     "encuestador.07",
+     "Acciones de encuestador.07",
+     "encuestador.11",
+     "Acciones de encuestador.11",
+     "Sin encuestadores",
+     "Cargando",
+     "Con datos",
+     "Alta",
+     "Error",
+     "Dar de alta",
+     "encuestador.01",
+     "Acciones de encuestador.01",
+     "encuestador.02",
+     "Acciones de encuestador.02",
+     "encuestador.07",
+     "Acciones de encuestador.07",
+     "encuestador.11",
+     "Acciones de encuestador.11",
+     "Sin encuestadores",
+     "Cargando",
+     "Con datos"
+    ]
+   }
+  },
+  "enc7_Inhabilitar": {
+   "accion": "Inhabilitar",
+   "resultado": {
+    "no_encontrado": "Inhabilitar",
+    "recorrido": [
+     "Acciones de encuestador.01",
+     "encuestador.02",
+     "Acciones de encuestador.02",
+     "encuestador.07",
+     "Acciones de encuestador.07",
+     "encuestador.11",
+     "Acciones de encuestador.11",
+     "Sin encuestadores",
+     "Cargando",
+     "Con datos",
+     "Alta",
+     "Error",
+     "Dar de alta",
+     "encuestador.01",
+     "Acciones de encuestador.01",
+     "encuestador.02",
+     "Acciones de encuestador.02",
+     "encuestador.07",
+     "Acciones de encuestador.07",
+     "encuestador.11",
+     "Acciones de encuestador.11",
+     "Sin encuestadores",
+     "Cargando",
+     "Con datos",
+     "Alta"
+    ]
+   }
+  },
+  "enc7_Dar de baja": {
+   "accion": "Dar de baja",
+   "resultado": {
+    "no_encontrado": "Dar de baja",
+    "recorrido": [
+     "encuestador.02",
+     "Acciones de encuestador.02",
+     "encuestador.07",
+     "Acciones de encuestador.07",
+     "encuestador.11",
+     "Acciones de encuestador.11",
+     "Sin encuestadores",
+     "Cargando",
+     "Con datos",
+     "Alta",
+     "Error",
+     "Dar de alta",
+     "encuestador.01",
+     "Acciones de encuestador.01",
+     "encuestador.02",
+     "Acciones de encuestador.02",
+     "encuestador.07",
+     "Acciones de encuestador.07",
+     "encuestador.11",
+     "Acciones de encuestador.11",
+     "Sin encuestadores",
+     "Cargando",
+     "Con datos",
+     "Alta",
+     "Error"
+    ]
+   }
+  },
+  "enc7_guardar": {
+   "accion": "Guardar y generar",
+   "foco": {
+    "t": "Guardar y generar la clave",
+    "tag": "button",
+    "barra": false,
+    "href": null,
+    "ir": null,
+    "id": ""
+   },
+   "antes": {
+    "url": "panel-encuestadores.html?estado=alta",
+    "estado": "alta",
+    "chip": null,
+    "texto": "Dar de alta un encuestador Usuario Al guardar se genera una clave provisoria, que la persona cambia en su primer ingreso con señal. Guardar y generar la clave Pregunta abierta: ¿Cómo le llega la clave provisoria al encuestador? El corpus no dice si se muestra "
+   },
+   "despues": {
+    "url": "panel-encuestadores.html?estado=alta",
+    "estado": "alta",
+    "chip": null,
+    "texto": "Dar de alta un encuestador Usuario Al guardar se genera una clave provisoria, que la persona cambia en su primer ingreso con señal. Guardar y generar la clave Pregunta abierta: ¿Cómo le llega la clave provisoria al encuestador? El corpus no dice si se muestra "
+   }
+  },
+  "foco_panel-encuestadores.html?estado=alta_360": [
+   "encuestador.12",
+   "Guardar y generar la c",
+   "Sin encuestadores[b]",
+   "Cargando[b]",
+   "Con datos[b]",
+   "Alta[b]",
+   "Error[b]",
+   "Dar de alta",
+   "encuestador.12",
+   "Guardar y generar la c",
+   null,
+   "Sin encuestadores[b]",
+   "Cargando[b]",
+   "Con datos[b]",
+   "Alta[b]",
+   "Error[b]",
+   "Dar de alta",
+   "encuestador.12",
+   "Guardar y generar la c",
+   null,
+   "Sin encuestadores[b]",
+   "Cargando[b]",
+   "Con datos[b]",
+   "Alta[b]",
+   "Error[b]"
+  ],
+  "foco_app-envios.html?estado=error_360": [
+   "Abrir Diagnóstico",
+   "Encuestar",
+   "3 Por enviar",
+   "Diagnóstico",
+   null,
+   "Sin señal, con pendien[b]",
+   "Con señal, con pendien[b]",
+   "Nada por enviar[b]",
+   "Enviando[b]",
+   "Rechazada o con error[b]",
+   "Más opciones",
+   "Abrir Diagnóstico",
+   "Encuestar",
+   "3 Por enviar",
+   "Diagnóstico",
+   null,
+   "Sin señal, con pendien[b]",
+   "Con señal, con pendien[b]",
+   "Nada por enviar[b]",
+   "Enviando[b]",
+   "Rechazada o con error[b]",
+   "Más opciones",
+   "Abrir Diagnóstico",
+   "Encuestar",
+   "3 Por enviar"
+  ],
+  "foco_panel-encuestadores.html_1440": [
+   "Sin encuestadores[b]",
+   "Cargando[b]",
+   "Con datos[b]",
+   "Alta[b]",
+   "Error[b]",
+   "Dar de alta",
+   "encuestador.01",
+   "Acciones de encuestado",
+   "encuestador.02",
+   "Acciones de encuestado",
+   "encuestador.07",
+   "Acciones de encuestado",
+   "encuestador.11",
+   "Acciones de encuestado",
+   null,
+   "Sin encuestadores[b]",
+   "Cargando[b]",
+   "Con datos[b]",
+   "Alta[b]",
+   "Error[b]",
+   "Dar de alta",
+   "encuestador.01",
+   "Acciones de encuestado",
+   "encuestador.02",
+   "Acciones de encuestado"
+  ],
+  "badge_txt": "3 Por enviar",
+  "corpus_app-ingreso.html": [
+   "vacio: Pregunta abierta: ¿Qué hace quien olvidó la clave? El corpus sólo dice que un administrador la resetea desde el panel.",
+   "error: Pregunta abierta: ¿Hay un tope de intentos fallidos? El corpus no lo dice."
+  ],
+  "corpus_app-primer-ingreso.html": [
+   "vacio: Pregunta abierta: ¿Qué requisitos tiene la clave nueva (largo, caracteres)? El corpus no los fija."
+  ],
+  "corpus_app-consentimiento.html": [
+   "datos: Pregunta abierta: ¿Para qué se usan el nombre y el DNI en esta encuesta? La pantalla tiene que decir la finalidad de cad",
+   "form: Pregunta abierta: ¿Cuál es la pregunta filtro que acompaña al teléfono y qué dice? El corpus la nombra sin texto."
+  ],
+  "corpus_app-envios.html": [
+   "datos: Pregunta abierta: Sin señal, ¿el botón «Sincronizar ahora» se ve deshabilitado o avisa al tocarlo? El corpus dice qué pa"
+  ],
+  "corpus_panel-encuestadores.html": [
+   "datos: Pregunta abierta: ¿Además de inhabilitar, se puede volver a habilitar a un encuestador? El corpus no lo dice.",
+   "alta: Pregunta abierta: ¿Cómo le llega la clave provisoria al encuestador? El corpus no dice si se muestra una vez en pantalla"
+  ],
+  "enc7_menu": {
+   "boton": "",
+   "expanded": null,
+   "items": []
+  }
+ }
+}
