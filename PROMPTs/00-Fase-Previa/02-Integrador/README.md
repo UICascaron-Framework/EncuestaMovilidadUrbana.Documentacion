@@ -35,7 +35,7 @@ Toda fuente del inventario aparece en la matriz; toda tensión tiene dueño, y n
 
 ## 5. Cómo se ejecutó esta vez
 
-**Estado: integrador 1.2, del 2026-12-09.** La 1.2 vuelca la respuesta del PO a la ronda 07 (F21). Abajo, el detalle de la 1.0 y de la 1.1; al final, lo que cambió en la 1.2.
+**Estado: integrador 1.3, del 2026-12-20** (minor por la devolución 0004 del PO; ver la fila 1.3 del control de cambios). Antes: La 1.2 vuelca la respuesta del PO a la ronda 07 (F21). Abajo, el detalle de la 1.0 y de la 1.1; al final, lo que cambió en la 1.2.
 
 - **Quién.** Entrevistador [despacho-540-entrevistador], el mismo contexto que hizo el relevamiento, a pedido de la sesión UICascaron, que conduce (fase 540).
 - **Fuentes volcadas.** F1 a F6, F10 a F15 y el planteo 1.0. De F10, la propuesta de creación (REF-0005), se leyó sólo la tabla de decisiones del PO (líneas 629-642), para verificar las palabras del PO que citó el agente en rol y la cifra de D7. F7 a F9 siguen aisladas y no se leyeron: ningún tema necesitó un supuesto que sólo ellas dieran. F11 se cita por la idea y lo carga la siembra. Se revisaron a mano todas las citas del integrador contra su línea: cinco estaban corridas y se corrigieron.
