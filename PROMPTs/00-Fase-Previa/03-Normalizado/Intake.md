@@ -4,9 +4,9 @@
 
 | Campo | Valor |
 |---|---|
-| versión | 1.4 |
-| estado | aprobado |
-| fecha | 2026-12-18 |
+| versión | 1.5 |
+| estado | borrador |
+| fecha | 2026-12-20 |
 | framework de destino | IA.CDD 0.16.0 (`84b99c6`) |
 
 ## Índice
@@ -43,16 +43,16 @@
 - El encuestador trabaja en la calle, muchas veces sin señal, y no puede perder ni demorar una respuesta (F1:32, C01:18).
 - La oficina quiere ver lo que llega durante la encuesta y publicar sin pasar planillas a mano (F1:33).
 - El encuestador puede pasar meses sin acceso a nada y sincronizar al volver (R05:18).
-- El cuestionario puede cambiar en curso, y el encuestador tiene que pasar a la versión nueva sin dejar de encuestar (C01:18).
+- El formulario vale para todo su período: una corrección se usa desde la próxima encuesta, no a mitad de una en curso (MH; D0004 §3.1). Sale la premisa de C01:18 de que el cuestionario cambia en curso.
 - Es un ejercicio académico sencillo, que no tiene que ser realista: sirve para demostrar el framework y al desarrollador que lo quiera usar (R05:12).
 
 ## 3. Destinatarios
 
 | Quién | Rol | Cita |
 |---|---|---|
-| Coordinación | Usa el panel de control: localidades, alta, reset de contraseña, baja e inhabilitación de usuarios, seguimiento y publicación por cortes | F1:58, DT:36, DT:221, R07:29 |
+| Administrador | Usa el panel de control: localidades, alta, reset de contraseña, baja e inhabilitación de usuarios, seguimiento y publicación por cortes | F1:58, DT:36, DT:221, R07:29 | Es el único rol que entra al panel; lleva la plantilla de encuestadores y la asignación por encuesta (D0004 §3.2).
 | Encuestador | Usa la app, con o sin señal, durante meses | F1:59, R05:18 |
-| Persona encuestada | Responde; no usa el sistema; si quiere, da su teléfono, su nombre y su DNI, siempre con consentimiento | F1:60, R07:80, R07:65 |
+| Persona encuestada | Responde; no usa el sistema; si quiere, da su teléfono, su nombre o su email, siempre con consentimiento; no se pide DNI | F1:60, R07:80, R07:65, D0004 P4 |
 | Ciudadanía | Consulta el corte publicado, sin cuenta | F1:61, DT:175 |
 | PO | Decide si la PoC demuestra la forma de trabajo de UICascaron; firma | C01:31, M:10 |
 | Equipo de UICascaron | Mantiene la PoC y arma las ediciones del cuestionario | C03:49, C01:47 |
@@ -62,17 +62,17 @@
 
 - **Piezas.** App de encuestas, panel de control, panel público y servidor (F1:76). El encuestador ingresa con usuario y clave contra la API del servidor, y la app se desbloquea con la seguridad del teléfono. OIDC con un emisor externo queda sólo como teoría: el ejemplo no trae un servidor de identidad aparte (T11:11).
 - **Dónde corre.** Las cuatro piezas web, en la dirección REF-0001, por túnel de REF-0002 (R05:20, DT:175).
-- **Persona encuestada.** El teléfono, el nombre y el DNI son opcionales, y el correo no se pide. El teléfono va con la pregunta filtro y el control de repetidos para quien lo da. El consentimiento es obligatorio, y la pantalla dice para qué se usa cada dato (R07:80, R07:62, R07:65, R07:126; W6 arts. 5 y 6). Referencias:
+- **Persona encuestada.** El teléfono, el nombre y el email son opcionales, y el DNI no se pide (D0004 P4; cambia lo de la 1.2, que pedía DNI opcional y no el correo). El teléfono va con la pregunta filtro y el control de repetidos para quien lo da. El consentimiento es obligatorio, y la pantalla dice para qué se usa cada dato (R07:80, R07:62, R07:65, R07:126; W6 arts. 5 y 6). Referencias:
   - el teléfono se pide opcional, explicando para qué se usa (W4);
   - el nombre se pide para un fin concreto, como el incentivo o el seguimiento (W5), y en las encuestas oficiales queda bajo secreto estadístico (W1, W2, W7);
   - ninguna de las encuestas leídas pide DNI (W1, W5);
   - pedir lo justo cuida la tasa de respuesta (W3) y la ley pide datos no excesivos (W6 art. 4).
   - supuesto: para quien da el teléfono, el servidor guarda sólo una huella con clave, nunca el número; alcanza para detectar repetidos (DT:86).
-  - supuesto: el nombre y el DNI, si la persona los da, van cifrados en el teléfono como el número. En el servidor, el DNI se guarda como huella con clave y el nombre, cifrado, y ninguno aparece en paneles ni resultados. Motivo: son datos personales en un servidor que está en internet, y la ley pide no guardar de más (DT:86).
-  - supuesto: el consentimiento informa, antes de preguntar, la finalidad de cada dato y si es obligatorio u optativo (W6 art. 6). Sin consentimiento no se guardan el teléfono, el nombre ni el DNI (DT:86). Con cualquiera de esos datos, la ley se aplica (W6 art. 28).
+  - supuesto: el nombre y el email, si la persona los da, van cifrados en el teléfono como el número. En el servidor, el teléfono y el email se guardan también como huella con clave, que sirve para detectar repetidos, y el nombre, cifrado; y ninguno aparece en paneles ni resultados. Motivo: son datos personales en un servidor que está en internet, y la ley pide no guardar de más (DT:86).
+  - supuesto: el consentimiento informa, antes de preguntar, la finalidad de cada dato y si es obligatorio u optativo (W6 art. 6). Sin consentimiento no se guardan el teléfono, el nombre ni el email (DT:86). Con cualquiera de esos datos, la ley se aplica (W6 art. 28).
   - La explicación a la persona no promete la llamada de control (R06:16).
 - **Período activo, regla general (también en el planteo).** Cada edición tiene un período activo, el ciclo que se define al lanzarla. Lo que llega dentro se acepta y entra en la estadística; lo que llega con el período cerrado se guarda para auditoría y no entra en los cálculos (R07:27, R07:109).
-  - [MC] supuesto: decide la hora de llegada al servidor, porque el reloj del teléfono no prueba cuándo se tomó la encuesta (R07:134).
+  - Decide la hora de toma: «la hora en que se tomo es la cuenta - el telefono fiscaliza» (MP:23 (b9628a2e), literal del PO), con marca de fecha dudosa (D0004 §3.4).
   - supuesto: lo que llega fuera de período se ve en el seguimiento con la marca «fuera de período», como las observadas, y no entra en ningún corte (DT:159, DT:36).
   - supuesto: una edición vieja sigue recibiendo envíos, y cuenta lo que llega dentro de su período (R07:90, R07:27).
 - **Señal y acceso.** Sólo ingresar pide señal. El cambio de contraseña es en el primer ingreso, y el desbloqueo con huella o PIN es obligatorio (R07:90, R07:111, DT:132). La app muestra siempre «Por enviar: N» y tiene un botón para forzar la sincronización (R07:34).
@@ -87,6 +87,32 @@
   - se toma una sola edición por vez, y las viejas quedan sólo para enviar (R07:90).
 - **Qué hace y qué guarda.** Las filas D-1 a D-18 del planteo (PL:89), con los cambios de INT §5.
 
+### 4.1 Reglas de la 1.5 (devolución 0004)
+
+Fuentes: `PROMPTs/00-Fase-Previa/01-Relevamiento/OUTPUTs/mandato-historia-encuesta-2026-12-19.md` (MH) y `PROMPTs/00-Fase-Previa/01-Relevamiento/OUTPUTs/mandato-preguntas-maqueta-2026-12-20.md` (MP), citados por el prefijo del mensaje; la devolución 0004 del PO (D0004) cuando el literal sólo está allí. Lo marcado [MC] lo propuso Mi-Claudia y el PO no lo dijo: vuelve en la ronda 14.
+
+- **D1 · Formulario por período.** Sale «el cuestionario puede cambiar en curso»: el formulario vale para su período y una corrección se usa desde la próxima encuesta (MH; D0004 §3.1, P1).
+- **D2 · Plantilla y asignación.** El administrador lleva una plantilla de encuestadores y asigna encuestadores a cada encuesta; la vigencia está en la asignación; se puede sumar o sacar con la encuesta en curso; la app baja sólo lo asignado (D0004 §3.2).
+- **D3 · Dos roles.** Encuestador y administrador; el administrador es el único que entra al panel. Sale «coordinación» (D0004 §3.2).
+- **D4 · Rechazar entregas.** El administrador ve las entregas por encuestador y las rechaza con motivo; es reversible y rige desde el corte siguiente (D0004 §3.2).
+- **D5 · Período activo.** Se sigue tomando hasta sincronizar; el administrador acepta o no lo que llega fuera de período; el período se puede extender; después de sincronizar con la encuesta cerrada, la app sólo envía (D0004 §3.3). [MC] el aviso sin freno y la aceptación parcial del paquete.
+- **D6 · Hora de toma.** Decide la hora de toma: «el telefono fiscaliza» (MP:23 (b9628a2e), literal del PO), con marca de fecha dudosa (D0004 §3.4).
+- **D7 · Procesar y reprocesar.** Son actos del administrador; lo procesado no vuelve atrás; lo que llega después queda «Llegó después de procesar» (rótulo de la tabla de P3 de D0004). [MC] la lectura de qué toma cada acto.
+- **D8 · Consentimiento en dos partes.** Se registran «no aceptó» y «abandonada en el paso N» (rótulos de D0004, P2 y tabla de P3). Fuente: el PO aceptó la propuesta de Mi-Claudia (MP, 97a3c79b); no son palabras suyas sobre el consentimiento. Se confirma en la ronda 14.
+- **D9 · Un nombre por situación.** Los estados siguen la tabla de P3 de D0004, con «Ya había respondido» y «Anulada por el encuestador» (rótulos de la tabla de P3 de D0004; no están en los mensajes de MP). [MC] el enlace de «Anulada por el encuestador».
+- **D10 · Sincronizar.** Sube y baja: el PO pidió «datos sincronizados!» porque «no solamente es subir datos sino bajar formlarios o actualizaciones» (MP:27 (62c6c8d6), literal). Los rótulos «Datos sincronizados» (comprobante), «Sincronización incompleta» y «Última sincronización» salen de D0004, P3; modo manual siempre y automático configurable; cada encuesta con clave única (D0004, P3).
+- **D11 · Dato no válido.** Se marca en su control y dice cuál y por qué: «que dato? - a no ser que eso lo marques en el control o caja de texto que se carga el dato» (MP:27 (62c6c8d6), literal); la edad sin tope; lo confirmado llega «Observada: confirmado por el encuestador» (rótulo de D0004, P3: lo propuso Mi-Claudia y el PO aceptó la idea).
+- **D12 · Configuración en dos capas.** Fija con candado o sugerida; sin señal rige la última recibida (D0004, P3; MP:27 (62c6c8d6) a MP:41 (7eb392a8)).
+- **D13 · Cuestionario.** Hábitos, no diario; 0+4 pasos; año de nacimiento; viaje habitual con calle y número; cómo viaja; contacto opcional al final; lo que calcula el sistema (D0004, P4 y P10; MP:43 (d1ca483f) a MP:74 (d866441f)).
+- **D14 · Datos personales.** Ver §6 (D0004, P4).
+- **D15 · Pregunta filtro.** Antes del consentimiento, con el texto «Buen día. Antes de empezar: ¿ya le hicieron esta encuesta sobre cómo viaja en la ciudad?» (texto propuesto por Mi-Claudia; el PO lo aceptó con «sí, va», MP:76 (948417f9); D0004 P11); el administrador la ajusta.
+- **D16 · Tema.** Lo elige el usuario; el administrador elige el base y no lo puede fijar; el oscuro entra en esta versión (D0004, P5; MP:84 (8f894d9e)).
+- **D17 · Recuperar.** Al desbloquear vuelve a donde estaba; el borrador se guarda con cada dato; se recupera si Android cerró la app (D0004, P6; MP:84 (8f894d9e)).
+- **D18 · Alta sin clave provisoria.** Código de alta de un solo uso, con QR y en texto, y vencimiento configurable; o la cuenta del teléfono; el administrador habilita una o las dos; el reseteo genera un código nuevo; se ven y revocan equipos (D0004, P7; MP:86 (3a48928b) a MP:92 (c891035a)).
+- **D19 · Resumen y anulación.** El resumen lleva a la página del dato y vuelve; la encuesta guardada no se edita: se anula con motivo, sin obligación de hacer otra; la nueva puede abrir con los datos de la anulada; no se controla la presencia (D0004, P8; MP:104 (506e28d4) a MP:106 (1dc0351e)).
+- **D20 · Versión a la vista.** La versión del formulario va en un pie chico; el detalle en Diagnóstico (D0004, P9; MP:84 (8f894d9e)).
+- **D21 · Parche chico.** Ver §12 (D0004, P).
+
 ## 5. Objetivo de esta etapa
 
 Candidato a Product Goal: tras un ingreso con señal, toda encuesta tomada sin señal, aunque pasen meses, llega sola al servidor, sin que se pierda ni se duplique ninguna (C02:17, R05:18, DT:132).
@@ -94,6 +120,8 @@ Candidato a Product Goal: tras un ingreso con señal, toda encuesta tomada sin s
 Las otras metas son la actualización sin reinstalar, la versión conservada, y el seguimiento y la publicación (C02:15).
 
 ## 6. Restricciones y antiobjetivos
+
+- Datos personales (1.5, D0004 P4): entra el email y sale el DNI; sin datos personales, la dirección va como «calle y altura»; los repetidos se detectan por teléfono o email. Cambia lo decidido el 9/12 (1.2).
 
 - **Restricciones.** Simplicidad (F1:215, R05:12) y datos simulados, con aviso visible (DT:175).
 - **Antiobjetivos:**
@@ -134,6 +162,9 @@ Raíz: `PROMPTs/` del complementario, `EncuestaMovilidadUrbana.Documentacion`. E
 | W7 | Ley 17.622, texto actualizado (art. 10, secreto estadístico; práctica de referencia, no obligación para esta PoC): https://servicios.infoleg.gob.ar/infolegInternet/anexos/20000-24999/24962/texact.htm |
 | F10:n | `REF-0005` (sólo su tabla de decisiones del PO) |
 | T11:n | `00-Fase-Previa/03-Normalizado/11-Respuestas.md` (PO, 2026-12-12, ronda 11, con su original; copia en `CDD/Testimonios/` del principal) |
+| MH:n | `00-Fase-Previa/01-Relevamiento/OUTPUTs/mandato-historia-encuesta-2026-12-19.md` (PO, 2026-12-19, la historia de la encuesta; n es la línea del mandato; entre paréntesis, el prefijo de 8 caracteres del mensaje) |
+| MP:n | `00-Fase-Previa/01-Relevamiento/OUTPUTs/mandato-preguntas-maqueta-2026-12-20.md` (PO, 2026-12-20, preguntas de la maqueta; n es la línea del mandato; entre paréntesis, el prefijo de 8 caracteres del mensaje) |
+| D0004 | Devolución 0004 del PO (respuesta a la encuesta del planteo de la idea), §3 y §5 |
 
 ## 8. Tecnología
 
@@ -144,7 +175,7 @@ Raíz: `PROMPTs/` del complementario, `EncuestaMovilidadUrbana.Documentacion`. E
 | Servidor y base | .NET 10 con SQLite | R07:40, R07:112 |
 | Ingreso y desbloqueo | Usuario y clave contra la API del servidor, que emite su propio token con renovación (la sesión dura 180 días sin uso, como criterio de la demo); desbloqueo obligatorio con la seguridad del teléfono; OIDC con un emisor externo, sólo teórico. Son las piezas B (`Api`) y A (`Sistema`) de la ADR-0002 de UICascaron | T11:11; 180 días: DT:132 |
 | Despliegue | Docker, en el host sin KVM, detrás del túnel de REF-0002; qué túnel y si queda prendida los decide INFRA | R05:20, DT:175 |
-| Cifrado local | Sólo los datos personales, con la criptografía de .NET y la clave en el Keystore | DT:86; supuesto: también el nombre y el DNI, si se dan |
+| Cifrado local | Sólo los datos personales, con la criptografía de .NET y la clave en el Keystore | DT:86; supuesto: también el nombre y el email, si se dan |
 | Costo | Sin gasto mensual nuevo; túneles existentes | C03:49, R05:20 |
 
 ## 9. Criterios de éxito
@@ -166,7 +197,6 @@ Raíz: `PROMPTs/` del complementario, `EncuestaMovilidadUrbana.Documentacion`. E
 - **Arranque lento**, aceptado por el PO (F10:635).
 - **Hechos sin verificar antes de construir** (DT:291).
 - **Teléfono perdido o muerto sin sincronizar.** Se acepta, con «Por enviar: N» y el botón para forzar la sincronización (R07:34).
-- **[MC] La hora de llegada decide el período.** Una encuesta tomada dentro del período pero enviada después del cierre queda sólo para auditoría (R07:134).
 
 ## 11. Preguntas abiertas
 
@@ -184,6 +214,8 @@ Diferida: la firma K3 de esta versión va en la ronda 10 del principal, `CDD/Tes
 | Hallazgo de maqueta | Según la matriz del orquestador 08 §4 | LAZ con `origen: maqueta` |
 | El PO cambia un `supuesto:` o el [MC] antes o después de firmar | Este normalizado | Versión nueva, que vuelve al PO para un «sí» explícito |
 
+- Parche chico (D21, D0004 P): la corrección menor de la maqueta que pide la mesa sigue el camino del parche de `REQ-CON-Maqueta` §5 y no reabre este normalizado.
+
 ## 13. Trazabilidad
 
 | Sección | Desde |
@@ -199,9 +231,9 @@ Diferida: la firma K3 de esta versión va en la ronda 10 del principal, `CDD/Tes
 | TS-9 | palabra del PO (R05:20); el cómo, dictamen: `PROMPTs/00-Fase-Previa/02-Integrador/Mesa-T1-11/Dictamen.md` §2.6 |
 | TS-10 | dictamen: `PROMPTs/00-Fase-Previa/02-Integrador/Mesa-T1-11/Dictamen.md` §2.5 |
 | TS-11 | palabra del PO del 3/12 (TE:10) |
-| TS-14 | palabra del PO (R07:80, R07:62, R07:65): teléfono, nombre y DNI opcionales, sin correo, y consentimiento obligatorio; la recomendación de Mi-Claudia con sus referencias (R07:126) |
+| TS-14 | palabra del PO (R07:80, R07:62, R07:65): teléfono y nombre opcionales y consentimiento obligatorio; desde la 1.5 (D0004 P4) entra el email opcional y sale el DNI; la recomendación de Mi-Claudia con sus referencias (R07:126) |
 | TS-15 | palabra del PO (R07:34): si el teléfono murió sin sincronizar, se pierde lo no enviado; «Por enviar: N» y un botón para forzar la sincronización |
-| TS-16 | palabra del PO (R07:27, R07:109): la regla del período reemplaza la de retiro; [MC] supuesto: decide la hora de llegada al servidor (R07:134) |
+| TS-16 | palabra del PO (R07:27, R07:109): la regla del período reemplaza la de retiro; desde la 1.5 decide la hora de toma, «el telefono fiscaliza» (MP:23 (b9628a2e); D0004 §3.4) |
 | TS-12 | supuesto: D14 asentada el 7/12 con la opción a), una paleta propia de UICascaron (F10:642); se ve en la maqueta |
 | TS-13 | pasa a la siembra como ADR (K2, esquema): el intake ya fija distinguir las localidades homónimas (C04:22) |
 | PA-1 a PA-6 del planteo | Pasan a TS-4, TS-5, TS-11, TS-10, a las rondas 05 y 06, y a TS-12 |
@@ -214,6 +246,8 @@ La 1.4 sale de la respuesta del PO de la ronda 11 («hay que corregir eso», T11
 
 La 1.2 la firmó el PO de EncuestaMovilidadUrbana el 2026-12-09, con huella `e70e74d99b41af78a42e1138df1aed4caed90bf1e6c33d3343642e886a92fb52` y testimonio en `PROMPTs/00-Fase-Previa/01-Relevamiento/OUTPUTs/08-respuestas.md` del complementario.
 
+La 1.5 está en `estado: borrador`: la firma de la 1.4 de arriba no la cubre. Pasa a aprobada con el sí del PO a la ronda 14 (`CDD/Testimonios/14-Preguntas.md`), con su línea `aprobado:` y la huella de la 1.5.
+
 ## 15. Control de cambios
 
 | Versión | Fecha | Cambio | Clase |
@@ -223,3 +257,4 @@ La 1.2 la firmó el PO de EncuestaMovilidadUrbana el 2026-12-09, con huella `e70
 | 1.2 | 2026-12-09 | El PO contestó la ronda 07 (F21) y no firmó la 1.1. P1: teléfono, nombre y DNI opcionales y sin correo; consentimiento obligatorio y pregunta filtro (corrección del PO de las 15:28, con referencias W1 a W7). P2: se suma la administración de usuarios. P3: la regla del período reemplaza la de retiro, con el supuesto [MC] de la hora de llegada; botón para forzar la sincronización; desbloqueo y tecnología confirmados. Se suman supuestos por oficio en §4. §11 queda sin preguntas: TS-12 y TS-13 pasan a §13 | — |
 | 1.3 | 2026-12-10 | Migración a IA.CDD 0.16.0 (ADR-0041; orquestador 07 §11): el texto pasa a `CDD/Intake.md` del principal, que es público, y lo privado se reemplaza por referencias de `EncuestaMovilidadUrbana.Private`: la dirección de producción (REF-0001) y el proveedor del túnel (REF-0002) en §4 y §8, el equipo de CE-6 (REF-0003) en §9 y las rutas de F6 (REF-0004) y F10 (REF-0005) en §7. La raíz de §7 pasa a ser `PROMPTs/` del complementario, la fila R08 dice que firmó la 1.2 y la firma K3 de esta versión va en la ronda 10 (§11, §14). Ninguna frase cambia de sentido | — |
 | 1.4 | 2026-12-18 | Sin Keycloak (ronda 11, T11:11): §4 «Piezas» y la fila de §8 pasan a ingreso con usuario y clave contra la API del servidor, desbloqueo con la seguridad del teléfono y OIDC sólo teórico; se suma la cita T11 en §7. Nada más cambia | K3 |
+| 1.5 | 2026-12-20 | Devolución 0004 del PO (mandatos MH y MP): §4.1 con D1 a D21; plantilla, asignación y dos roles; período, hora de toma, procesar y reprocesar; §6 datos personales; §12 parche chico. LAZ-0009 a LAZ-0016. Los [MC] y P2 vuelven en la ronda 14 | minor, alcance `normalizado` |

@@ -2,13 +2,14 @@
 
 > Va en `<COM>/PROMPTs/00-Fase-Previa/02-Integrador/Documento-Integrador.md`. Junta todas las fuentes del inventario, ordenadas por los temas que necesita el normalizado. El planteo acota; el integrador acumula y traza. Las contradicciones no se resuelven acá: quedan como tensiones con dueño.
 >
-> `versión: 1.2` · `fecha: 2026-12-09` · `planteo: 1.1` · `fuentes: F1..F21` · `integra: Entrevistador [despacho-540-entrevistador]`
+> `versión: 1.3` · `fecha: 2026-12-20` · `planteo: 1.1` · `fuentes: F1..F21` · `integra: Entrevistador [despacho-540-entrevistador]`
 >
 > Citas:
 > - `F1:n` = `../01-Relevamiento/INPUTs/Idea-Inicial-V1/Idea-Inicial.md`
 > - `C01:n` a `C04:n` = `../01-Relevamiento/INPUTs/0N-respuestas.md` (F12 a F15)
 > - `R05:n` = `../01-Relevamiento/OUTPUTs/05-respuestas.md` (F16)
 > - `R07:n` = `../01-Relevamiento/OUTPUTs/07-respuestas.md` (F21, palabra del PO; §3 es lectura de Mi-Claudia)
+> - `MH:prefijo` = `../01-Relevamiento/OUTPUTs/mandato-historia-encuesta-2026-12-19.md` y `MP:prefijo` = `../01-Relevamiento/OUTPUTs/mandato-preguntas-maqueta-2026-12-20.md` (palabra del PO, por el prefijo del mensaje); `D0004` = devolución 0004 del PO, §3 y §5
 > - `W1` a `W7`: referencias sobre los datos de la persona, leídas por el conductor; URLs en el intake 1.2, §7 (`../../intake.md`)
 > - `R06:n` = `../01-Relevamiento/INPUTs/06-respuestas.md` (F19, agente en rol)
 > - `DT` = `Mesa-T1-11/Dictamen.md` (F17), versión 1.1, citado por sección
@@ -93,10 +94,15 @@
 - **[F1, F15, F17] Fuera de esta versión:**
   - de la idea: zonas o cuotas, exportar y varias encuestas a la vez (`F1:83`). Editar el cuestionario desde el panel también estaba afuera, pero E2 lo revierte y vuelve al PO (TS-6, V-3); varias ediciones a la vez, también (V-5);
   - la publicación en vivo y las cifras cruzadas por localidad (DT §2.1);
-  - el nombre, el DNI y el correo de la persona encuestada (DT §2.2);
+  - el DNI de la persona encuestada (DT §2.2; D0004 P4, que suma el email opcional);
   - la baja de encuestadores (`C04:32`);
   - el cierre de la edición (DT §2.5);
   - no es una herramienta para armar encuestas cualquiera ni un servicio para una oficina real (`C04:27`, `C04:33`).
+- **[MH, MP, D0004] Lo que entra con la devolución 0004 (1.3; matriz de 08-Realimentar §4, «Alcance funcional faltante»):**
+  - la plantilla de encuestadores, que lleva el administrador, y la asignación de encuestadores a cada encuesta, con la vigencia en la asignación; se puede sumar o sacar con la encuesta en curso y la app baja sólo lo asignado (D0004 §3.2);
+  - dos roles: el encuestador y el administrador, que es el único que entra al panel; sale «coordinación» (D0004 §3.2);
+  - procesar y reprocesar, actos del administrador: lo procesado no vuelve atrás y lo que llega después queda «Llegó después de procesar» (D0004 §3.4; qué toma cada acto es lectura de Mi-Claudia, [MC], que vuelve al PO en la ronda 14);
+  - el resto de las decisiones (D1 a D21) está en el normalizado 1.5, §4.1.
 - **[F2] Nombre.** Decidido por el PO; no se pregunta (`F1:220`).
 - **Qué hace y qué guarda.** Las 18 filas del planteo (`PL:89` a `PL:106`). El dictamen cambia D-4, D-5, D-8, D-13, D-15, D-16 y D-18 de esa tabla: lo asienta el normalizado.
 
@@ -286,6 +292,7 @@ Marca: «x» quiere decir que la fuente aporta al tema. F12 a F15 son las rondas
 | 1.0 | 2026-12-05 | Creación: fuentes F1 a F15, trece tensiones, PEDIDO PED-0001 y ronda de decisión 05 | Inventario 1.0, planteo 1.0 |
 | 1.1 | 2026-12-05 | Ver el detalle debajo de la tabla | F16, F17, F18 |
 | 1.2 | 2026-12-09 | El PO contestó la ronda 07 (F21) | F21 |
+| 1.3 | 2026-12-20 | Minor por la devolución 0004 del PO: §3 suma la plantilla de encuestadores, la asignación por encuesta, los dos roles y procesar y reprocesar; el email entra y el DNI sale. Va con el normalizado 1.5 (borrador hasta la ronda 14) | MH, MP, D0004; LAZ-0009 a LAZ-0016 |
 
 Cambios de la versión 1.1:
 - **Fuentes.** Se vuelcan la respuesta del PO a la ronda 05 (F16), el dictamen de la mesa T1-11 (F17) y la transcripción del estilo del 3/12 (F18).
