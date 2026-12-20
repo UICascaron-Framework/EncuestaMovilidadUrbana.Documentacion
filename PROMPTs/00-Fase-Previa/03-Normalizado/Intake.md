@@ -72,7 +72,7 @@
   - supuesto: el consentimiento informa, antes de preguntar, la finalidad de cada dato y si es obligatorio u optativo (W6 art. 6). Sin consentimiento no se guardan el teléfono, el nombre ni el email (DT:86). Con cualquiera de esos datos, la ley se aplica (W6 art. 28).
   - La explicación a la persona no promete la llamada de control (R06:16).
 - **Período activo, regla general (también en el planteo).** Cada edición tiene un período activo, el ciclo que se define al lanzarla. Lo que llega dentro se acepta y entra en la estadística; lo que llega con el período cerrado se guarda para auditoría y no entra en los cálculos (R07:27, R07:109).
-  - Decide la hora de toma: «la hora en que se tomo es la cuenta - el telefono fiscaliza» (MP:b9628a2e, literal del PO), con marca de fecha dudosa (D0004 §3.4).
+  - Decide la hora de toma: «la hora en que se tomo es la cuenta - el telefono fiscaliza» (MP:23 (b9628a2e), literal del PO), con marca de fecha dudosa (D0004 §3.4).
   - supuesto: lo que llega fuera de período se ve en el seguimiento con la marca «fuera de período», como las observadas, y no entra en ningún corte (DT:159, DT:36).
   - supuesto: una edición vieja sigue recibiendo envíos, y cuenta lo que llega dentro de su período (R07:90, R07:27).
 - **Señal y acceso.** Sólo ingresar pide señal. El cambio de contraseña es en el primer ingreso, y el desbloqueo con huella o PIN es obligatorio (R07:90, R07:111, DT:132). La app muestra siempre «Por enviar: N» y tiene un botón para forzar la sincronización (R07:34).
@@ -96,21 +96,21 @@ Fuentes: `PROMPTs/00-Fase-Previa/01-Relevamiento/OUTPUTs/mandato-historia-encues
 - **D3 · Dos roles.** Encuestador y administrador; el administrador es el único que entra al panel. Sale «coordinación» (D0004 §3.2).
 - **D4 · Rechazar entregas.** El administrador ve las entregas por encuestador y las rechaza con motivo; es reversible y rige desde el corte siguiente (D0004 §3.2).
 - **D5 · Período activo.** Se sigue tomando hasta sincronizar; el administrador acepta o no lo que llega fuera de período; el período se puede extender; después de sincronizar con la encuesta cerrada, la app sólo envía (D0004 §3.3). [MC] el aviso sin freno y la aceptación parcial del paquete.
-- **D6 · Hora de toma.** Decide la hora de toma: «el telefono fiscaliza» (MP:b9628a2e, literal del PO), con marca de fecha dudosa (D0004 §3.4).
+- **D6 · Hora de toma.** Decide la hora de toma: «el telefono fiscaliza» (MP:23 (b9628a2e), literal del PO), con marca de fecha dudosa (D0004 §3.4).
 - **D7 · Procesar y reprocesar.** Son actos del administrador; lo procesado no vuelve atrás; lo que llega después queda «Llegó después de procesar» (rótulo de la tabla de P3 de D0004). [MC] la lectura de qué toma cada acto.
 - **D8 · Consentimiento en dos partes.** Se registran «no aceptó» y «abandonada en el paso N» (rótulos de D0004, P2 y tabla de P3). Fuente: el PO aceptó la propuesta de Mi-Claudia (MP, 97a3c79b); no son palabras suyas sobre el consentimiento. Se confirma en la ronda 14.
 - **D9 · Un nombre por situación.** Los estados siguen la tabla de P3 de D0004, con «Ya había respondido» y «Anulada por el encuestador» (rótulos de la tabla de P3 de D0004; no están en los mensajes de MP). [MC] el enlace de «Anulada por el encuestador».
-- **D10 · Sincronizar.** Sube y baja: el PO pidió «datos sincronizados!» porque «no solamente es subir datos sino bajar formlarios o actualizaciones» (MP:62c6c8d6, literal). Los rótulos «Datos sincronizados» (comprobante), «Sincronización incompleta» y «Última sincronización» salen de D0004, P3; modo manual siempre y automático configurable; cada encuesta con clave única (D0004, P3).
-- **D11 · Dato no válido.** Se marca en su control y dice cuál y por qué: «que dato? - a no ser que eso lo marques en el control o caja de texto que se carga el dato» (MP:62c6c8d6, literal); la edad sin tope; lo confirmado llega «Observada: confirmado por el encuestador» (rótulo de D0004, P3: lo propuso Mi-Claudia y el PO aceptó la idea).
-- **D12 · Configuración en dos capas.** Fija con candado o sugerida; sin señal rige la última recibida (D0004, P3).
-- **D13 · Cuestionario.** Hábitos, no diario; 0+4 pasos; año de nacimiento; viaje habitual con calle y número; cómo viaja; contacto opcional al final; lo que calcula el sistema (D0004, P4 y P10).
+- **D10 · Sincronizar.** Sube y baja: el PO pidió «datos sincronizados!» porque «no solamente es subir datos sino bajar formlarios o actualizaciones» (MP:27 (62c6c8d6), literal). Los rótulos «Datos sincronizados» (comprobante), «Sincronización incompleta» y «Última sincronización» salen de D0004, P3; modo manual siempre y automático configurable; cada encuesta con clave única (D0004, P3).
+- **D11 · Dato no válido.** Se marca en su control y dice cuál y por qué: «que dato? - a no ser que eso lo marques en el control o caja de texto que se carga el dato» (MP:27 (62c6c8d6), literal); la edad sin tope; lo confirmado llega «Observada: confirmado por el encuestador» (rótulo de D0004, P3: lo propuso Mi-Claudia y el PO aceptó la idea).
+- **D12 · Configuración en dos capas.** Fija con candado o sugerida; sin señal rige la última recibida (D0004, P3; MP:27 (62c6c8d6) a MP:41 (7eb392a8)).
+- **D13 · Cuestionario.** Hábitos, no diario; 0+4 pasos; año de nacimiento; viaje habitual con calle y número; cómo viaja; contacto opcional al final; lo que calcula el sistema (D0004, P4 y P10; MP:43 (d1ca483f) a MP:74 (d866441f)).
 - **D14 · Datos personales.** Ver §6 (D0004, P4).
-- **D15 · Pregunta filtro.** Antes del consentimiento, con el texto «Buen día. Antes de empezar: ¿ya le hicieron esta encuesta sobre cómo viaja en la ciudad?» (literal tomado de D0004, P11, decidida el 20/12 10:43); el administrador la ajusta.
-- **D16 · Tema.** Lo elige el usuario; el administrador elige el base y no lo puede fijar; el oscuro entra en esta versión (D0004, P5).
-- **D17 · Recuperar.** Al desbloquear vuelve a donde estaba; el borrador se guarda con cada dato; se recupera si Android cerró la app (D0004, P6).
-- **D18 · Alta sin clave provisoria.** Código de alta de un solo uso, con QR y en texto, y vencimiento configurable; o la cuenta del teléfono; el administrador habilita una o las dos; el reseteo genera un código nuevo; se ven y revocan equipos (D0004, P7).
-- **D19 · Resumen y anulación.** El resumen lleva a la página del dato y vuelve; la encuesta guardada no se edita: se anula con motivo, sin obligación de hacer otra; la nueva puede abrir con los datos de la anulada; no se controla la presencia (D0004, P8).
-- **D20 · Versión a la vista.** La versión del formulario va en un pie chico; el detalle en Diagnóstico (D0004, P9).
+- **D15 · Pregunta filtro.** Antes del consentimiento, con el texto «Buen día. Antes de empezar: ¿ya le hicieron esta encuesta sobre cómo viaja en la ciudad?» (texto propuesto por Mi-Claudia; el PO lo aceptó con «sí, va», MP:76 (948417f9); D0004 P11); el administrador la ajusta.
+- **D16 · Tema.** Lo elige el usuario; el administrador elige el base y no lo puede fijar; el oscuro entra en esta versión (D0004, P5; MP:84 (8f894d9e)).
+- **D17 · Recuperar.** Al desbloquear vuelve a donde estaba; el borrador se guarda con cada dato; se recupera si Android cerró la app (D0004, P6; MP:84 (8f894d9e)).
+- **D18 · Alta sin clave provisoria.** Código de alta de un solo uso, con QR y en texto, y vencimiento configurable; o la cuenta del teléfono; el administrador habilita una o las dos; el reseteo genera un código nuevo; se ven y revocan equipos (D0004, P7; MP:86 (3a48928b) a MP:92 (c891035a)).
+- **D19 · Resumen y anulación.** El resumen lleva a la página del dato y vuelve; la encuesta guardada no se edita: se anula con motivo, sin obligación de hacer otra; la nueva puede abrir con los datos de la anulada; no se controla la presencia (D0004, P8; MP:104 (506e28d4) a MP:106 (1dc0351e)).
+- **D20 · Versión a la vista.** La versión del formulario va en un pie chico; el detalle en Diagnóstico (D0004, P9; MP:84 (8f894d9e)).
 - **D21 · Parche chico.** Ver §12 (D0004, P).
 
 ## 5. Objetivo de esta etapa
@@ -162,8 +162,8 @@ Raíz: `PROMPTs/` del complementario, `EncuestaMovilidadUrbana.Documentacion`. E
 | W7 | Ley 17.622, texto actualizado (art. 10, secreto estadístico; práctica de referencia, no obligación para esta PoC): https://servicios.infoleg.gob.ar/infolegInternet/anexos/20000-24999/24962/texact.htm |
 | F10:n | `REF-0005` (sólo su tabla de decisiones del PO) |
 | T11:n | `00-Fase-Previa/03-Normalizado/11-Respuestas.md` (PO, 2026-12-12, ronda 11, con su original; copia en `CDD/Testimonios/` del principal) |
-| MH:n | `00-Fase-Previa/01-Relevamiento/OUTPUTs/mandato-historia-encuesta-2026-12-19.md` (PO, 2026-12-19, la historia de la encuesta; n es el prefijo de 8 caracteres del mensaje) |
-| MP:n | `00-Fase-Previa/01-Relevamiento/OUTPUTs/mandato-preguntas-maqueta-2026-12-20.md` (PO, 2026-12-20, preguntas de la maqueta; n es el prefijo de 8 caracteres del mensaje) |
+| MH:n | `00-Fase-Previa/01-Relevamiento/OUTPUTs/mandato-historia-encuesta-2026-12-19.md` (PO, 2026-12-19, la historia de la encuesta; n es la línea del mandato; entre paréntesis, el prefijo de 8 caracteres del mensaje) |
+| MP:n | `00-Fase-Previa/01-Relevamiento/OUTPUTs/mandato-preguntas-maqueta-2026-12-20.md` (PO, 2026-12-20, preguntas de la maqueta; n es la línea del mandato; entre paréntesis, el prefijo de 8 caracteres del mensaje) |
 | D0004 | Devolución 0004 del PO (respuesta a la encuesta del planteo de la idea), §3 y §5 |
 
 ## 8. Tecnología
@@ -233,7 +233,7 @@ Diferida: la firma K3 de esta versión va en la ronda 10 del principal, `CDD/Tes
 | TS-11 | palabra del PO del 3/12 (TE:10) |
 | TS-14 | palabra del PO (R07:80, R07:62, R07:65): teléfono y nombre opcionales y consentimiento obligatorio; desde la 1.5 (D0004 P4) entra el email opcional y sale el DNI; la recomendación de Mi-Claudia con sus referencias (R07:126) |
 | TS-15 | palabra del PO (R07:34): si el teléfono murió sin sincronizar, se pierde lo no enviado; «Por enviar: N» y un botón para forzar la sincronización |
-| TS-16 | palabra del PO (R07:27, R07:109): la regla del período reemplaza la de retiro; desde la 1.5 decide la hora de toma, «el telefono fiscaliza» (MP:b9628a2e; D0004 §3.4) |
+| TS-16 | palabra del PO (R07:27, R07:109): la regla del período reemplaza la de retiro; desde la 1.5 decide la hora de toma, «el telefono fiscaliza» (MP:23 (b9628a2e); D0004 §3.4) |
 | TS-12 | supuesto: D14 asentada el 7/12 con la opción a), una paleta propia de UICascaron (F10:642); se ve en la maqueta |
 | TS-13 | pasa a la siembra como ADR (K2, esquema): el intake ya fija distinguir las localidades homónimas (C04:22) |
 | PA-1 a PA-6 del planteo | Pasan a TS-4, TS-5, TS-11, TS-10, a las rondas 05 y 06, y a TS-12 |
