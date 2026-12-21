@@ -1,10 +1,10 @@
 # Respuestas · Ronda 14 · Sí al normalizado 1.5 de EncuestaMovilidadUrbana
 
-> Copia en el complementario del testimonio de la ronda 14, que el principal guarda en `CDD/Testimonios/14-Respuestas.md` junto a su pregunta (`CDD/Testimonios/14-Preguntas.md`). Queda acá porque el testimonio de la firma del intake se resuelve en el complementario (Rules-Decisiones de IA.CDD 0.16.0), como el de la ronda 11. Es igual a la del principal salvo esta línea y los enlaces a la pregunta, que acá apuntan al principal. La transcribe un agente del chat, verificada en el transcripto de origen (mensaje de origen humano). La respuesta no tiene nada privado y va tal cual. Los originales viven en el repositorio privado del producto (`REF-0023`), junto con el mensaje que la pregunta: ese mensaje abre y cierra con temas de la gestión interna, ajenos a esta ronda.
+> Copia en el complementario del testimonio de la ronda 14, que el principal guarda en `CDD/Testimonios/14-Respuestas.md` junto a su pregunta (`CDD/Testimonios/14-Preguntas.md`). Queda acá porque el testimonio de la firma del intake se resuelve en el complementario (Rules-Decisiones de IA.CDD 0.16.0), como el de la ronda 11. Es igual a la del principal salvo esta línea, los enlaces a la pregunta, que acá apuntan al principal, y la respuesta de §1, que acá va en un bloque de texto literal sin comillas, como pide el verificador del complementario; sigue en la línea 22. La huella de la cabecera es la del bloque con su salto final, como en la ronda 11; la del texto sin él es `013ab11d5c7e2c978c0928ba042d0dd6c0e84794d9bff8ecf0190599b3ed36d2`, la del original de REF-0023 y la de la copia del principal. La transcribe un agente del chat, verificada en el transcripto de origen (mensaje de origen humano). La respuesta no tiene nada privado y va tal cual. Los originales viven en el repositorio privado del producto (`REF-0023`), junto con el mensaje que la pregunta: ese mensaje abre y cierra con temas de la gestión interna, ajenos a esta ronda.
 >
 > `ronda: 14` · `fecha: 2026-12-21` · `canal: chat (consola de la agente de seguimiento del PO, 2026-12-21 08:30)`
 > `responde: PO de EncuestaMovilidadUrbana` · `tipo: persona` · `rol: Product Owner` · `mandato: —`
-> `transcribe: agente` · `original: REF-0023 sha256: 013ab11d5c7e2c978c0928ba042d0dd6c0e84794d9bff8ecf0190599b3ed36d2` · `contexto: REF-0023, la pregunta de las 08:16, sha256: 19b501185e1e1cd7b02d7609734db349638b706a47e2e8b88e3c6bb89e8fd3b0`
+> `transcribe: agente` · `original: REF-0023 sha256: 7a4bb651f31e245434f3fae5953489bb7c802bb0e538ad2c4f6ddb6757cd3203` · `contexto: REF-0023, la pregunta de las 08:16, sha256: 19b501185e1e1cd7b02d7609734db349638b706a47e2e8b88e3c6bb89e8fd3b0`
 
 ## Índice
 
@@ -18,9 +18,9 @@
 - **Regla P:** la regla del PO para el parche chico (devolución 0004, P; §12 del normalizado): una corrección menor que no toca nada de lo decidido se aplica, queda asentada con el antes y el después y le llega al PO como aviso.
 
 ## 1. La respuesta
-
-«sí a las 4, aprobada tu propuesta de P1,P2,P3, P4»
-
+~~~text
+sí a las 4, aprobada tu propuesta de P1,P2,P3, P4
+~~~
 <!-- Mensaje de las 08:30:09 del 2026-12-21. Contesta las cuatro preguntas con la propuesta de cada una. La agente se
 las había presentado a las 08:16:30 y cerraba con «Podés contestar "sí a las 4", o decirme qué cambia en cada una». -->
 
